@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Entorno virtual
+.venv/
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datos: originales, intermedios y restringidos NO se versionan (privados y pesados)
+src/data/**/*.csv
+src/data/**/*.parquet
+src/data/**/*.pkl
+src/data/**/*.zip
+# ...excepto los conjuntos de entrenamiento y test que exige la estructura del proyecto
+!src/data/train.csv
+!src/data/test.csv
+
+# Copias de seguridad locales
+backups/
+
+# Temporales
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

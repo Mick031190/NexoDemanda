@@ -1,0 +1,21 @@
+{
+  "source_sales_shape": [
+    125751,
+    17
+  ],
+  "source_inventory_shape": [
+    284755,
+    18
+  ],
+  "training_cutoff": "2026-03-08",
+  "sales_training_rows": 109377,
+  "inventory_training_intervals": 257756,
+  "training_panel_rows": 30770,
+  "training_series": 881,
+  "training_gross_units": 108506.0,
+  "training_eligible_rows": 29795,
+  "training_eligible_share": 0.9683132921676958,
+  "holdout_labels_included": false,
+  "holdout_stock_snapshots_included": false,
+  "stock_snapshots_weeks": 40
+}

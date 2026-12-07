@@ -1,0 +1,14 @@
+{
+  "rows_B": 29937,
+  "rows_A": 29795,
+  "absent_zero_verified": 142,
+  "units_total": 106385.0,
+  "n_features": 62,
+  "n_series": 880,
+  "weeks_min": 1,
+  "weeks_max": 39,
+  "validations_passed": true,
+  "leak_variables_changed": 0,
+  "holdout_accessed": false,
+  "country_identified": false
+}

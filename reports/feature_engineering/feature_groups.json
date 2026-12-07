@@ -1,0 +1,168 @@
+{
+  "groups": {
+    "calendar_g3": [
+      "cal_month",
+      "cal_weekofyear"
+    ],
+    "context": [
+      "ctx_store_l1",
+      "ctx_store_mean4",
+      "ctx_cat_l1",
+      "ctx_cat_mean4",
+      "ctx_global_l1",
+      "ctx_global_mean4"
+    ],
+    "identifiers": [
+      "Store",
+      "Product Category",
+      "Product Division"
+    ],
+    "intermittency": [
+      "freq_pos_4",
+      "freq_pos_8",
+      "freq_pos_hist",
+      "weeks_since_last_sale",
+      "never_sold_yet",
+      "zero_streak"
+    ],
+    "lags": [
+      "lag_1",
+      "lag_2",
+      "lag_4",
+      "lag_8"
+    ],
+    "maturity": [
+      "hist_mean",
+      "weeks_observed",
+      "series_age",
+      "gap_count_8",
+      "is_mature"
+    ],
+    "price": [
+      "price_l1",
+      "price_mean_4",
+      "price_ratio_l1_prev4",
+      "margin_l1"
+    ],
+    "promo": [
+      "promo_share_l1",
+      "promo_share_4",
+      "markdown_share_l1",
+      "markdown_share_4"
+    ],
+    "returns": [
+      "returned_l1",
+      "return_rate_4"
+    ],
+    "rolling": [
+      "roll_mean_4",
+      "roll_median_4",
+      "roll_std_4",
+      "roll_min_4",
+      "roll_max_4",
+      "n_obs_4",
+      "roll_mean_8",
+      "roll_median_8",
+      "roll_std_8",
+      "roll_min_8",
+      "roll_max_8",
+      "n_obs_8",
+      "mean_ratio_4_8"
+    ],
+    "stock": [
+      "stock_pos_l1",
+      "log_stock_pos_l1",
+      "stock_sku_pos_l1",
+      "stock_sku_total_l1",
+      "share_sku_pos_l1",
+      "share_sku_zero_l1",
+      "stock_available_l1",
+      "negative_stock_flag_l1",
+      "stock_cover_l1",
+      "stock_delta_l1",
+      "sku_delta_l1",
+      "stock_avail_share_4",
+      "stock_missing_l1"
+    ]
+  },
+  "ablation_sets": {
+    "G0_reference": [
+      "identifiers",
+      "intermittency",
+      "lags",
+      "maturity",
+      "rolling",
+      "stock"
+    ],
+    "ABL_no_stock": [
+      "identifiers",
+      "intermittency",
+      "lags",
+      "maturity",
+      "rolling"
+    ],
+    "G1_context": [
+      "context",
+      "identifiers",
+      "intermittency",
+      "lags",
+      "maturity",
+      "rolling",
+      "stock"
+    ],
+    "G2_events": "PENDIENTE: país no identificable; requiere confirmación del usuario",
+    "G3_calendar": [
+      "calendar_g3",
+      "identifiers",
+      "intermittency",
+      "lags",
+      "maturity",
+      "rolling",
+      "stock"
+    ],
+    "EXP_returns": [
+      "identifiers",
+      "intermittency",
+      "lags",
+      "maturity",
+      "returns",
+      "rolling",
+      "stock"
+    ],
+    "EXP_promo": [
+      "identifiers",
+      "intermittency",
+      "lags",
+      "maturity",
+      "promo",
+      "rolling",
+      "stock"
+    ],
+    "EXP_price": [
+      "identifiers",
+      "intermittency",
+      "lags",
+      "maturity",
+      "price",
+      "rolling",
+      "stock"
+    ]
+  },
+  "g0_groups": [
+    "identifiers",
+    "intermittency",
+    "lags",
+    "maturity",
+    "rolling",
+    "stock"
+  ],
+  "target": "target",
+  "metadata": [
+    "Store",
+    "Product Category",
+    "week_idx",
+    "week_start",
+    "target_observed",
+    "target_basis"
+  ]
+}

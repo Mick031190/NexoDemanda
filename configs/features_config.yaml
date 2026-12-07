@@ -1,0 +1,24 @@
+# NexoDemanda · Feature Engineering (fase 02). Todas las variables usan solo información hasta t-1.
+period:
+  start_monday: "2025-06-02"   # semana 0 del panel de entrenamiento
+  n_weeks: 40                  # semanas 0..39 (hasta 2026-03-08)
+expected_shapes:               # contrato con el EDA (no se reconstruye el EDA)
+  panel_base: [30770, 28]
+  stock_eow: [30866, 13]
+  sales_clean: [109377, 18]
+  gross_units_total: 108506
+  n_series: 881
+population:
+  principal: "B"               # B: todas las series con fila en t-1 (ausencias verificadas = 0)
+  sensitivity: "A"             # A: solo filas existentes en t (eligible_prev_known == 1)
+windows: [4, 8]
+lags: [1, 2, 4, 8]
+mature_min_prior_weeks: 8
+feature_groups:
+  # G0 = referencia principal (sin calendario ni experimentos)
+  g0_reference: [identifiers, lags, rolling, intermittency, maturity, stock]
+  # grupos experimentales: se evalúan por ablación, de forma independiente
+  experimental: [returns, context, promo, price, calendar_g3, events_g2]
+events_g2:                     # vacío a propósito: país no identificable en los datos; pendiente de confirmación
+  country: null
+  event_weeks: {}

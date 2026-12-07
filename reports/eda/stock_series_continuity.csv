@@ -1,0 +1,877 @@
+Store,Product Category,weeks_observed,weeks_expected,missing_weeks,continuity_pct
+STR-1006,Femme Footwear Boot Collection,40,40,0,100.0
+STR-1006,Femme Footwear Court Casual,40,40,0,100.0
+STR-1006,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1006,Femme Footwear Modern Legend,39,40,1,97.5
+STR-1006,Femme Footwear Retro Legend,34,34,0,100.0
+STR-1006,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1006,Junior Apparel Cozy Pullovers,40,40,0,100.0
+STR-1006,Junior Apparel Cozy Trousers,40,40,0,100.0
+STR-1006,Junior Apparel Crew Tees,40,40,0,100.0
+STR-1006,Junior Apparel Crop Pants,40,40,0,100.0
+STR-1006,Junior Apparel Denim Classics,40,40,0,100.0
+STR-1006,Junior Apparel Gift Bundles,40,40,0,100.0
+STR-1006,Junior Apparel Light Shells,36,36,0,100.0
+STR-1006,Junior Apparel Miscellany,35,35,0,100.0
+STR-1006,Junior Apparel Outer Shells,21,21,0,100.0
+STR-1006,Junior Apparel Printed Tees,40,40,0,100.0
+STR-1006,Junior Apparel Trousers,39,39,0,100.0
+STR-1006,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1006,Scholar Footwear Canvas Styles,39,39,0,100.0
+STR-1006,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1006,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1006,Scholar Footwear Hardcourt,40,40,0,100.0
+STR-1006,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1006,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1006,Scholar Footwear Sandals,40,40,0,100.0
+STR-1006,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1006,Scholar Footwear Trainer,36,36,0,100.0
+STR-1010,Femme Footwear Boot Collection,40,40,0,100.0
+STR-1010,Femme Footwear Court Casual,40,40,0,100.0
+STR-1010,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1010,Femme Footwear Modern Legend,35,35,0,100.0
+STR-1010,Femme Footwear Retro Legend,23,23,0,100.0
+STR-1010,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1010,Junior Apparel Cozy Pullovers,39,39,0,100.0
+STR-1010,Junior Apparel Cozy Trousers,39,39,0,100.0
+STR-1010,Junior Apparel Crew Tees,40,40,0,100.0
+STR-1010,Junior Apparel Crop Pants,40,40,0,100.0
+STR-1010,Junior Apparel Denim Classics,38,38,0,100.0
+STR-1010,Junior Apparel Gift Bundles,40,40,0,100.0
+STR-1010,Junior Apparel Light Shells,36,36,0,100.0
+STR-1010,Junior Apparel Miscellany,39,39,0,100.0
+STR-1010,Junior Apparel Outer Shells,23,23,0,100.0
+STR-1010,Junior Apparel Printed Tees,40,40,0,100.0
+STR-1010,Junior Apparel Trousers,39,39,0,100.0
+STR-1010,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1010,Scholar Footwear Canvas Styles,40,40,0,100.0
+STR-1010,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1010,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1010,Scholar Footwear Hardcourt,40,40,0,100.0
+STR-1010,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1010,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1010,Scholar Footwear Sandals,40,40,0,100.0
+STR-1010,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1010,Scholar Footwear Trainer,33,33,0,100.0
+STR-1026,Femme Footwear Boot Collection,40,40,0,100.0
+STR-1026,Femme Footwear Court Casual,40,40,0,100.0
+STR-1026,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1026,Femme Footwear Modern Legend,23,23,0,100.0
+STR-1026,Femme Footwear Retro Legend,4,4,0,100.0
+STR-1026,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1026,Junior Apparel Printed Tees,37,37,0,100.0
+STR-1026,Junior Apparel Trousers,16,16,0,100.0
+STR-1026,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1026,Scholar Footwear Canvas Styles,40,40,0,100.0
+STR-1026,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1026,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1026,Scholar Footwear Hardcourt,38,38,0,100.0
+STR-1026,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1026,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1026,Scholar Footwear Sandals,40,40,0,100.0
+STR-1026,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1026,Scholar Footwear Trainer,33,33,0,100.0
+STR-1038,Femme Footwear Boot Collection,7,7,0,100.0
+STR-1038,Femme Footwear Court Casual,40,40,0,100.0
+STR-1038,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1038,Femme Footwear Modern Legend,27,27,0,100.0
+STR-1038,Femme Footwear Retro Legend,6,6,0,100.0
+STR-1038,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1038,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1038,Scholar Footwear Canvas Styles,38,38,0,100.0
+STR-1038,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1038,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1038,Scholar Footwear Hardcourt,40,40,0,100.0
+STR-1038,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1038,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1038,Scholar Footwear Sandals,40,40,0,100.0
+STR-1038,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1038,Scholar Footwear Trainer,33,33,0,100.0
+STR-1044,Femme Footwear Boot Collection,40,40,0,100.0
+STR-1044,Femme Footwear Court Casual,40,40,0,100.0
+STR-1044,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1044,Femme Footwear Modern Legend,35,35,0,100.0
+STR-1044,Femme Footwear Retro Legend,7,7,0,100.0
+STR-1044,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1044,Junior Apparel Cozy Pullovers,40,40,0,100.0
+STR-1044,Junior Apparel Cozy Trousers,40,40,0,100.0
+STR-1044,Junior Apparel Crew Tees,40,40,0,100.0
+STR-1044,Junior Apparel Crop Pants,39,39,0,100.0
+STR-1044,Junior Apparel Denim Classics,40,40,0,100.0
+STR-1044,Junior Apparel Gift Bundles,39,39,0,100.0
+STR-1044,Junior Apparel Light Shells,32,32,0,100.0
+STR-1044,Junior Apparel Miscellany,39,39,0,100.0
+STR-1044,Junior Apparel Outer Shells,23,23,0,100.0
+STR-1044,Junior Apparel Printed Tees,40,40,0,100.0
+STR-1044,Junior Apparel Trousers,39,39,0,100.0
+STR-1044,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1044,Scholar Footwear Canvas Styles,38,38,0,100.0
+STR-1044,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1044,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1044,Scholar Footwear Hardcourt,39,39,0,100.0
+STR-1044,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1044,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1044,Scholar Footwear Sandals,40,40,0,100.0
+STR-1044,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1044,Scholar Footwear Trainer,33,33,0,100.0
+STR-1074,Femme Footwear Boot Collection,40,40,0,100.0
+STR-1074,Femme Footwear Court Casual,40,40,0,100.0
+STR-1074,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1074,Femme Footwear Modern Legend,35,35,0,100.0
+STR-1074,Femme Footwear Retro Legend,26,30,4,86.66666666666667
+STR-1074,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1074,Junior Apparel Cozy Pullovers,3,3,0,100.0
+STR-1074,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1074,Scholar Footwear Canvas Styles,31,31,0,100.0
+STR-1074,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1074,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1074,Scholar Footwear Hardcourt,40,40,0,100.0
+STR-1074,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1074,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1074,Scholar Footwear Sandals,38,38,0,100.0
+STR-1074,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1074,Scholar Footwear Trainer,33,33,0,100.0
+STR-1075,Femme Footwear Boot Collection,7,7,0,100.0
+STR-1075,Femme Footwear Court Casual,40,40,0,100.0
+STR-1075,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1075,Femme Footwear Modern Legend,14,17,3,82.3529411764706
+STR-1075,Femme Footwear Retro Legend,22,22,0,100.0
+STR-1075,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1075,Junior Apparel Cozy Pullovers,40,40,0,100.0
+STR-1075,Junior Apparel Cozy Trousers,40,40,0,100.0
+STR-1075,Junior Apparel Crew Tees,40,40,0,100.0
+STR-1075,Junior Apparel Crop Pants,40,40,0,100.0
+STR-1075,Junior Apparel Denim Classics,40,40,0,100.0
+STR-1075,Junior Apparel Gift Bundles,40,40,0,100.0
+STR-1075,Junior Apparel Light Shells,35,36,1,97.22222222222223
+STR-1075,Junior Apparel Miscellany,24,25,1,96.0
+STR-1075,Junior Apparel Printed Tees,40,40,0,100.0
+STR-1075,Junior Apparel Trousers,39,39,0,100.0
+STR-1075,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1075,Scholar Footwear Canvas Styles,38,38,0,100.0
+STR-1075,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1075,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1075,Scholar Footwear Hardcourt,31,31,0,100.0
+STR-1075,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1075,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1075,Scholar Footwear Sandals,40,40,0,100.0
+STR-1075,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1075,Scholar Footwear Trainer,33,33,0,100.0
+STR-1080,Femme Footwear Boot Collection,12,12,0,100.0
+STR-1080,Femme Footwear Court Casual,40,40,0,100.0
+STR-1080,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1080,Femme Footwear Modern Legend,37,40,3,92.5
+STR-1080,Femme Footwear Retro Legend,6,7,1,85.71428571428571
+STR-1080,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1080,Junior Apparel Crew Tees,1,1,0,100.0
+STR-1080,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1080,Scholar Footwear Canvas Styles,39,39,0,100.0
+STR-1080,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1080,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1080,Scholar Footwear Hardcourt,39,39,0,100.0
+STR-1080,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1080,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1080,Scholar Footwear Sandals,40,40,0,100.0
+STR-1080,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1080,Scholar Footwear Trainer,33,33,0,100.0
+STR-1082,Femme Footwear Boot Collection,11,11,0,100.0
+STR-1082,Femme Footwear Court Casual,40,40,0,100.0
+STR-1082,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1082,Femme Footwear Modern Legend,23,23,0,100.0
+STR-1082,Femme Footwear Retro Legend,3,3,0,100.0
+STR-1082,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1082,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1082,Scholar Footwear Canvas Styles,38,38,0,100.0
+STR-1082,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1082,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1082,Scholar Footwear Hardcourt,36,36,0,100.0
+STR-1082,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1082,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1082,Scholar Footwear Sandals,40,40,0,100.0
+STR-1082,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1082,Scholar Footwear Trainer,32,32,0,100.0
+STR-1085,Femme Footwear Boot Collection,2,2,0,100.0
+STR-1085,Femme Footwear Court Casual,40,40,0,100.0
+STR-1085,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1085,Femme Footwear Modern Legend,6,6,0,100.0
+STR-1085,Femme Footwear Retro Legend,3,3,0,100.0
+STR-1085,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1085,Junior Apparel Crew Tees,22,22,0,100.0
+STR-1085,Scholar Footwear Boot Collection,39,39,0,100.0
+STR-1085,Scholar Footwear Canvas Styles,38,38,0,100.0
+STR-1085,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1085,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1085,Scholar Footwear Hardcourt,36,36,0,100.0
+STR-1085,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1085,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1085,Scholar Footwear Sandals,40,40,0,100.0
+STR-1085,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1085,Scholar Footwear Trainer,33,33,0,100.0
+STR-1094,Femme Footwear Boot Collection,22,22,0,100.0
+STR-1094,Femme Footwear Court Casual,40,40,0,100.0
+STR-1094,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1094,Femme Footwear Modern Legend,32,40,8,80.0
+STR-1094,Femme Footwear Retro Legend,22,22,0,100.0
+STR-1094,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1094,Junior Apparel Cozy Pullovers,40,40,0,100.0
+STR-1094,Junior Apparel Cozy Trousers,40,40,0,100.0
+STR-1094,Junior Apparel Crew Tees,40,40,0,100.0
+STR-1094,Junior Apparel Crop Pants,40,40,0,100.0
+STR-1094,Junior Apparel Denim Classics,28,28,0,100.0
+STR-1094,Junior Apparel Gift Bundles,40,40,0,100.0
+STR-1094,Junior Apparel Light Shells,32,32,0,100.0
+STR-1094,Junior Apparel Miscellany,22,22,0,100.0
+STR-1094,Junior Apparel Printed Tees,40,40,0,100.0
+STR-1094,Junior Apparel Trousers,36,36,0,100.0
+STR-1094,Scholar Footwear Boot Collection,30,30,0,100.0
+STR-1094,Scholar Footwear Canvas Styles,31,31,0,100.0
+STR-1094,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1094,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1094,Scholar Footwear Hardcourt,37,37,0,100.0
+STR-1094,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1094,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1094,Scholar Footwear Sandals,40,40,0,100.0
+STR-1094,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1094,Scholar Footwear Trainer,33,33,0,100.0
+STR-1105,Femme Footwear Court Casual,40,40,0,100.0
+STR-1105,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1105,Femme Footwear Modern Legend,33,34,1,97.05882352941177
+STR-1105,Femme Footwear Retro Legend,7,7,0,100.0
+STR-1105,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1105,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1105,Scholar Footwear Canvas Styles,38,38,0,100.0
+STR-1105,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1105,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1105,Scholar Footwear Hardcourt,31,31,0,100.0
+STR-1105,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1105,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1105,Scholar Footwear Sandals,40,40,0,100.0
+STR-1105,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1105,Scholar Footwear Trainer,33,33,0,100.0
+STR-1107,Femme Footwear Boot Collection,10,20,10,50.0
+STR-1107,Femme Footwear Court Casual,40,40,0,100.0
+STR-1107,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1107,Femme Footwear Modern Legend,28,31,3,90.3225806451613
+STR-1107,Femme Footwear Retro Legend,26,30,4,86.66666666666667
+STR-1107,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1107,Junior Apparel Cozy Pullovers,40,40,0,100.0
+STR-1107,Junior Apparel Cozy Trousers,39,39,0,100.0
+STR-1107,Junior Apparel Crew Tees,40,40,0,100.0
+STR-1107,Junior Apparel Crop Pants,39,39,0,100.0
+STR-1107,Junior Apparel Denim Classics,29,29,0,100.0
+STR-1107,Junior Apparel Gift Bundles,39,39,0,100.0
+STR-1107,Junior Apparel Light Shells,40,40,0,100.0
+STR-1107,Junior Apparel Miscellany,34,34,0,100.0
+STR-1107,Junior Apparel Outer Shells,23,23,0,100.0
+STR-1107,Junior Apparel Printed Tees,40,40,0,100.0
+STR-1107,Junior Apparel Trousers,39,39,0,100.0
+STR-1107,Scholar Footwear Boot Collection,39,39,0,100.0
+STR-1107,Scholar Footwear Canvas Styles,37,37,0,100.0
+STR-1107,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1107,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1107,Scholar Footwear Hardcourt,34,34,0,100.0
+STR-1107,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1107,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1107,Scholar Footwear Sandals,40,40,0,100.0
+STR-1107,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1107,Scholar Footwear Trainer,33,33,0,100.0
+STR-1109,Femme Footwear Boot Collection,2,2,0,100.0
+STR-1109,Femme Footwear Court Casual,40,40,0,100.0
+STR-1109,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1109,Femme Footwear Modern Legend,32,40,8,80.0
+STR-1109,Femme Footwear Retro Legend,19,19,0,100.0
+STR-1109,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1109,Junior Apparel Cozy Pullovers,39,39,0,100.0
+STR-1109,Junior Apparel Cozy Trousers,40,40,0,100.0
+STR-1109,Junior Apparel Crew Tees,40,40,0,100.0
+STR-1109,Junior Apparel Crop Pants,40,40,0,100.0
+STR-1109,Junior Apparel Denim Classics,40,40,0,100.0
+STR-1109,Junior Apparel Gift Bundles,40,40,0,100.0
+STR-1109,Junior Apparel Light Shells,32,32,0,100.0
+STR-1109,Junior Apparel Miscellany,40,40,0,100.0
+STR-1109,Junior Apparel Outer Shells,23,23,0,100.0
+STR-1109,Junior Apparel Printed Tees,40,40,0,100.0
+STR-1109,Junior Apparel Trousers,39,39,0,100.0
+STR-1109,Scholar Footwear Boot Collection,39,39,0,100.0
+STR-1109,Scholar Footwear Canvas Styles,39,40,1,97.5
+STR-1109,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1109,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1109,Scholar Footwear Hardcourt,39,39,0,100.0
+STR-1109,Scholar Footwear Modern Legend,39,39,0,100.0
+STR-1109,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1109,Scholar Footwear Sandals,40,40,0,100.0
+STR-1109,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1109,Scholar Footwear Trainer,33,33,0,100.0
+STR-1114,Femme Footwear Boot Collection,1,1,0,100.0
+STR-1114,Femme Footwear Court Casual,40,40,0,100.0
+STR-1114,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1114,Femme Footwear Modern Legend,40,40,0,100.0
+STR-1114,Femme Footwear Retro Legend,40,40,0,100.0
+STR-1114,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1114,Junior Apparel Cozy Pullovers,39,39,0,100.0
+STR-1114,Junior Apparel Cozy Trousers,40,40,0,100.0
+STR-1114,Junior Apparel Crew Tees,40,40,0,100.0
+STR-1114,Junior Apparel Crop Pants,40,40,0,100.0
+STR-1114,Junior Apparel Denim Classics,40,40,0,100.0
+STR-1114,Junior Apparel Gift Bundles,40,40,0,100.0
+STR-1114,Junior Apparel Light Shells,26,32,6,81.25
+STR-1114,Junior Apparel Miscellany,11,11,0,100.0
+STR-1114,Junior Apparel Outer Shells,23,23,0,100.0
+STR-1114,Junior Apparel Printed Tees,40,40,0,100.0
+STR-1114,Junior Apparel Trousers,39,39,0,100.0
+STR-1114,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1114,Scholar Footwear Canvas Styles,31,31,0,100.0
+STR-1114,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1114,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1114,Scholar Footwear Hardcourt,35,35,0,100.0
+STR-1114,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1114,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1114,Scholar Footwear Sandals,40,40,0,100.0
+STR-1114,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1114,Scholar Footwear Trainer,33,33,0,100.0
+STR-1145,Femme Footwear Boot Collection,3,3,0,100.0
+STR-1145,Femme Footwear Court Casual,40,40,0,100.0
+STR-1145,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1145,Femme Footwear Modern Legend,20,23,3,86.95652173913044
+STR-1145,Femme Footwear Retro Legend,7,7,0,100.0
+STR-1145,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1145,Junior Apparel Cozy Pullovers,40,40,0,100.0
+STR-1145,Junior Apparel Cozy Trousers,39,39,0,100.0
+STR-1145,Junior Apparel Crew Tees,40,40,0,100.0
+STR-1145,Junior Apparel Crop Pants,40,40,0,100.0
+STR-1145,Junior Apparel Denim Classics,39,39,0,100.0
+STR-1145,Junior Apparel Gift Bundles,40,40,0,100.0
+STR-1145,Junior Apparel Light Shells,32,32,0,100.0
+STR-1145,Junior Apparel Miscellany,36,36,0,100.0
+STR-1145,Junior Apparel Outer Shells,23,23,0,100.0
+STR-1145,Junior Apparel Printed Tees,40,40,0,100.0
+STR-1145,Junior Apparel Trousers,39,39,0,100.0
+STR-1145,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1145,Scholar Footwear Canvas Styles,38,38,0,100.0
+STR-1145,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1145,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1145,Scholar Footwear Hardcourt,40,40,0,100.0
+STR-1145,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1145,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1145,Scholar Footwear Sandals,40,40,0,100.0
+STR-1145,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1145,Scholar Footwear Trainer,33,33,0,100.0
+STR-1148,Femme Footwear Court Casual,40,40,0,100.0
+STR-1148,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1148,Femme Footwear Modern Legend,7,24,17,29.166666666666668
+STR-1148,Femme Footwear Retro Legend,29,34,5,85.29411764705883
+STR-1148,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1148,Junior Apparel Cozy Pullovers,39,39,0,100.0
+STR-1148,Junior Apparel Cozy Trousers,40,40,0,100.0
+STR-1148,Junior Apparel Crew Tees,40,40,0,100.0
+STR-1148,Junior Apparel Crop Pants,40,40,0,100.0
+STR-1148,Junior Apparel Denim Classics,40,40,0,100.0
+STR-1148,Junior Apparel Gift Bundles,39,39,0,100.0
+STR-1148,Junior Apparel Light Shells,29,32,3,90.625
+STR-1148,Junior Apparel Miscellany,37,37,0,100.0
+STR-1148,Junior Apparel Outer Shells,23,23,0,100.0
+STR-1148,Junior Apparel Printed Tees,40,40,0,100.0
+STR-1148,Junior Apparel Trousers,39,39,0,100.0
+STR-1148,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1148,Scholar Footwear Canvas Styles,32,32,0,100.0
+STR-1148,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1148,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1148,Scholar Footwear Hardcourt,38,38,0,100.0
+STR-1148,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1148,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1148,Scholar Footwear Sandals,40,40,0,100.0
+STR-1148,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1148,Scholar Footwear Trainer,33,33,0,100.0
+STR-1149,Femme Footwear Boot Collection,12,12,0,100.0
+STR-1149,Femme Footwear Court Casual,40,40,0,100.0
+STR-1149,Femme Footwear Flight Classic,38,38,0,100.0
+STR-1149,Femme Footwear Modern Legend,27,27,0,100.0
+STR-1149,Femme Footwear Retro Legend,27,40,13,67.5
+STR-1149,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1149,Junior Apparel Crew Tees,9,9,0,100.0
+STR-1149,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1149,Scholar Footwear Canvas Styles,38,38,0,100.0
+STR-1149,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1149,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1149,Scholar Footwear Hardcourt,28,28,0,100.0
+STR-1149,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1149,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1149,Scholar Footwear Sandals,40,40,0,100.0
+STR-1149,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1149,Scholar Footwear Trainer,33,33,0,100.0
+STR-1157,Femme Footwear Boot Collection,11,11,0,100.0
+STR-1157,Femme Footwear Court Casual,40,40,0,100.0
+STR-1157,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1157,Femme Footwear Modern Legend,23,23,0,100.0
+STR-1157,Femme Footwear Retro Legend,4,4,0,100.0
+STR-1157,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1157,Junior Apparel Cozy Pullovers,39,39,0,100.0
+STR-1157,Junior Apparel Cozy Trousers,40,40,0,100.0
+STR-1157,Junior Apparel Crew Tees,40,40,0,100.0
+STR-1157,Junior Apparel Crop Pants,40,40,0,100.0
+STR-1157,Junior Apparel Denim Classics,25,25,0,100.0
+STR-1157,Junior Apparel Gift Bundles,40,40,0,100.0
+STR-1157,Junior Apparel Light Shells,38,38,0,100.0
+STR-1157,Junior Apparel Miscellany,36,36,0,100.0
+STR-1157,Junior Apparel Outer Shells,15,15,0,100.0
+STR-1157,Junior Apparel Printed Tees,40,40,0,100.0
+STR-1157,Junior Apparel Trousers,39,39,0,100.0
+STR-1157,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1157,Scholar Footwear Canvas Styles,38,38,0,100.0
+STR-1157,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1157,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1157,Scholar Footwear Hardcourt,38,38,0,100.0
+STR-1157,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1157,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1157,Scholar Footwear Sandals,40,40,0,100.0
+STR-1157,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1157,Scholar Footwear Trainer,33,33,0,100.0
+STR-1163,Femme Footwear Boot Collection,23,23,0,100.0
+STR-1163,Femme Footwear Court Casual,40,40,0,100.0
+STR-1163,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1163,Femme Footwear Modern Legend,35,35,0,100.0
+STR-1163,Femme Footwear Retro Legend,25,32,7,78.125
+STR-1163,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1163,Junior Apparel Cozy Pullovers,3,3,0,100.0
+STR-1163,Junior Apparel Crew Tees,2,2,0,100.0
+STR-1163,Junior Apparel Crop Pants,12,12,0,100.0
+STR-1163,Junior Apparel Light Shells,19,19,0,100.0
+STR-1163,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1163,Scholar Footwear Canvas Styles,40,40,0,100.0
+STR-1163,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1163,Scholar Footwear Flight Classic,39,39,0,100.0
+STR-1163,Scholar Footwear Hardcourt,39,39,0,100.0
+STR-1163,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1163,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1163,Scholar Footwear Sandals,40,40,0,100.0
+STR-1163,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1163,Scholar Footwear Trainer,36,36,0,100.0
+STR-1194,Femme Footwear Boot Collection,40,40,0,100.0
+STR-1194,Femme Footwear Court Casual,40,40,0,100.0
+STR-1194,Femme Footwear Flight Classic,38,38,0,100.0
+STR-1194,Femme Footwear Modern Legend,23,23,0,100.0
+STR-1194,Femme Footwear Retro Legend,37,40,3,92.5
+STR-1194,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1194,Junior Apparel Cozy Pullovers,39,39,0,100.0
+STR-1194,Junior Apparel Cozy Trousers,37,37,0,100.0
+STR-1194,Junior Apparel Crew Tees,40,40,0,100.0
+STR-1194,Junior Apparel Crop Pants,40,40,0,100.0
+STR-1194,Junior Apparel Denim Classics,24,24,0,100.0
+STR-1194,Junior Apparel Gift Bundles,39,39,0,100.0
+STR-1194,Junior Apparel Light Shells,27,27,0,100.0
+STR-1194,Junior Apparel Miscellany,28,28,0,100.0
+STR-1194,Junior Apparel Outer Shells,6,6,0,100.0
+STR-1194,Junior Apparel Printed Tees,40,40,0,100.0
+STR-1194,Junior Apparel Trousers,39,39,0,100.0
+STR-1194,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1194,Scholar Footwear Canvas Styles,31,31,0,100.0
+STR-1194,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1194,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1194,Scholar Footwear Hardcourt,40,40,0,100.0
+STR-1194,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1194,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1194,Scholar Footwear Sandals,40,40,0,100.0
+STR-1194,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1194,Scholar Footwear Trainer,33,33,0,100.0
+STR-1198,Femme Footwear Boot Collection,30,30,0,100.0
+STR-1198,Femme Footwear Court Casual,40,40,0,100.0
+STR-1198,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1198,Femme Footwear Modern Legend,38,38,0,100.0
+STR-1198,Femme Footwear Retro Legend,32,34,2,94.11764705882354
+STR-1198,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1198,Junior Apparel Cozy Pullovers,40,40,0,100.0
+STR-1198,Junior Apparel Cozy Trousers,39,39,0,100.0
+STR-1198,Junior Apparel Crew Tees,40,40,0,100.0
+STR-1198,Junior Apparel Crop Pants,40,40,0,100.0
+STR-1198,Junior Apparel Denim Classics,39,39,0,100.0
+STR-1198,Junior Apparel Gift Bundles,40,40,0,100.0
+STR-1198,Junior Apparel Light Shells,38,38,0,100.0
+STR-1198,Junior Apparel Miscellany,35,35,0,100.0
+STR-1198,Junior Apparel Outer Shells,23,23,0,100.0
+STR-1198,Junior Apparel Printed Tees,40,40,0,100.0
+STR-1198,Junior Apparel Trousers,40,40,0,100.0
+STR-1198,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1198,Scholar Footwear Canvas Styles,39,39,0,100.0
+STR-1198,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1198,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1198,Scholar Footwear Hardcourt,39,39,0,100.0
+STR-1198,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1198,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1198,Scholar Footwear Sandals,40,40,0,100.0
+STR-1198,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1198,Scholar Footwear Trainer,33,33,0,100.0
+STR-1203,Femme Footwear Boot Collection,40,40,0,100.0
+STR-1203,Femme Footwear Court Casual,40,40,0,100.0
+STR-1203,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1203,Femme Footwear Modern Legend,28,28,0,100.0
+STR-1203,Femme Footwear Retro Legend,40,40,0,100.0
+STR-1203,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1203,Junior Apparel Cozy Pullovers,13,19,6,68.42105263157895
+STR-1203,Junior Apparel Cozy Trousers,9,9,0,100.0
+STR-1203,Junior Apparel Crew Tees,5,5,0,100.0
+STR-1203,Junior Apparel Crop Pants,16,16,0,100.0
+STR-1203,Junior Apparel Trousers,21,21,0,100.0
+STR-1203,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1203,Scholar Footwear Canvas Styles,38,38,0,100.0
+STR-1203,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1203,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1203,Scholar Footwear Hardcourt,40,40,0,100.0
+STR-1203,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1203,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1203,Scholar Footwear Sandals,40,40,0,100.0
+STR-1203,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1203,Scholar Footwear Trainer,33,33,0,100.0
+STR-1219,Femme Footwear Boot Collection,40,40,0,100.0
+STR-1219,Femme Footwear Court Casual,40,40,0,100.0
+STR-1219,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1219,Femme Footwear Modern Legend,23,23,0,100.0
+STR-1219,Femme Footwear Retro Legend,4,4,0,100.0
+STR-1219,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1219,Junior Apparel Printed Tees,21,21,0,100.0
+STR-1219,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1219,Scholar Footwear Canvas Styles,29,29,0,100.0
+STR-1219,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1219,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1219,Scholar Footwear Hardcourt,40,40,0,100.0
+STR-1219,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1219,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1219,Scholar Footwear Sandals,39,39,0,100.0
+STR-1219,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1219,Scholar Footwear Trainer,33,33,0,100.0
+STR-1222,Femme Footwear Boot Collection,40,40,0,100.0
+STR-1222,Femme Footwear Court Casual,40,40,0,100.0
+STR-1222,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1222,Femme Footwear Modern Legend,40,40,0,100.0
+STR-1222,Femme Footwear Retro Legend,40,40,0,100.0
+STR-1222,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1222,Junior Apparel Cozy Pullovers,36,36,0,100.0
+STR-1222,Junior Apparel Cozy Trousers,37,37,0,100.0
+STR-1222,Junior Apparel Crew Tees,40,40,0,100.0
+STR-1222,Junior Apparel Crop Pants,40,40,0,100.0
+STR-1222,Junior Apparel Denim Classics,38,38,0,100.0
+STR-1222,Junior Apparel Gift Bundles,39,39,0,100.0
+STR-1222,Junior Apparel Light Shells,33,33,0,100.0
+STR-1222,Junior Apparel Miscellany,37,37,0,100.0
+STR-1222,Junior Apparel Outer Shells,20,20,0,100.0
+STR-1222,Junior Apparel Printed Tees,40,40,0,100.0
+STR-1222,Junior Apparel Trousers,39,39,0,100.0
+STR-1222,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1222,Scholar Footwear Canvas Styles,31,31,0,100.0
+STR-1222,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1222,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1222,Scholar Footwear Hardcourt,38,38,0,100.0
+STR-1222,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1222,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1222,Scholar Footwear Sandals,38,38,0,100.0
+STR-1222,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1222,Scholar Footwear Trainer,33,33,0,100.0
+STR-1229,Femme Footwear Boot Collection,40,40,0,100.0
+STR-1229,Femme Footwear Court Casual,40,40,0,100.0
+STR-1229,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1229,Femme Footwear Modern Legend,40,40,0,100.0
+STR-1229,Femme Footwear Retro Legend,40,40,0,100.0
+STR-1229,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1229,Junior Apparel Cozy Pullovers,9,9,0,100.0
+STR-1229,Junior Apparel Cozy Trousers,7,7,0,100.0
+STR-1229,Junior Apparel Denim Classics,7,7,0,100.0
+STR-1229,Junior Apparel Printed Tees,10,10,0,100.0
+STR-1229,Junior Apparel Trousers,9,9,0,100.0
+STR-1229,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1229,Scholar Footwear Canvas Styles,38,38,0,100.0
+STR-1229,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1229,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1229,Scholar Footwear Hardcourt,40,40,0,100.0
+STR-1229,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1229,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1229,Scholar Footwear Sandals,40,40,0,100.0
+STR-1229,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1229,Scholar Footwear Trainer,33,33,0,100.0
+STR-1234,Femme Footwear Court Casual,40,40,0,100.0
+STR-1234,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1234,Femme Footwear Modern Legend,8,8,0,100.0
+STR-1234,Femme Footwear Retro Legend,4,4,0,100.0
+STR-1234,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1234,Junior Apparel Cozy Pullovers,29,29,0,100.0
+STR-1234,Junior Apparel Cozy Trousers,29,29,0,100.0
+STR-1234,Junior Apparel Trousers,6,6,0,100.0
+STR-1234,Scholar Footwear Boot Collection,39,39,0,100.0
+STR-1234,Scholar Footwear Canvas Styles,31,31,0,100.0
+STR-1234,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1234,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1234,Scholar Footwear Hardcourt,39,39,0,100.0
+STR-1234,Scholar Footwear Modern Legend,38,38,0,100.0
+STR-1234,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1234,Scholar Footwear Sandals,39,39,0,100.0
+STR-1234,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1234,Scholar Footwear Trainer,33,33,0,100.0
+STR-1235,Femme Footwear Boot Collection,25,31,6,80.64516129032258
+STR-1235,Femme Footwear Court Casual,40,40,0,100.0
+STR-1235,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1235,Femme Footwear Modern Legend,31,31,0,100.0
+STR-1235,Femme Footwear Retro Legend,40,40,0,100.0
+STR-1235,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1235,Junior Apparel Light Shells,9,9,0,100.0
+STR-1235,Junior Apparel Miscellany,29,29,0,100.0
+STR-1235,Scholar Footwear Boot Collection,39,39,0,100.0
+STR-1235,Scholar Footwear Canvas Styles,34,34,0,100.0
+STR-1235,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1235,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1235,Scholar Footwear Hardcourt,40,40,0,100.0
+STR-1235,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1235,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1235,Scholar Footwear Sandals,40,40,0,100.0
+STR-1235,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1235,Scholar Footwear Trainer,36,36,0,100.0
+STR-1237,Femme Footwear Boot Collection,6,6,0,100.0
+STR-1237,Femme Footwear Court Casual,40,40,0,100.0
+STR-1237,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1237,Femme Footwear Modern Legend,8,8,0,100.0
+STR-1237,Femme Footwear Retro Legend,6,6,0,100.0
+STR-1237,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1237,Junior Apparel Cozy Pullovers,39,39,0,100.0
+STR-1237,Junior Apparel Cozy Trousers,38,38,0,100.0
+STR-1237,Junior Apparel Crew Tees,40,40,0,100.0
+STR-1237,Junior Apparel Crop Pants,40,40,0,100.0
+STR-1237,Junior Apparel Denim Classics,39,39,0,100.0
+STR-1237,Junior Apparel Gift Bundles,38,38,0,100.0
+STR-1237,Junior Apparel Light Shells,22,22,0,100.0
+STR-1237,Junior Apparel Miscellany,38,38,0,100.0
+STR-1237,Junior Apparel Printed Tees,40,40,0,100.0
+STR-1237,Junior Apparel Trousers,39,39,0,100.0
+STR-1237,Scholar Footwear Boot Collection,39,39,0,100.0
+STR-1237,Scholar Footwear Canvas Styles,38,38,0,100.0
+STR-1237,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1237,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1237,Scholar Footwear Hardcourt,39,39,0,100.0
+STR-1237,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1237,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1237,Scholar Footwear Sandals,40,40,0,100.0
+STR-1237,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1237,Scholar Footwear Trainer,33,33,0,100.0
+STR-1253,Femme Footwear Boot Collection,12,12,0,100.0
+STR-1253,Femme Footwear Court Casual,40,40,0,100.0
+STR-1253,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1253,Femme Footwear Modern Legend,40,40,0,100.0
+STR-1253,Femme Footwear Retro Legend,40,40,0,100.0
+STR-1253,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1253,Junior Apparel Cozy Pullovers,40,40,0,100.0
+STR-1253,Junior Apparel Cozy Trousers,40,40,0,100.0
+STR-1253,Junior Apparel Crew Tees,40,40,0,100.0
+STR-1253,Junior Apparel Crop Pants,39,39,0,100.0
+STR-1253,Junior Apparel Denim Classics,38,38,0,100.0
+STR-1253,Junior Apparel Gift Bundles,39,39,0,100.0
+STR-1253,Junior Apparel Light Shells,32,32,0,100.0
+STR-1253,Junior Apparel Miscellany,37,37,0,100.0
+STR-1253,Junior Apparel Printed Tees,40,40,0,100.0
+STR-1253,Junior Apparel Trousers,39,39,0,100.0
+STR-1253,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1253,Scholar Footwear Canvas Styles,31,31,0,100.0
+STR-1253,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1253,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1253,Scholar Footwear Hardcourt,39,39,0,100.0
+STR-1253,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1253,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1253,Scholar Footwear Sandals,39,39,0,100.0
+STR-1253,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1253,Scholar Footwear Trainer,36,36,0,100.0
+STR-1255,Femme Footwear Boot Collection,40,40,0,100.0
+STR-1255,Femme Footwear Court Casual,40,40,0,100.0
+STR-1255,Femme Footwear Flight Classic,38,38,0,100.0
+STR-1255,Femme Footwear Modern Legend,8,8,0,100.0
+STR-1255,Femme Footwear Retro Legend,5,14,9,35.714285714285715
+STR-1255,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1255,Junior Apparel Cozy Pullovers,38,38,0,100.0
+STR-1255,Junior Apparel Cozy Trousers,37,37,0,100.0
+STR-1255,Junior Apparel Crew Tees,40,40,0,100.0
+STR-1255,Junior Apparel Crop Pants,40,40,0,100.0
+STR-1255,Junior Apparel Denim Classics,29,29,0,100.0
+STR-1255,Junior Apparel Gift Bundles,39,39,0,100.0
+STR-1255,Junior Apparel Light Shells,32,32,0,100.0
+STR-1255,Junior Apparel Miscellany,38,38,0,100.0
+STR-1255,Junior Apparel Outer Shells,18,18,0,100.0
+STR-1255,Junior Apparel Printed Tees,40,40,0,100.0
+STR-1255,Junior Apparel Trousers,39,39,0,100.0
+STR-1255,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1255,Scholar Footwear Canvas Styles,40,40,0,100.0
+STR-1255,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1255,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1255,Scholar Footwear Hardcourt,25,25,0,100.0
+STR-1255,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1255,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1255,Scholar Footwear Sandals,40,40,0,100.0
+STR-1255,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1255,Scholar Footwear Trainer,33,33,0,100.0
+STR-1305,Femme Footwear Boot Collection,40,40,0,100.0
+STR-1305,Femme Footwear Court Casual,40,40,0,100.0
+STR-1305,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1305,Femme Footwear Modern Legend,6,6,0,100.0
+STR-1305,Femme Footwear Retro Legend,4,6,2,66.66666666666667
+STR-1305,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1305,Junior Apparel Crop Pants,20,20,0,100.0
+STR-1305,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1305,Scholar Footwear Canvas Styles,40,40,0,100.0
+STR-1305,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1305,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1305,Scholar Footwear Hardcourt,40,40,0,100.0
+STR-1305,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1305,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1305,Scholar Footwear Sandals,39,39,0,100.0
+STR-1305,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1305,Scholar Footwear Trainer,32,33,1,96.96969696969697
+STR-1308,Femme Footwear Boot Collection,15,15,0,100.0
+STR-1308,Femme Footwear Court Casual,40,40,0,100.0
+STR-1308,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1308,Femme Footwear Modern Legend,21,29,8,72.41379310344827
+STR-1308,Femme Footwear Retro Legend,22,22,0,100.0
+STR-1308,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1308,Junior Apparel Cozy Pullovers,40,40,0,100.0
+STR-1308,Junior Apparel Cozy Trousers,38,38,0,100.0
+STR-1308,Junior Apparel Crew Tees,40,40,0,100.0
+STR-1308,Junior Apparel Crop Pants,40,40,0,100.0
+STR-1308,Junior Apparel Denim Classics,38,39,1,97.43589743589743
+STR-1308,Junior Apparel Gift Bundles,40,40,0,100.0
+STR-1308,Junior Apparel Light Shells,22,32,10,68.75
+STR-1308,Junior Apparel Miscellany,34,34,0,100.0
+STR-1308,Junior Apparel Printed Tees,40,40,0,100.0
+STR-1308,Junior Apparel Trousers,39,39,0,100.0
+STR-1308,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1308,Scholar Footwear Canvas Styles,31,31,0,100.0
+STR-1308,Scholar Footwear Court Casual,39,39,0,100.0
+STR-1308,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1308,Scholar Footwear Hardcourt,35,35,0,100.0
+STR-1308,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1308,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1308,Scholar Footwear Sandals,35,35,0,100.0
+STR-1308,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1308,Scholar Footwear Trainer,33,33,0,100.0
+STR-1335,Femme Footwear Boot Collection,40,40,0,100.0
+STR-1335,Femme Footwear Court Casual,40,40,0,100.0
+STR-1335,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1335,Femme Footwear Modern Legend,35,35,0,100.0
+STR-1335,Femme Footwear Retro Legend,6,6,0,100.0
+STR-1335,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1335,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1335,Scholar Footwear Canvas Styles,39,39,0,100.0
+STR-1335,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1335,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1335,Scholar Footwear Hardcourt,33,33,0,100.0
+STR-1335,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1335,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1335,Scholar Footwear Sandals,40,40,0,100.0
+STR-1335,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1335,Scholar Footwear Trainer,33,33,0,100.0
+STR-1338,Femme Footwear Boot Collection,40,40,0,100.0
+STR-1338,Femme Footwear Court Casual,40,40,0,100.0
+STR-1338,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1338,Femme Footwear Modern Legend,6,6,0,100.0
+STR-1338,Femme Footwear Retro Legend,2,2,0,100.0
+STR-1338,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1338,Junior Apparel Light Shells,22,22,0,100.0
+STR-1338,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1338,Scholar Footwear Canvas Styles,38,38,0,100.0
+STR-1338,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1338,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1338,Scholar Footwear Hardcourt,40,40,0,100.0
+STR-1338,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1338,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1338,Scholar Footwear Sandals,39,39,0,100.0
+STR-1338,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1338,Scholar Footwear Trainer,33,33,0,100.0
+STR-1344,Femme Footwear Boot Collection,40,40,0,100.0
+STR-1344,Femme Footwear Court Casual,40,40,0,100.0
+STR-1344,Femme Footwear Flight Classic,37,37,0,100.0
+STR-1344,Femme Footwear Modern Legend,8,8,0,100.0
+STR-1344,Femme Footwear Retro Legend,6,6,0,100.0
+STR-1344,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1344,Junior Apparel Cozy Pullovers,11,11,0,100.0
+STR-1344,Junior Apparel Cozy Trousers,20,20,0,100.0
+STR-1344,Junior Apparel Crew Tees,20,20,0,100.0
+STR-1344,Junior Apparel Printed Tees,38,38,0,100.0
+STR-1344,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1344,Scholar Footwear Canvas Styles,38,38,0,100.0
+STR-1344,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1344,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1344,Scholar Footwear Hardcourt,39,39,0,100.0
+STR-1344,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1344,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1344,Scholar Footwear Sandals,39,39,0,100.0
+STR-1344,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1344,Scholar Footwear Trainer,33,33,0,100.0
+STR-1348,Femme Footwear Boot Collection,40,40,0,100.0
+STR-1348,Femme Footwear Court Casual,40,40,0,100.0
+STR-1348,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1348,Femme Footwear Modern Legend,28,28,0,100.0
+STR-1348,Femme Footwear Retro Legend,7,7,0,100.0
+STR-1348,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1348,Junior Apparel Cozy Pullovers,40,40,0,100.0
+STR-1348,Junior Apparel Cozy Trousers,40,40,0,100.0
+STR-1348,Junior Apparel Crew Tees,40,40,0,100.0
+STR-1348,Junior Apparel Crop Pants,40,40,0,100.0
+STR-1348,Junior Apparel Denim Classics,38,38,0,100.0
+STR-1348,Junior Apparel Gift Bundles,40,40,0,100.0
+STR-1348,Junior Apparel Light Shells,36,36,0,100.0
+STR-1348,Junior Apparel Miscellany,37,37,0,100.0
+STR-1348,Junior Apparel Outer Shells,23,23,0,100.0
+STR-1348,Junior Apparel Printed Tees,40,40,0,100.0
+STR-1348,Junior Apparel Trousers,39,39,0,100.0
+STR-1348,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1348,Scholar Footwear Canvas Styles,40,40,0,100.0
+STR-1348,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1348,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1348,Scholar Footwear Hardcourt,37,37,0,100.0
+STR-1348,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1348,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1348,Scholar Footwear Sandals,40,40,0,100.0
+STR-1348,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1348,Scholar Footwear Trainer,33,33,0,100.0
+STR-1350,Femme Footwear Boot Collection,40,40,0,100.0
+STR-1350,Femme Footwear Court Casual,40,40,0,100.0
+STR-1350,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1350,Femme Footwear Modern Legend,40,40,0,100.0
+STR-1350,Femme Footwear Retro Legend,5,6,1,83.33333333333333
+STR-1350,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1350,Junior Apparel Crew Tees,2,2,0,100.0
+STR-1350,Junior Apparel Printed Tees,30,30,0,100.0
+STR-1350,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1350,Scholar Footwear Canvas Styles,31,31,0,100.0
+STR-1350,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1350,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1350,Scholar Footwear Hardcourt,36,36,0,100.0
+STR-1350,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1350,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1350,Scholar Footwear Sandals,38,38,0,100.0
+STR-1350,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1350,Scholar Footwear Trainer,33,33,0,100.0
+STR-1353,Femme Footwear Boot Collection,40,40,0,100.0
+STR-1353,Femme Footwear Court Casual,40,40,0,100.0
+STR-1353,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1353,Femme Footwear Modern Legend,8,8,0,100.0
+STR-1353,Femme Footwear Retro Legend,5,5,0,100.0
+STR-1353,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1353,Junior Apparel Crew Tees,12,12,0,100.0
+STR-1353,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1353,Scholar Footwear Canvas Styles,38,38,0,100.0
+STR-1353,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1353,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1353,Scholar Footwear Hardcourt,39,39,0,100.0
+STR-1353,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1353,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1353,Scholar Footwear Sandals,39,39,0,100.0
+STR-1353,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1353,Scholar Footwear Trainer,33,33,0,100.0
+STR-1369,Femme Footwear Court Casual,40,40,0,100.0
+STR-1369,Femme Footwear Flight Classic,40,40,0,100.0
+STR-1369,Femme Footwear Modern Legend,31,32,1,96.875
+STR-1369,Femme Footwear Retro Legend,5,6,1,83.33333333333333
+STR-1369,Femme Footwear Trailblazer,40,40,0,100.0
+STR-1369,Junior Apparel Gift Bundles,9,9,0,100.0
+STR-1369,Scholar Footwear Boot Collection,40,40,0,100.0
+STR-1369,Scholar Footwear Canvas Styles,38,38,0,100.0
+STR-1369,Scholar Footwear Court Casual,40,40,0,100.0
+STR-1369,Scholar Footwear Flight Classic,40,40,0,100.0
+STR-1369,Scholar Footwear Hardcourt,26,26,0,100.0
+STR-1369,Scholar Footwear Modern Legend,40,40,0,100.0
+STR-1369,Scholar Footwear Retro Legend,40,40,0,100.0
+STR-1369,Scholar Footwear Sandals,36,36,0,100.0
+STR-1369,Scholar Footwear Trailblazer,40,40,0,100.0
+STR-1369,Scholar Footwear Trainer,33,33,0,100.0

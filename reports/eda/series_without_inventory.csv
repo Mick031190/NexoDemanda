@@ -1,0 +1,6 @@
+Store,Product Category,first_week,last_week,weeks_observed,weeks_expected,missing_weeks,continuity_pct
+STR-1148,Femme Footwear Boot Collection,2026-01-05,2026-02-16,2,7,5,28.571428571428573
+STR-1219,Junior Apparel Crew Tees,2026-02-16,2026-02-16,1,1,0,100.0
+STR-1305,Junior Apparel Trousers,2025-07-28,2025-07-28,1,1,0,100.0
+STR-1353,Junior Apparel Cozy Trousers,2025-08-11,2025-08-11,1,1,0,100.0
+STR-1353,Junior Apparel Gift Bundles,2025-08-25,2025-08-25,1,1,0,100.0

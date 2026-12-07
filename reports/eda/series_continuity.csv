@@ -1,0 +1,882 @@
+Store,Product Category,first_week,last_week,weeks_observed,weeks_expected,missing_weeks,continuity_pct
+STR-1006,Femme Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1006,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1006,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1006,Femme Footwear Modern Legend,2025-06-02,2026-03-02,14,40,26,35.0
+STR-1006,Femme Footwear Retro Legend,2025-07-14,2026-03-02,32,34,2,94.11764705882354
+STR-1006,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1006,Junior Apparel Cozy Pullovers,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1006,Junior Apparel Cozy Trousers,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1006,Junior Apparel Crew Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1006,Junior Apparel Crop Pants,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1006,Junior Apparel Denim Classics,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1006,Junior Apparel Gift Bundles,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1006,Junior Apparel Light Shells,2025-06-30,2026-03-02,36,36,0,100.0
+STR-1006,Junior Apparel Miscellany,2025-06-02,2026-03-02,37,40,3,92.5
+STR-1006,Junior Apparel Outer Shells,2025-09-29,2026-02-23,22,22,0,100.0
+STR-1006,Junior Apparel Printed Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1006,Junior Apparel Trousers,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1006,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1006,Scholar Footwear Canvas Styles,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1006,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1006,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1006,Scholar Footwear Hardcourt,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1006,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1006,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1006,Scholar Footwear Sandals,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1006,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1006,Scholar Footwear Trainer,2025-06-30,2026-03-02,36,36,0,100.0
+STR-1010,Femme Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1010,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1010,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1010,Femme Footwear Modern Legend,2025-07-07,2026-03-02,35,35,0,100.0
+STR-1010,Femme Footwear Retro Legend,2025-09-29,2026-03-02,23,23,0,100.0
+STR-1010,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1010,Junior Apparel Cozy Pullovers,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1010,Junior Apparel Cozy Trousers,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1010,Junior Apparel Crew Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1010,Junior Apparel Crop Pants,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1010,Junior Apparel Denim Classics,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1010,Junior Apparel Gift Bundles,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1010,Junior Apparel Light Shells,2025-06-30,2026-03-02,36,36,0,100.0
+STR-1010,Junior Apparel Miscellany,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1010,Junior Apparel Outer Shells,2025-09-29,2026-03-02,23,23,0,100.0
+STR-1010,Junior Apparel Printed Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1010,Junior Apparel Trousers,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1010,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1010,Scholar Footwear Canvas Styles,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1010,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1010,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,39,40,1,97.5
+STR-1010,Scholar Footwear Hardcourt,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1010,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1010,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1010,Scholar Footwear Sandals,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1010,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1010,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1026,Femme Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1026,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1026,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1026,Femme Footwear Modern Legend,2025-09-29,2026-03-02,23,23,0,100.0
+STR-1026,Femme Footwear Retro Legend,2025-11-03,2026-02-16,6,16,10,37.5
+STR-1026,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1026,Junior Apparel Printed Tees,2025-06-23,2026-03-02,37,37,0,100.0
+STR-1026,Junior Apparel Trousers,2025-09-15,2026-01-05,17,17,0,100.0
+STR-1026,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1026,Scholar Footwear Canvas Styles,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1026,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1026,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1026,Scholar Footwear Hardcourt,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1026,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1026,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1026,Scholar Footwear Sandals,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1026,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1026,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1038,Femme Footwear Boot Collection,2026-01-12,2026-03-02,8,8,0,100.0
+STR-1038,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1038,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1038,Femme Footwear Modern Legend,2025-09-01,2026-03-02,27,27,0,100.0
+STR-1038,Femme Footwear Retro Legend,2026-01-19,2026-03-02,7,7,0,100.0
+STR-1038,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1038,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1038,Scholar Footwear Canvas Styles,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1038,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1038,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1038,Scholar Footwear Hardcourt,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1038,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1038,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1038,Scholar Footwear Sandals,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1038,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1038,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1044,Femme Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1044,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1044,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1044,Femme Footwear Modern Legend,2025-07-07,2026-03-02,35,35,0,100.0
+STR-1044,Femme Footwear Retro Legend,2026-01-19,2026-03-02,7,7,0,100.0
+STR-1044,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1044,Junior Apparel Cozy Pullovers,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1044,Junior Apparel Cozy Trousers,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1044,Junior Apparel Crew Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1044,Junior Apparel Crop Pants,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1044,Junior Apparel Denim Classics,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1044,Junior Apparel Gift Bundles,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1044,Junior Apparel Light Shells,2025-07-28,2026-03-02,32,32,0,100.0
+STR-1044,Junior Apparel Miscellany,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1044,Junior Apparel Outer Shells,2025-09-29,2026-03-02,23,23,0,100.0
+STR-1044,Junior Apparel Printed Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1044,Junior Apparel Trousers,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1044,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1044,Scholar Footwear Canvas Styles,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1044,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1044,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1044,Scholar Footwear Hardcourt,2025-06-09,2026-03-02,38,39,1,97.43589743589743
+STR-1044,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1044,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1044,Scholar Footwear Sandals,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1044,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1044,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1074,Femme Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1074,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1074,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1074,Femme Footwear Modern Legend,2025-07-07,2026-03-02,35,35,0,100.0
+STR-1074,Femme Footwear Retro Legend,2025-08-11,2026-03-02,27,30,3,90.0
+STR-1074,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1074,Junior Apparel Cozy Pullovers,2025-12-15,2026-01-05,4,4,0,100.0
+STR-1074,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1074,Scholar Footwear Canvas Styles,2025-06-16,2026-03-02,32,38,6,84.21052631578948
+STR-1074,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1074,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1074,Scholar Footwear Hardcourt,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1074,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1074,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1074,Scholar Footwear Sandals,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1074,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1074,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1075,Femme Footwear Boot Collection,2026-01-19,2026-03-02,7,7,0,100.0
+STR-1075,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1075,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1075,Femme Footwear Modern Legend,2025-10-06,2026-03-02,16,22,6,72.72727272727273
+STR-1075,Femme Footwear Retro Legend,2025-10-06,2026-03-02,22,22,0,100.0
+STR-1075,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1075,Junior Apparel Cozy Pullovers,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1075,Junior Apparel Cozy Trousers,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1075,Junior Apparel Crew Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1075,Junior Apparel Crop Pants,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1075,Junior Apparel Denim Classics,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1075,Junior Apparel Gift Bundles,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1075,Junior Apparel Light Shells,2025-06-30,2026-03-02,36,36,0,100.0
+STR-1075,Junior Apparel Miscellany,2025-06-16,2026-01-05,28,30,2,93.33333333333333
+STR-1075,Junior Apparel Printed Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1075,Junior Apparel Trousers,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1075,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1075,Scholar Footwear Canvas Styles,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1075,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1075,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1075,Scholar Footwear Hardcourt,2025-08-04,2026-03-02,31,31,0,100.0
+STR-1075,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1075,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1075,Scholar Footwear Sandals,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1075,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1075,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1080,Femme Footwear Boot Collection,2025-12-15,2026-03-02,12,12,0,100.0
+STR-1080,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1080,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1080,Femme Footwear Modern Legend,2025-06-02,2026-03-02,35,40,5,87.5
+STR-1080,Femme Footwear Retro Legend,2025-09-29,2026-03-02,8,23,15,34.78260869565217
+STR-1080,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1080,Junior Apparel Crew Tees,2026-03-02,2026-03-02,1,1,0,100.0
+STR-1080,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1080,Scholar Footwear Canvas Styles,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1080,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1080,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1080,Scholar Footwear Hardcourt,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1080,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1080,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1080,Scholar Footwear Sandals,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1080,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1080,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1082,Femme Footwear Boot Collection,2025-10-27,2026-01-12,12,12,0,100.0
+STR-1082,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1082,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1082,Femme Footwear Modern Legend,2025-06-23,2026-03-02,24,37,13,64.86486486486487
+STR-1082,Femme Footwear Retro Legend,2026-01-19,2026-02-16,5,5,0,100.0
+STR-1082,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1082,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1082,Scholar Footwear Canvas Styles,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1082,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1082,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1082,Scholar Footwear Hardcourt,2025-06-30,2026-03-02,36,36,0,100.0
+STR-1082,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1082,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1082,Scholar Footwear Sandals,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1082,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1082,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1085,Femme Footwear Boot Collection,2026-01-12,2026-01-26,3,3,0,100.0
+STR-1085,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1085,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1085,Femme Footwear Modern Legend,2026-01-26,2026-03-02,6,6,0,100.0
+STR-1085,Femme Footwear Retro Legend,2026-01-19,2026-02-09,4,4,0,100.0
+STR-1085,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1085,Junior Apparel Crew Tees,2025-10-06,2026-03-02,22,22,0,100.0
+STR-1085,Scholar Footwear Boot Collection,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1085,Scholar Footwear Canvas Styles,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1085,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1085,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1085,Scholar Footwear Hardcourt,2025-06-30,2026-03-02,36,36,0,100.0
+STR-1085,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1085,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1085,Scholar Footwear Sandals,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1085,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1085,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1094,Femme Footwear Boot Collection,2025-10-06,2026-03-02,22,22,0,100.0
+STR-1094,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1094,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1094,Femme Footwear Modern Legend,2025-06-02,2026-03-02,33,40,7,82.5
+STR-1094,Femme Footwear Retro Legend,2025-10-06,2026-03-02,22,22,0,100.0
+STR-1094,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1094,Junior Apparel Cozy Pullovers,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1094,Junior Apparel Cozy Trousers,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1094,Junior Apparel Crew Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1094,Junior Apparel Crop Pants,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1094,Junior Apparel Denim Classics,2025-06-02,2026-03-02,29,40,11,72.5
+STR-1094,Junior Apparel Gift Bundles,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1094,Junior Apparel Light Shells,2025-07-28,2026-03-02,32,32,0,100.0
+STR-1094,Junior Apparel Miscellany,2025-06-23,2026-03-02,25,37,12,67.56756756756756
+STR-1094,Junior Apparel Printed Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1094,Junior Apparel Trousers,2025-06-30,2026-03-02,36,36,0,100.0
+STR-1094,Scholar Footwear Boot Collection,2025-08-04,2026-03-02,31,31,0,100.0
+STR-1094,Scholar Footwear Canvas Styles,2025-07-07,2026-03-02,33,35,2,94.28571428571429
+STR-1094,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1094,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1094,Scholar Footwear Hardcourt,2025-06-02,2026-03-02,38,40,2,95.0
+STR-1094,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1094,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1094,Scholar Footwear Sandals,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1094,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1094,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1105,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1105,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1105,Femme Footwear Modern Legend,2025-07-14,2026-03-02,12,34,22,35.294117647058826
+STR-1105,Femme Footwear Retro Legend,2026-01-19,2026-03-02,7,7,0,100.0
+STR-1105,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1105,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1105,Scholar Footwear Canvas Styles,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1105,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1105,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1105,Scholar Footwear Hardcourt,2025-08-04,2026-03-02,31,31,0,100.0
+STR-1105,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1105,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1105,Scholar Footwear Sandals,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1105,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1105,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1107,Femme Footwear Boot Collection,2025-10-20,2026-03-02,11,20,9,55.0
+STR-1107,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1107,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1107,Femme Footwear Modern Legend,2025-08-04,2026-03-02,24,31,7,77.41935483870968
+STR-1107,Femme Footwear Retro Legend,2025-08-11,2026-03-02,27,30,3,90.0
+STR-1107,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1107,Junior Apparel Cozy Pullovers,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1107,Junior Apparel Cozy Trousers,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1107,Junior Apparel Crew Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1107,Junior Apparel Crop Pants,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1107,Junior Apparel Denim Classics,2025-08-18,2026-03-02,29,29,0,100.0
+STR-1107,Junior Apparel Gift Bundles,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1107,Junior Apparel Light Shells,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1107,Junior Apparel Miscellany,2025-06-16,2026-03-02,36,38,2,94.73684210526316
+STR-1107,Junior Apparel Outer Shells,2025-09-29,2026-03-02,23,23,0,100.0
+STR-1107,Junior Apparel Printed Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1107,Junior Apparel Trousers,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1107,Scholar Footwear Boot Collection,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1107,Scholar Footwear Canvas Styles,2025-06-09,2026-03-02,33,39,6,84.61538461538461
+STR-1107,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1107,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1107,Scholar Footwear Hardcourt,2025-06-23,2026-03-02,35,37,2,94.5945945945946
+STR-1107,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1107,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1107,Scholar Footwear Sandals,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1107,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1107,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1109,Femme Footwear Boot Collection,2025-12-22,2025-12-22,1,1,0,100.0
+STR-1109,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1109,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1109,Femme Footwear Modern Legend,2025-06-02,2026-03-02,33,40,7,82.5
+STR-1109,Femme Footwear Retro Legend,2025-10-27,2026-03-02,19,19,0,100.0
+STR-1109,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1109,Junior Apparel Cozy Pullovers,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1109,Junior Apparel Cozy Trousers,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1109,Junior Apparel Crew Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1109,Junior Apparel Crop Pants,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1109,Junior Apparel Denim Classics,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1109,Junior Apparel Gift Bundles,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1109,Junior Apparel Light Shells,2025-07-28,2026-03-02,32,32,0,100.0
+STR-1109,Junior Apparel Miscellany,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1109,Junior Apparel Outer Shells,2025-09-29,2026-03-02,23,23,0,100.0
+STR-1109,Junior Apparel Printed Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1109,Junior Apparel Trousers,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1109,Scholar Footwear Boot Collection,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1109,Scholar Footwear Canvas Styles,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1109,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1109,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1109,Scholar Footwear Hardcourt,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1109,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1109,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1109,Scholar Footwear Sandals,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1109,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1109,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1114,Femme Footwear Boot Collection,2026-01-19,2026-01-26,2,2,0,100.0
+STR-1114,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1114,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1114,Femme Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1114,Femme Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1114,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1114,Junior Apparel Cozy Pullovers,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1114,Junior Apparel Cozy Trousers,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1114,Junior Apparel Crew Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1114,Junior Apparel Crop Pants,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1114,Junior Apparel Denim Classics,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1114,Junior Apparel Gift Bundles,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1114,Junior Apparel Light Shells,2025-06-02,2026-03-02,28,40,12,70.0
+STR-1114,Junior Apparel Miscellany,2025-07-07,2026-03-02,13,35,22,37.142857142857146
+STR-1114,Junior Apparel Outer Shells,2025-09-29,2026-03-02,23,23,0,100.0
+STR-1114,Junior Apparel Printed Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1114,Junior Apparel Trousers,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1114,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1114,Scholar Footwear Canvas Styles,2025-08-04,2026-03-02,31,31,0,100.0
+STR-1114,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1114,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1114,Scholar Footwear Hardcourt,2025-07-07,2026-03-02,28,35,7,80.0
+STR-1114,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1114,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1114,Scholar Footwear Sandals,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1114,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1114,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1145,Femme Footwear Boot Collection,2026-02-16,2026-03-02,3,3,0,100.0
+STR-1145,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1145,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1145,Femme Footwear Modern Legend,2025-09-29,2026-03-02,21,23,2,91.30434782608695
+STR-1145,Femme Footwear Retro Legend,2026-01-19,2026-03-02,7,7,0,100.0
+STR-1145,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1145,Junior Apparel Cozy Pullovers,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1145,Junior Apparel Cozy Trousers,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1145,Junior Apparel Crew Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1145,Junior Apparel Crop Pants,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1145,Junior Apparel Denim Classics,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1145,Junior Apparel Gift Bundles,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1145,Junior Apparel Light Shells,2025-07-28,2026-03-02,32,32,0,100.0
+STR-1145,Junior Apparel Miscellany,2025-06-23,2026-03-02,37,37,0,100.0
+STR-1145,Junior Apparel Outer Shells,2025-09-29,2026-03-02,23,23,0,100.0
+STR-1145,Junior Apparel Printed Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1145,Junior Apparel Trousers,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1145,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1145,Scholar Footwear Canvas Styles,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1145,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1145,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1145,Scholar Footwear Hardcourt,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1145,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1145,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1145,Scholar Footwear Sandals,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1145,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1145,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1148,Femme Footwear Boot Collection,2026-01-05,2026-02-16,2,7,5,28.571428571428573
+STR-1148,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1148,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1148,Femme Footwear Modern Legend,2025-09-22,2026-03-02,8,24,16,33.333333333333336
+STR-1148,Femme Footwear Retro Legend,2025-07-14,2026-03-02,30,34,4,88.23529411764706
+STR-1148,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1148,Junior Apparel Cozy Pullovers,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1148,Junior Apparel Cozy Trousers,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1148,Junior Apparel Crew Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1148,Junior Apparel Crop Pants,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1148,Junior Apparel Denim Classics,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1148,Junior Apparel Gift Bundles,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1148,Junior Apparel Light Shells,2025-07-28,2026-03-02,30,32,2,93.75
+STR-1148,Junior Apparel Miscellany,2025-06-23,2026-03-02,37,37,0,100.0
+STR-1148,Junior Apparel Outer Shells,2025-09-29,2026-03-02,23,23,0,100.0
+STR-1148,Junior Apparel Printed Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1148,Junior Apparel Trousers,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1148,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1148,Scholar Footwear Canvas Styles,2025-07-28,2026-03-02,32,32,0,100.0
+STR-1148,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1148,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1148,Scholar Footwear Hardcourt,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1148,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1148,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1148,Scholar Footwear Sandals,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1148,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1148,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1149,Femme Footwear Boot Collection,2025-08-25,2026-03-02,13,28,15,46.42857142857143
+STR-1149,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1149,Femme Footwear Flight Classic,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1149,Femme Footwear Modern Legend,2025-09-01,2026-03-02,27,27,0,100.0
+STR-1149,Femme Footwear Retro Legend,2025-06-02,2026-03-02,29,40,11,72.5
+STR-1149,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1149,Junior Apparel Crew Tees,2025-06-30,2025-09-01,10,10,0,100.0
+STR-1149,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1149,Scholar Footwear Canvas Styles,2025-06-02,2026-03-02,39,40,1,97.5
+STR-1149,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1149,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1149,Scholar Footwear Hardcourt,2025-07-28,2026-03-02,30,32,2,93.75
+STR-1149,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1149,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1149,Scholar Footwear Sandals,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1149,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1149,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1157,Femme Footwear Boot Collection,2025-10-20,2025-10-20,1,1,0,100.0
+STR-1157,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1157,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1157,Femme Footwear Modern Legend,2025-09-29,2026-03-02,23,23,0,100.0
+STR-1157,Femme Footwear Retro Legend,2026-01-19,2026-02-16,5,5,0,100.0
+STR-1157,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1157,Junior Apparel Cozy Pullovers,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1157,Junior Apparel Cozy Trousers,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1157,Junior Apparel Crew Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1157,Junior Apparel Crop Pants,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1157,Junior Apparel Denim Classics,2025-09-01,2026-03-02,26,27,1,96.29629629629629
+STR-1157,Junior Apparel Gift Bundles,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1157,Junior Apparel Light Shells,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1157,Junior Apparel Miscellany,2025-06-30,2026-03-02,36,36,0,100.0
+STR-1157,Junior Apparel Outer Shells,2025-09-29,2026-01-12,16,16,0,100.0
+STR-1157,Junior Apparel Printed Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1157,Junior Apparel Trousers,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1157,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1157,Scholar Footwear Canvas Styles,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1157,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1157,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1157,Scholar Footwear Hardcourt,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1157,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1157,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1157,Scholar Footwear Sandals,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1157,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1157,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1163,Femme Footwear Boot Collection,2025-09-29,2026-03-02,23,23,0,100.0
+STR-1163,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1163,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1163,Femme Footwear Modern Legend,2025-07-07,2026-03-02,35,35,0,100.0
+STR-1163,Femme Footwear Retro Legend,2025-07-28,2026-03-02,26,32,6,81.25
+STR-1163,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1163,Junior Apparel Cozy Pullovers,2026-02-16,2026-03-02,3,3,0,100.0
+STR-1163,Junior Apparel Crew Tees,2025-06-16,2025-06-30,3,3,0,100.0
+STR-1163,Junior Apparel Crop Pants,2025-06-23,2025-09-15,13,13,0,100.0
+STR-1163,Junior Apparel Light Shells,2025-07-28,2025-12-08,20,20,0,100.0
+STR-1163,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1163,Scholar Footwear Canvas Styles,2025-06-02,2026-03-02,39,40,1,97.5
+STR-1163,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1163,Scholar Footwear Flight Classic,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1163,Scholar Footwear Hardcourt,2025-06-09,2026-03-02,37,39,2,94.87179487179488
+STR-1163,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1163,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1163,Scholar Footwear Sandals,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1163,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1163,Scholar Footwear Trainer,2025-06-30,2026-03-02,34,36,2,94.44444444444444
+STR-1194,Femme Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1194,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1194,Femme Footwear Flight Classic,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1194,Femme Footwear Modern Legend,2025-09-29,2026-03-02,23,23,0,100.0
+STR-1194,Femme Footwear Retro Legend,2025-06-02,2026-03-02,38,40,2,95.0
+STR-1194,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1194,Junior Apparel Cozy Pullovers,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1194,Junior Apparel Cozy Trousers,2025-06-23,2026-03-02,37,37,0,100.0
+STR-1194,Junior Apparel Crew Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1194,Junior Apparel Crop Pants,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1194,Junior Apparel Denim Classics,2025-06-23,2026-03-02,25,37,12,67.56756756756756
+STR-1194,Junior Apparel Gift Bundles,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1194,Junior Apparel Light Shells,2025-09-01,2026-03-02,27,27,0,100.0
+STR-1194,Junior Apparel Miscellany,2025-08-25,2026-03-02,28,28,0,100.0
+STR-1194,Junior Apparel Outer Shells,2025-09-29,2025-11-10,7,7,0,100.0
+STR-1194,Junior Apparel Printed Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1194,Junior Apparel Trousers,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1194,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1194,Scholar Footwear Canvas Styles,2025-07-07,2026-03-02,32,35,3,91.42857142857143
+STR-1194,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1194,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1194,Scholar Footwear Hardcourt,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1194,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1194,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1194,Scholar Footwear Sandals,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1194,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1194,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1198,Femme Footwear Boot Collection,2025-08-11,2026-03-02,30,30,0,100.0
+STR-1198,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1198,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1198,Femme Footwear Modern Legend,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1198,Femme Footwear Retro Legend,2025-06-02,2026-03-02,34,40,6,85.0
+STR-1198,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1198,Junior Apparel Cozy Pullovers,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1198,Junior Apparel Cozy Trousers,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1198,Junior Apparel Crew Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1198,Junior Apparel Crop Pants,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1198,Junior Apparel Denim Classics,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1198,Junior Apparel Gift Bundles,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1198,Junior Apparel Light Shells,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1198,Junior Apparel Miscellany,2025-06-30,2026-03-02,36,36,0,100.0
+STR-1198,Junior Apparel Outer Shells,2025-09-29,2026-03-02,23,23,0,100.0
+STR-1198,Junior Apparel Printed Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1198,Junior Apparel Trousers,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1198,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1198,Scholar Footwear Canvas Styles,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1198,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1198,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1198,Scholar Footwear Hardcourt,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1198,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1198,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1198,Scholar Footwear Sandals,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1198,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1198,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1203,Femme Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1203,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1203,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1203,Femme Footwear Modern Legend,2025-06-23,2025-12-22,24,27,3,88.88888888888889
+STR-1203,Femme Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1203,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1203,Junior Apparel Cozy Pullovers,2025-08-25,2025-12-29,14,19,5,73.6842105263158
+STR-1203,Junior Apparel Cozy Trousers,2025-08-25,2025-10-27,10,10,0,100.0
+STR-1203,Junior Apparel Crew Tees,2025-09-22,2025-10-27,6,6,0,100.0
+STR-1203,Junior Apparel Crop Pants,2025-07-07,2025-10-27,17,17,0,100.0
+STR-1203,Junior Apparel Trousers,2025-10-13,2026-03-02,21,21,0,100.0
+STR-1203,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1203,Scholar Footwear Canvas Styles,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1203,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1203,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1203,Scholar Footwear Hardcourt,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1203,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1203,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1203,Scholar Footwear Sandals,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1203,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1203,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1219,Femme Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1219,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1219,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1219,Femme Footwear Modern Legend,2025-09-15,2026-02-23,24,24,0,100.0
+STR-1219,Femme Footwear Retro Legend,2026-01-19,2026-02-16,5,5,0,100.0
+STR-1219,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1219,Junior Apparel Crew Tees,2026-02-16,2026-02-16,1,1,0,100.0
+STR-1219,Junior Apparel Printed Tees,2025-08-04,2025-08-04,1,1,0,100.0
+STR-1219,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1219,Scholar Footwear Canvas Styles,2025-08-18,2026-03-02,29,29,0,100.0
+STR-1219,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1219,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1219,Scholar Footwear Hardcourt,2025-08-04,2026-03-02,30,31,1,96.7741935483871
+STR-1219,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1219,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1219,Scholar Footwear Sandals,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1219,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1219,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1222,Femme Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1222,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1222,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1222,Femme Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1222,Femme Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1222,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1222,Junior Apparel Cozy Pullovers,2025-06-30,2026-03-02,36,36,0,100.0
+STR-1222,Junior Apparel Cozy Trousers,2025-06-23,2026-03-02,37,37,0,100.0
+STR-1222,Junior Apparel Crew Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1222,Junior Apparel Crop Pants,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1222,Junior Apparel Denim Classics,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1222,Junior Apparel Gift Bundles,2025-06-09,2026-02-16,37,37,0,100.0
+STR-1222,Junior Apparel Light Shells,2025-06-30,2026-02-16,34,34,0,100.0
+STR-1222,Junior Apparel Miscellany,2025-06-02,2026-02-16,38,38,0,100.0
+STR-1222,Junior Apparel Outer Shells,2025-09-29,2026-02-16,21,21,0,100.0
+STR-1222,Junior Apparel Printed Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1222,Junior Apparel Trousers,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1222,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1222,Scholar Footwear Canvas Styles,2025-08-04,2026-03-02,31,31,0,100.0
+STR-1222,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1222,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1222,Scholar Footwear Hardcourt,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1222,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1222,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1222,Scholar Footwear Sandals,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1222,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1222,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1229,Femme Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1229,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1229,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1229,Femme Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1229,Femme Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1229,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1229,Junior Apparel Cozy Pullovers,2026-01-05,2026-03-02,9,9,0,100.0
+STR-1229,Junior Apparel Cozy Trousers,2026-01-19,2026-03-02,7,7,0,100.0
+STR-1229,Junior Apparel Denim Classics,2026-01-19,2026-03-02,7,7,0,100.0
+STR-1229,Junior Apparel Printed Tees,2025-12-29,2026-03-02,10,10,0,100.0
+STR-1229,Junior Apparel Trousers,2026-01-05,2026-03-02,9,9,0,100.0
+STR-1229,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1229,Scholar Footwear Canvas Styles,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1229,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1229,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1229,Scholar Footwear Hardcourt,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1229,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1229,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1229,Scholar Footwear Sandals,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1229,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1229,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1234,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1234,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1234,Femme Footwear Modern Legend,2026-01-12,2026-03-02,8,8,0,100.0
+STR-1234,Femme Footwear Retro Legend,2026-01-26,2026-02-23,5,5,0,100.0
+STR-1234,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1234,Junior Apparel Cozy Pullovers,2025-08-18,2026-03-02,29,29,0,100.0
+STR-1234,Junior Apparel Cozy Trousers,2025-08-18,2026-03-02,29,29,0,100.0
+STR-1234,Junior Apparel Trousers,2025-09-15,2025-10-27,7,7,0,100.0
+STR-1234,Scholar Footwear Boot Collection,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1234,Scholar Footwear Canvas Styles,2025-08-04,2026-03-02,31,31,0,100.0
+STR-1234,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1234,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1234,Scholar Footwear Hardcourt,2025-06-09,2026-03-02,31,39,8,79.48717948717949
+STR-1234,Scholar Footwear Modern Legend,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1234,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1234,Scholar Footwear Sandals,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1234,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1234,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1235,Femme Footwear Boot Collection,2025-06-02,2026-01-05,27,32,5,84.375
+STR-1235,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1235,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1235,Femme Footwear Modern Legend,2025-06-02,2025-12-08,28,28,0,100.0
+STR-1235,Femme Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1235,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1235,Junior Apparel Light Shells,2025-07-28,2025-09-29,10,10,0,100.0
+STR-1235,Junior Apparel Miscellany,2025-06-16,2026-01-05,3,30,27,10.0
+STR-1235,Scholar Footwear Boot Collection,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1235,Scholar Footwear Canvas Styles,2025-07-14,2026-03-02,33,34,1,97.05882352941177
+STR-1235,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1235,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1235,Scholar Footwear Hardcourt,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1235,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1235,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1235,Scholar Footwear Sandals,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1235,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1235,Scholar Footwear Trainer,2025-06-30,2026-03-02,36,36,0,100.0
+STR-1237,Femme Footwear Boot Collection,2026-01-12,2026-03-02,7,8,1,87.5
+STR-1237,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1237,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1237,Femme Footwear Modern Legend,2026-01-12,2026-03-02,8,8,0,100.0
+STR-1237,Femme Footwear Retro Legend,2025-06-23,2026-03-02,7,37,30,18.91891891891892
+STR-1237,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1237,Junior Apparel Cozy Pullovers,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1237,Junior Apparel Cozy Trousers,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1237,Junior Apparel Crew Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1237,Junior Apparel Crop Pants,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1237,Junior Apparel Denim Classics,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1237,Junior Apparel Gift Bundles,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1237,Junior Apparel Light Shells,2025-10-06,2026-03-02,22,22,0,100.0
+STR-1237,Junior Apparel Miscellany,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1237,Junior Apparel Printed Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1237,Junior Apparel Trousers,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1237,Scholar Footwear Boot Collection,2025-07-28,2026-03-02,32,32,0,100.0
+STR-1237,Scholar Footwear Canvas Styles,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1237,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1237,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1237,Scholar Footwear Hardcourt,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1237,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1237,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1237,Scholar Footwear Sandals,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1237,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1237,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1253,Femme Footwear Boot Collection,2025-12-15,2026-03-02,12,12,0,100.0
+STR-1253,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1253,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1253,Femme Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1253,Femme Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1253,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1253,Junior Apparel Cozy Pullovers,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1253,Junior Apparel Cozy Trousers,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1253,Junior Apparel Crew Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1253,Junior Apparel Crop Pants,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1253,Junior Apparel Denim Classics,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1253,Junior Apparel Gift Bundles,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1253,Junior Apparel Light Shells,2025-06-30,2026-03-02,33,36,3,91.66666666666667
+STR-1253,Junior Apparel Miscellany,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1253,Junior Apparel Printed Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1253,Junior Apparel Trousers,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1253,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1253,Scholar Footwear Canvas Styles,2025-06-02,2026-03-02,32,40,8,80.0
+STR-1253,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1253,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1253,Scholar Footwear Hardcourt,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1253,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1253,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1253,Scholar Footwear Sandals,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1253,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1253,Scholar Footwear Trainer,2025-06-30,2026-03-02,36,36,0,100.0
+STR-1255,Femme Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1255,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1255,Femme Footwear Flight Classic,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1255,Femme Footwear Modern Legend,2026-01-12,2026-03-02,8,8,0,100.0
+STR-1255,Femme Footwear Retro Legend,2025-11-17,2026-02-23,7,15,8,46.666666666666664
+STR-1255,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1255,Junior Apparel Cozy Pullovers,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1255,Junior Apparel Cozy Trousers,2025-06-23,2026-03-02,37,37,0,100.0
+STR-1255,Junior Apparel Crew Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1255,Junior Apparel Crop Pants,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1255,Junior Apparel Denim Classics,2025-06-09,2026-03-02,30,39,9,76.92307692307692
+STR-1255,Junior Apparel Gift Bundles,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1255,Junior Apparel Light Shells,2025-06-16,2026-03-02,33,38,5,86.84210526315789
+STR-1255,Junior Apparel Miscellany,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1255,Junior Apparel Outer Shells,2025-09-29,2026-02-02,19,19,0,100.0
+STR-1255,Junior Apparel Printed Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1255,Junior Apparel Trousers,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1255,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1255,Scholar Footwear Canvas Styles,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1255,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1255,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1255,Scholar Footwear Hardcourt,2025-08-11,2026-03-02,26,30,4,86.66666666666667
+STR-1255,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1255,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1255,Scholar Footwear Sandals,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1255,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1255,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1305,Femme Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1305,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1305,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1305,Femme Footwear Modern Legend,2026-01-26,2026-03-02,6,6,0,100.0
+STR-1305,Femme Footwear Retro Legend,2026-01-26,2026-03-02,5,6,1,83.33333333333333
+STR-1305,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1305,Junior Apparel Crop Pants,2025-10-20,2026-03-02,20,20,0,100.0
+STR-1305,Junior Apparel Trousers,2025-07-28,2025-07-28,1,1,0,100.0
+STR-1305,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1305,Scholar Footwear Canvas Styles,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1305,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1305,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1305,Scholar Footwear Hardcourt,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1305,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1305,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1305,Scholar Footwear Sandals,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1305,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1305,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1308,Femme Footwear Boot Collection,2025-10-06,2026-01-26,16,17,1,94.11764705882354
+STR-1308,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1308,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1308,Femme Footwear Modern Legend,2025-08-18,2026-03-02,22,29,7,75.86206896551724
+STR-1308,Femme Footwear Retro Legend,2025-06-09,2026-03-02,23,39,16,58.97435897435897
+STR-1308,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1308,Junior Apparel Cozy Pullovers,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1308,Junior Apparel Cozy Trousers,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1308,Junior Apparel Crew Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1308,Junior Apparel Crop Pants,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1308,Junior Apparel Denim Classics,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1308,Junior Apparel Gift Bundles,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1308,Junior Apparel Light Shells,2025-07-28,2026-03-02,23,32,9,71.875
+STR-1308,Junior Apparel Miscellany,2025-06-30,2026-03-02,35,36,1,97.22222222222223
+STR-1308,Junior Apparel Printed Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1308,Junior Apparel Trousers,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1308,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1308,Scholar Footwear Canvas Styles,2025-07-14,2026-03-02,32,34,2,94.11764705882354
+STR-1308,Scholar Footwear Court Casual,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1308,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1308,Scholar Footwear Hardcourt,2025-07-07,2026-03-02,35,35,0,100.0
+STR-1308,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1308,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1308,Scholar Footwear Sandals,2025-07-07,2026-03-02,35,35,0,100.0
+STR-1308,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1308,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1335,Femme Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1335,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1335,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1335,Femme Footwear Modern Legend,2025-07-07,2026-03-02,35,35,0,100.0
+STR-1335,Femme Footwear Retro Legend,2025-12-15,2026-03-02,7,12,5,58.333333333333336
+STR-1335,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1335,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1335,Scholar Footwear Canvas Styles,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1335,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1335,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1335,Scholar Footwear Hardcourt,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1335,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1335,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1335,Scholar Footwear Sandals,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1335,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1335,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1338,Femme Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1338,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1338,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1338,Femme Footwear Modern Legend,2026-01-26,2026-03-02,6,6,0,100.0
+STR-1338,Femme Footwear Retro Legend,2026-01-26,2026-02-23,4,5,1,80.0
+STR-1338,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1338,Junior Apparel Light Shells,2025-07-28,2025-12-29,23,23,0,100.0
+STR-1338,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1338,Scholar Footwear Canvas Styles,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1338,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1338,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1338,Scholar Footwear Hardcourt,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1338,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1338,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1338,Scholar Footwear Sandals,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1338,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1338,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1344,Femme Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1344,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1344,Femme Footwear Flight Classic,2025-06-23,2026-03-02,37,37,0,100.0
+STR-1344,Femme Footwear Modern Legend,2026-01-12,2026-03-02,8,8,0,100.0
+STR-1344,Femme Footwear Retro Legend,2026-01-26,2026-03-02,6,6,0,100.0
+STR-1344,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1344,Junior Apparel Cozy Pullovers,2025-12-22,2026-03-02,11,11,0,100.0
+STR-1344,Junior Apparel Cozy Trousers,2025-10-20,2026-03-02,20,20,0,100.0
+STR-1344,Junior Apparel Crew Tees,2025-09-01,2026-03-02,21,27,6,77.77777777777777
+STR-1344,Junior Apparel Printed Tees,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1344,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1344,Scholar Footwear Canvas Styles,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1344,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1344,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1344,Scholar Footwear Hardcourt,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1344,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1344,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1344,Scholar Footwear Sandals,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1344,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1344,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1348,Femme Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1348,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1348,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1348,Femme Footwear Modern Legend,2025-08-25,2026-03-02,16,28,12,57.142857142857146
+STR-1348,Femme Footwear Retro Legend,2026-01-19,2026-03-02,7,7,0,100.0
+STR-1348,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1348,Junior Apparel Cozy Pullovers,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1348,Junior Apparel Cozy Trousers,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1348,Junior Apparel Crew Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1348,Junior Apparel Crop Pants,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1348,Junior Apparel Denim Classics,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1348,Junior Apparel Gift Bundles,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1348,Junior Apparel Light Shells,2025-06-30,2026-03-02,36,36,0,100.0
+STR-1348,Junior Apparel Miscellany,2025-06-23,2026-03-02,23,37,14,62.16216216216216
+STR-1348,Junior Apparel Outer Shells,2025-09-29,2026-03-02,23,23,0,100.0
+STR-1348,Junior Apparel Printed Tees,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1348,Junior Apparel Trousers,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1348,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1348,Scholar Footwear Canvas Styles,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1348,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1348,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1348,Scholar Footwear Hardcourt,2025-06-23,2026-03-02,37,37,0,100.0
+STR-1348,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1348,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1348,Scholar Footwear Sandals,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1348,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1348,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1350,Femme Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1350,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1350,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1350,Femme Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1350,Femme Footwear Retro Legend,2026-01-26,2026-03-02,6,6,0,100.0
+STR-1350,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1350,Junior Apparel Crew Tees,2025-12-08,2025-12-22,3,3,0,100.0
+STR-1350,Junior Apparel Printed Tees,2025-08-11,2026-03-02,14,30,16,46.666666666666664
+STR-1350,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1350,Scholar Footwear Canvas Styles,2025-07-28,2026-03-02,32,32,0,100.0
+STR-1350,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1350,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1350,Scholar Footwear Hardcourt,2025-06-23,2026-03-02,37,37,0,100.0
+STR-1350,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1350,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1350,Scholar Footwear Sandals,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1350,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1350,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1353,Femme Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1353,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1353,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1353,Femme Footwear Modern Legend,2026-01-12,2026-03-02,8,8,0,100.0
+STR-1353,Femme Footwear Retro Legend,2025-07-07,2026-03-02,7,35,28,20.0
+STR-1353,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1353,Junior Apparel Cozy Trousers,2025-08-11,2025-08-11,1,1,0,100.0
+STR-1353,Junior Apparel Crew Tees,2025-12-15,2026-03-02,12,12,0,100.0
+STR-1353,Junior Apparel Gift Bundles,2025-08-25,2025-08-25,1,1,0,100.0
+STR-1353,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1353,Scholar Footwear Canvas Styles,2025-06-16,2026-03-02,38,38,0,100.0
+STR-1353,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1353,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1353,Scholar Footwear Hardcourt,2025-06-09,2026-03-02,20,39,19,51.282051282051285
+STR-1353,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1353,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1353,Scholar Footwear Sandals,2025-06-09,2026-03-02,39,39,0,100.0
+STR-1353,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1353,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0
+STR-1369,Femme Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1369,Femme Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1369,Femme Footwear Modern Legend,2025-07-28,2026-03-02,18,32,14,56.25
+STR-1369,Femme Footwear Retro Legend,2026-01-26,2026-03-02,6,6,0,100.0
+STR-1369,Femme Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1369,Junior Apparel Gift Bundles,2026-01-05,2026-03-02,9,9,0,100.0
+STR-1369,Scholar Footwear Boot Collection,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1369,Scholar Footwear Canvas Styles,2025-06-02,2026-03-02,39,40,1,97.5
+STR-1369,Scholar Footwear Court Casual,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1369,Scholar Footwear Flight Classic,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1369,Scholar Footwear Hardcourt,2025-08-25,2026-03-02,27,28,1,96.42857142857143
+STR-1369,Scholar Footwear Modern Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1369,Scholar Footwear Retro Legend,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1369,Scholar Footwear Sandals,2025-06-30,2026-03-02,36,36,0,100.0
+STR-1369,Scholar Footwear Trailblazer,2025-06-02,2026-03-02,40,40,0,100.0
+STR-1369,Scholar Footwear Trainer,2025-07-21,2026-03-02,33,33,0,100.0

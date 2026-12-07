@@ -1,0 +1,22 @@
+{
+  "period_start": "2025-06-02",
+  "period_last_week_start": "2026-03-02",
+  "weeks": 40,
+  "series_store_category": 881,
+  "panel_rows": 30770,
+  "gross_units_sales": 108506.0,
+  "gross_units_panel": 108506.0,
+  "known_zero_rows": 10198,
+  "known_zero_pct": 0.3314267143321417,
+  "eligible_rows": 29795,
+  "eligible_pct": 0.9683132921676958,
+  "theoretical_grid_rows": 35240,
+  "absent_grid_combinations": 4470,
+  "sales_repeated_key_groups": 1622,
+  "sales_rows_in_repeated_keys": 3244,
+  "lagged_stock_coverage": 0.9679883002924927,
+  "eligible_lagged_stock_coverage": 0.9988924316160429,
+  "lagged_stock_spearman": 0.6622667875744853,
+  "within_series_centered_pearson": 0.22229309138345477,
+  "holdout_loaded": false
+}

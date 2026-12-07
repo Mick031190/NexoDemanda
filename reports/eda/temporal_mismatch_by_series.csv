@@ -1,0 +1,162 @@
+Store,Product Category,panel,tipo,registros
+STR-1006,Femme Footwear Modern Legend,inventario,hueco_interno,25
+STR-1006,Femme Footwear Retro Legend,inventario,hueco_interno,2
+STR-1006,Junior Apparel Miscellany,demanda,antes_del_inicio,2
+STR-1006,Junior Apparel Outer Shells,demanda,despues_del_final,1
+STR-1010,Scholar Footwear Flight Classic,inventario,hueco_interno,1
+STR-1026,Femme Footwear Retro Legend,demanda,antes_del_inicio,1
+STR-1026,Femme Footwear Retro Legend,demanda,despues_del_final,1
+STR-1026,Junior Apparel Trousers,demanda,despues_del_final,1
+STR-1038,Femme Footwear Boot Collection,demanda,despues_del_final,1
+STR-1038,Femme Footwear Retro Legend,demanda,despues_del_final,1
+STR-1044,Junior Apparel Crop Pants,demanda,antes_del_inicio,1
+STR-1044,Scholar Footwear Canvas Styles,demanda,antes_del_inicio,2
+STR-1044,Scholar Footwear Hardcourt,inventario,hueco_interno,1
+STR-1074,Femme Footwear Retro Legend,demanda,hueco_interno,1
+STR-1074,Junior Apparel Cozy Pullovers,demanda,despues_del_final,1
+STR-1074,Scholar Footwear Canvas Styles,demanda,antes_del_inicio,1
+STR-1075,Femme Footwear Modern Legend,demanda,antes_del_inicio,1
+STR-1075,Femme Footwear Modern Legend,demanda,hueco_interno,1
+STR-1075,Junior Apparel Light Shells,demanda,hueco_interno,1
+STR-1075,Junior Apparel Miscellany,demanda,antes_del_inicio,2
+STR-1075,Junior Apparel Miscellany,demanda,despues_del_final,1
+STR-1075,Junior Apparel Miscellany,demanda,hueco_interno,1
+STR-1075,Scholar Footwear Canvas Styles,demanda,antes_del_inicio,1
+STR-1080,Femme Footwear Modern Legend,inventario,hueco_interno,2
+STR-1080,Femme Footwear Retro Legend,demanda,antes_del_inicio,1
+STR-1080,Femme Footwear Retro Legend,demanda,hueco_interno,1
+STR-1080,Scholar Footwear Hardcourt,demanda,antes_del_inicio,1
+STR-1082,Femme Footwear Boot Collection,demanda,despues_del_final,1
+STR-1082,Femme Footwear Modern Legend,demanda,antes_del_inicio,1
+STR-1082,Femme Footwear Retro Legend,demanda,despues_del_final,2
+STR-1082,Scholar Footwear Trainer,demanda,despues_del_final,1
+STR-1085,Femme Footwear Boot Collection,demanda,despues_del_final,1
+STR-1085,Femme Footwear Retro Legend,demanda,despues_del_final,1
+STR-1094,Femme Footwear Modern Legend,demanda,hueco_interno,1
+STR-1094,Junior Apparel Denim Classics,demanda,antes_del_inicio,1
+STR-1094,Junior Apparel Miscellany,demanda,antes_del_inicio,3
+STR-1094,Scholar Footwear Boot Collection,demanda,antes_del_inicio,1
+STR-1094,Scholar Footwear Canvas Styles,demanda,antes_del_inicio,2
+STR-1094,Scholar Footwear Hardcourt,demanda,antes_del_inicio,1
+STR-1105,Femme Footwear Modern Legend,inventario,hueco_interno,21
+STR-1107,Femme Footwear Boot Collection,demanda,hueco_interno,1
+STR-1107,Femme Footwear Modern Legend,inventario,hueco_interno,4
+STR-1107,Femme Footwear Retro Legend,demanda,hueco_interno,1
+STR-1107,Junior Apparel Crop Pants,demanda,antes_del_inicio,1
+STR-1107,Junior Apparel Miscellany,demanda,antes_del_inicio,2
+STR-1107,Scholar Footwear Canvas Styles,demanda,antes_del_inicio,1
+STR-1107,Scholar Footwear Canvas Styles,inventario,hueco_interno,5
+STR-1107,Scholar Footwear Hardcourt,demanda,antes_del_inicio,1
+STR-1109,Femme Footwear Boot Collection,inventario,despues_del_final,1
+STR-1109,Femme Footwear Modern Legend,demanda,hueco_interno,1
+STR-1109,Scholar Footwear Canvas Styles,demanda,hueco_interno,1
+STR-1109,Scholar Footwear Modern Legend,demanda,antes_del_inicio,1
+STR-1114,Femme Footwear Boot Collection,demanda,despues_del_final,1
+STR-1114,Junior Apparel Light Shells,demanda,antes_del_inicio,1
+STR-1114,Junior Apparel Light Shells,demanda,hueco_interno,1
+STR-1114,Junior Apparel Miscellany,demanda,antes_del_inicio,2
+STR-1114,Scholar Footwear Hardcourt,inventario,hueco_interno,7
+STR-1145,Femme Footwear Modern Legend,demanda,hueco_interno,1
+STR-1145,Junior Apparel Miscellany,demanda,antes_del_inicio,1
+STR-1148,Femme Footwear Boot Collection,demanda,sin_serie_correspondiente,2
+STR-1148,Femme Footwear Modern Legend,demanda,hueco_interno,1
+STR-1148,Femme Footwear Retro Legend,demanda,hueco_interno,1
+STR-1148,Junior Apparel Gift Bundles,demanda,antes_del_inicio,1
+STR-1148,Junior Apparel Light Shells,demanda,hueco_interno,1
+STR-1149,Femme Footwear Boot Collection,demanda,antes_del_inicio,1
+STR-1149,Femme Footwear Retro Legend,demanda,hueco_interno,2
+STR-1149,Junior Apparel Crew Tees,demanda,despues_del_final,1
+STR-1149,Scholar Footwear Canvas Styles,demanda,antes_del_inicio,1
+STR-1149,Scholar Footwear Hardcourt,demanda,antes_del_inicio,2
+STR-1157,Femme Footwear Boot Collection,inventario,despues_del_final,10
+STR-1157,Femme Footwear Retro Legend,demanda,despues_del_final,1
+STR-1157,Junior Apparel Denim Classics,demanda,antes_del_inicio,1
+STR-1157,Junior Apparel Outer Shells,demanda,despues_del_final,1
+STR-1157,Scholar Footwear Canvas Styles,demanda,antes_del_inicio,1
+STR-1163,Femme Footwear Retro Legend,demanda,hueco_interno,1
+STR-1163,Junior Apparel Crew Tees,demanda,despues_del_final,1
+STR-1163,Junior Apparel Crop Pants,demanda,despues_del_final,1
+STR-1163,Junior Apparel Light Shells,demanda,despues_del_final,1
+STR-1163,Scholar Footwear Canvas Styles,inventario,hueco_interno,1
+STR-1163,Scholar Footwear Hardcourt,inventario,hueco_interno,2
+STR-1163,Scholar Footwear Trainer,inventario,hueco_interno,2
+STR-1194,Femme Footwear Retro Legend,demanda,hueco_interno,1
+STR-1194,Junior Apparel Denim Classics,demanda,antes_del_inicio,1
+STR-1194,Junior Apparel Outer Shells,demanda,despues_del_final,1
+STR-1194,Scholar Footwear Canvas Styles,demanda,antes_del_inicio,1
+STR-1198,Femme Footwear Retro Legend,demanda,antes_del_inicio,1
+STR-1198,Femme Footwear Retro Legend,demanda,hueco_interno,1
+STR-1198,Junior Apparel Denim Classics,demanda,antes_del_inicio,1
+STR-1198,Junior Apparel Miscellany,demanda,antes_del_inicio,1
+STR-1203,Femme Footwear Modern Legend,inventario,despues_del_final,1
+STR-1203,Femme Footwear Modern Legend,inventario,hueco_interno,3
+STR-1203,Junior Apparel Cozy Pullovers,demanda,hueco_interno,1
+STR-1203,Junior Apparel Cozy Trousers,demanda,despues_del_final,1
+STR-1203,Junior Apparel Crew Tees,demanda,despues_del_final,1
+STR-1203,Junior Apparel Crop Pants,demanda,despues_del_final,1
+STR-1219,Femme Footwear Modern Legend,demanda,despues_del_final,1
+STR-1219,Femme Footwear Retro Legend,demanda,despues_del_final,1
+STR-1219,Junior Apparel Crew Tees,demanda,sin_serie_correspondiente,1
+STR-1219,Junior Apparel Printed Tees,inventario,despues_del_final,20
+STR-1219,Scholar Footwear Hardcourt,inventario,antes_del_inicio,9
+STR-1219,Scholar Footwear Hardcourt,inventario,hueco_interno,1
+STR-1222,Junior Apparel Gift Bundles,inventario,despues_del_final,2
+STR-1222,Junior Apparel Light Shells,demanda,despues_del_final,1
+STR-1222,Junior Apparel Miscellany,demanda,despues_del_final,1
+STR-1222,Junior Apparel Outer Shells,demanda,despues_del_final,1
+STR-1234,Femme Footwear Retro Legend,demanda,despues_del_final,1
+STR-1234,Junior Apparel Trousers,demanda,despues_del_final,1
+STR-1234,Scholar Footwear Hardcourt,inventario,hueco_interno,8
+STR-1235,Femme Footwear Boot Collection,demanda,despues_del_final,1
+STR-1235,Femme Footwear Boot Collection,demanda,hueco_interno,1
+STR-1235,Femme Footwear Modern Legend,inventario,despues_del_final,3
+STR-1235,Junior Apparel Light Shells,demanda,despues_del_final,1
+STR-1235,Junior Apparel Miscellany,demanda,despues_del_final,1
+STR-1235,Junior Apparel Miscellany,inventario,hueco_interno,27
+STR-1235,Scholar Footwear Canvas Styles,inventario,hueco_interno,1
+STR-1237,Femme Footwear Boot Collection,demanda,antes_del_inicio,1
+STR-1237,Femme Footwear Retro Legend,demanda,antes_del_inicio,1
+STR-1237,Scholar Footwear Boot Collection,inventario,antes_del_inicio,7
+STR-1237,Scholar Footwear Canvas Styles,demanda,antes_del_inicio,1
+STR-1253,Junior Apparel Denim Classics,demanda,antes_del_inicio,1
+STR-1253,Junior Apparel Light Shells,demanda,antes_del_inicio,1
+STR-1253,Junior Apparel Miscellany,demanda,antes_del_inicio,1
+STR-1253,Scholar Footwear Canvas Styles,demanda,antes_del_inicio,1
+STR-1255,Femme Footwear Retro Legend,demanda,despues_del_final,1
+STR-1255,Femme Footwear Retro Legend,demanda,hueco_interno,1
+STR-1255,Junior Apparel Denim Classics,demanda,antes_del_inicio,1
+STR-1255,Junior Apparel Light Shells,demanda,antes_del_inicio,1
+STR-1255,Junior Apparel Miscellany,demanda,antes_del_inicio,1
+STR-1255,Junior Apparel Outer Shells,demanda,despues_del_final,1
+STR-1255,Scholar Footwear Hardcourt,demanda,antes_del_inicio,1
+STR-1305,Femme Footwear Retro Legend,demanda,hueco_interno,1
+STR-1305,Junior Apparel Trousers,demanda,sin_serie_correspondiente,1
+STR-1305,Scholar Footwear Trainer,demanda,hueco_interno,1
+STR-1308,Femme Footwear Boot Collection,demanda,despues_del_final,1
+STR-1308,Femme Footwear Modern Legend,demanda,hueco_interno,1
+STR-1308,Femme Footwear Retro Legend,demanda,antes_del_inicio,1
+STR-1308,Junior Apparel Denim Classics,demanda,hueco_interno,1
+STR-1308,Junior Apparel Light Shells,demanda,hueco_interno,1
+STR-1308,Junior Apparel Miscellany,demanda,antes_del_inicio,1
+STR-1308,Scholar Footwear Canvas Styles,demanda,antes_del_inicio,1
+STR-1335,Femme Footwear Retro Legend,demanda,antes_del_inicio,1
+STR-1338,Femme Footwear Retro Legend,demanda,despues_del_final,2
+STR-1338,Junior Apparel Light Shells,demanda,despues_del_final,1
+STR-1338,Scholar Footwear Canvas Styles,demanda,antes_del_inicio,1
+STR-1344,Junior Apparel Crew Tees,demanda,antes_del_inicio,1
+STR-1348,Femme Footwear Modern Legend,inventario,hueco_interno,12
+STR-1348,Junior Apparel Miscellany,inventario,hueco_interno,14
+STR-1350,Femme Footwear Retro Legend,demanda,hueco_interno,1
+STR-1350,Junior Apparel Crew Tees,demanda,despues_del_final,1
+STR-1350,Junior Apparel Printed Tees,inventario,hueco_interno,16
+STR-1350,Scholar Footwear Canvas Styles,demanda,antes_del_inicio,1
+STR-1350,Scholar Footwear Hardcourt,demanda,antes_del_inicio,1
+STR-1353,Femme Footwear Retro Legend,demanda,antes_del_inicio,1
+STR-1353,Femme Footwear Retro Legend,demanda,despues_del_final,1
+STR-1353,Junior Apparel Cozy Trousers,demanda,sin_serie_correspondiente,1
+STR-1353,Junior Apparel Gift Bundles,demanda,sin_serie_correspondiente,1
+STR-1353,Scholar Footwear Hardcourt,inventario,hueco_interno,19
+STR-1369,Femme Footwear Modern Legend,inventario,hueco_interno,13
+STR-1369,Femme Footwear Retro Legend,demanda,hueco_interno,1
+STR-1369,Scholar Footwear Canvas Styles,demanda,antes_del_inicio,1
+STR-1369,Scholar Footwear Hardcourt,demanda,antes_del_inicio,1

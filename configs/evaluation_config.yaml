@@ -1,0 +1,10 @@
+# NexoDemanda · Esquema de backtesting (orígenes móviles expansivos, horizonte 1 semana)
+# Semana objetivo t usa información hasta el origen t-1. Semanas 0..39 = entrenamiento; 40..45 = holdout.
+phases:
+  tuning:     {target_weeks: [24, 31], origins: [23, 30]}   # ajuste y selección
+  comparison: {target_weeks: [32, 39], origins: [31, 38]}   # comparación temporal
+  holdout:    {target_weeks: [40, 45], origins: [39, 44], reserved: true}  # NO usar hasta 06_final_holdout_evaluation
+last_training_week: 39
+mase:
+  min_pairs: 4                 # pares de semanas consecutivas observadas para fijar la escala
+  fallback_scale: null         # sin denominador alternativo: escala cero/indefinida => MASE no definido

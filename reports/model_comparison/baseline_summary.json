@@ -1,0 +1,181 @@
+{
+  "reference_baseline": "ma_8",
+  "selection_rule": "min WAPE en ajuste (24-31), poblacion B",
+  "confirmed_in_comparison": false,
+  "best_in_comparison": "naive",
+  "best_wape_per_phase": {
+    "tuning": {
+      "baseline": "ma_8",
+      "WAPE": 0.639786
+    },
+    "comparison": {
+      "baseline": "naive",
+      "WAPE": 0.692197
+    }
+  },
+  "folds_won_wape_B": {
+    "tuning": {
+      "naive": 1,
+      "ma_4": 4,
+      "ma_8": 0,
+      "hist_mean": 3
+    },
+    "comparison": {
+      "naive": 3,
+      "ma_4": 4,
+      "ma_8": 0,
+      "hist_mean": 1
+    }
+  },
+  "baseline_columns": {
+    "naive": "lag_1",
+    "ma_4": "roll_mean_4",
+    "ma_8": "roll_mean_8",
+    "hist_mean": "hist_mean"
+  },
+  "mase_min_pairs": 4,
+  "metrics_B": {
+    "tuning": {
+      "naive": {
+        "MAE": 3.255894,
+        "RMSE": 5.960447,
+        "WAPE": 0.726468,
+        "MASE": 1.565178,
+        "bias_pct": 1.093848,
+        "mase_coverage_pct": 96.409055,
+        "n_obs": 6405
+      },
+      "ma_4": {
+        "MAE": 3.028311,
+        "RMSE": 5.409705,
+        "WAPE": 0.675689,
+        "MASE": 1.414205,
+        "bias_pct": -12.805685,
+        "mase_coverage_pct": 96.409055,
+        "n_obs": 6405
+      },
+      "ma_8": {
+        "MAE": 2.867402,
+        "RMSE": 5.321646,
+        "WAPE": 0.639786,
+        "MASE": 1.367113,
+        "bias_pct": -25.783369,
+        "mase_coverage_pct": 96.409055,
+        "n_obs": 6405
+      },
+      "hist_mean": {
+        "MAE": 2.932292,
+        "RMSE": 5.40754,
+        "WAPE": 0.654265,
+        "MASE": 1.466113,
+        "bias_pct": -25.343926,
+        "mase_coverage_pct": 96.409055,
+        "n_obs": 6405
+      }
+    },
+    "comparison": {
+      "naive": {
+        "MAE": 1.940912,
+        "RMSE": 3.49642,
+        "WAPE": 0.692197,
+        "MASE": 0.966652,
+        "bias_pct": -7.08135,
+        "mase_coverage_pct": 94.736053,
+        "n_obs": 6668
+      },
+      "ma_4": {
+        "MAE": 2.177415,
+        "RMSE": 3.803203,
+        "WAPE": 0.776542,
+        "MASE": 1.022218,
+        "bias_pct": 4.355422,
+        "mase_coverage_pct": 94.736053,
+        "n_obs": 6668
+      },
+      "ma_8": {
+        "MAE": 2.405281,
+        "RMSE": 3.952155,
+        "WAPE": 0.857807,
+        "MASE": 1.099055,
+        "bias_pct": 25.061132,
+        "mase_coverage_pct": 94.736053,
+        "n_obs": 6668
+      },
+      "hist_mean": {
+        "MAE": 2.043276,
+        "RMSE": 3.28431,
+        "WAPE": 0.728703,
+        "MASE": 1.01382,
+        "bias_pct": 18.130227,
+        "mase_coverage_pct": 94.736053,
+        "n_obs": 6668
+      }
+    }
+  },
+  "target_weeks": {
+    "tuning": [
+      24,
+      31
+    ],
+    "comparison": [
+      32,
+      39
+    ]
+  },
+  "rows_evaluated": {
+    "B": 13073,
+    "A": 13015
+  },
+  "leakage_checks_passed": true,
+  "max_week_used": 39,
+  "holdout_accessed": false,
+  "phase04_threshold": {
+    "decision": "umbral = mejor baseline de CADA fase (criterio mas exigente; el baseline unico ma_8 no se confirmo)",
+    "primary_metric": "WAPE",
+    "population": "B",
+    "per_phase": {
+      "tuning": {
+        "WAPE": {
+          "baseline": "ma_8",
+          "value": 0.639786
+        },
+        "MAE": {
+          "baseline": "ma_8",
+          "value": 2.867402
+        },
+        "RMSE": {
+          "baseline": "ma_8",
+          "value": 5.321646
+        },
+        "MASE": {
+          "baseline": "ma_8",
+          "value": 1.367113
+        }
+      },
+      "comparison": {
+        "WAPE": {
+          "baseline": "naive",
+          "value": 0.692197
+        },
+        "MAE": {
+          "baseline": "naive",
+          "value": 1.940912
+        },
+        "RMSE": {
+          "baseline": "hist_mean",
+          "value": 3.28431
+        },
+        "MASE": {
+          "baseline": "naive",
+          "value": 0.966652
+        }
+      }
+    },
+    "also_report": [
+      "metricas por fold",
+      "sesgo %",
+      "poblacion A",
+      "segmentos de madurez"
+    ]
+  }
+}

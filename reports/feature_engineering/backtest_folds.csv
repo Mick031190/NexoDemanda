@@ -1,0 +1,17 @@
+phase,target_week,origin,train_label_weeks_max
+tuning,24,23,23
+tuning,25,24,24
+tuning,26,25,25
+tuning,27,26,26
+tuning,28,27,27
+tuning,29,28,28
+tuning,30,29,29
+tuning,31,30,30
+comparison,32,31,31
+comparison,33,32,32
+comparison,34,33,33
+comparison,35,34,34
+comparison,36,35,35
+comparison,37,36,36
+comparison,38,37,37
+comparison,39,38,38

@@ -1,0 +1,241 @@
+Store,Product Category,stock_qty_eow,stock_qty_positive_eow,stock_qty_negative_eow,stock_sku_count_eow,stock_sku_positive_count_eow,stock_sku_negative_count_eow,stock_sku_zero_count_eow,stock_selling_value_eow,stock_cost_value_eow,week_start,week_end
+STR-1219,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,7.26,2025-06-02,2025-06-08
+STR-1006,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-06-09,2025-06-15
+STR-1163,Scholar Footwear Canvas Styles,-1,0,-1,1,0,1,0,-55.0,-24.75,2025-06-09,2025-06-15
+STR-1219,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,7.26,2025-06-09,2025-06-15
+STR-1237,Scholar Footwear Boot Collection,-1,0,-1,1,0,1,0,-110.0,-55.2,2025-06-09,2025-06-15
+STR-1006,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-06-16,2025-06-22
+STR-1010,Scholar Footwear Flight Classic,0,0,0,3,0,0,3,0.0,-3.99,2025-06-16,2025-06-22
+STR-1163,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,10.13,2025-06-16,2025-06-22
+STR-1219,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,7.26,2025-06-16,2025-06-22
+STR-1234,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,0.01,2025-06-16,2025-06-22
+STR-1237,Scholar Footwear Boot Collection,-1,0,-1,1,0,1,0,-110.0,-55.2,2025-06-16,2025-06-22
+STR-1353,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,5.78,2025-06-16,2025-06-22
+STR-1006,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-06-23,2025-06-29
+STR-1163,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,10.13,2025-06-23,2025-06-29
+STR-1219,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,7.26,2025-06-23,2025-06-29
+STR-1234,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,0.01,2025-06-23,2025-06-29
+STR-1235,Junior Apparel Miscellany,-2,0,-2,1,0,1,0,-100.0,-47.0,2025-06-23,2025-06-29
+STR-1237,Scholar Footwear Boot Collection,-1,0,-1,1,0,1,0,-110.0,-55.2,2025-06-23,2025-06-29
+STR-1353,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,5.78,2025-06-23,2025-06-29
+STR-1006,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-06-30,2025-07-06
+STR-1107,Scholar Footwear Canvas Styles,0,0,0,1,0,0,1,0.0,-0.01,2025-06-30,2025-07-06
+STR-1219,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,7.26,2025-06-30,2025-07-06
+STR-1234,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,0.01,2025-06-30,2025-07-06
+STR-1235,Junior Apparel Miscellany,-2,0,-2,1,0,1,0,-100.0,-47.0,2025-06-30,2025-07-06
+STR-1237,Scholar Footwear Boot Collection,-1,0,-1,1,0,1,0,-110.0,-55.2,2025-06-30,2025-07-06
+STR-1348,Junior Apparel Miscellany,-1,0,-1,1,0,1,0,-50.0,-23.5,2025-06-30,2025-07-06
+STR-1353,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,5.78,2025-06-30,2025-07-06
+STR-1006,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-07-07,2025-07-13
+STR-1107,Scholar Footwear Canvas Styles,0,0,0,1,0,0,1,0.0,-0.01,2025-07-07,2025-07-13
+STR-1163,Scholar Footwear Trainer,-1,0,-1,1,0,1,0,-95.0,-48.07,2025-07-07,2025-07-13
+STR-1219,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,7.26,2025-07-07,2025-07-13
+STR-1234,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,0.01,2025-07-07,2025-07-13
+STR-1235,Junior Apparel Miscellany,-2,0,-2,1,0,1,0,-100.0,-47.0,2025-07-07,2025-07-13
+STR-1237,Scholar Footwear Boot Collection,-1,0,-1,1,0,1,0,-110.0,-55.2,2025-07-07,2025-07-13
+STR-1348,Junior Apparel Miscellany,-1,0,-1,1,0,1,0,-50.0,-23.5,2025-07-07,2025-07-13
+STR-1353,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,5.78,2025-07-07,2025-07-13
+STR-1006,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-07-14,2025-07-20
+STR-1107,Scholar Footwear Canvas Styles,0,0,0,1,0,0,1,0.0,-0.01,2025-07-14,2025-07-20
+STR-1114,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,-6.79,2025-07-14,2025-07-20
+STR-1163,Scholar Footwear Trainer,-1,0,-1,1,0,1,0,-95.0,-48.07,2025-07-14,2025-07-20
+STR-1219,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,7.26,2025-07-14,2025-07-20
+STR-1234,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,0.01,2025-07-14,2025-07-20
+STR-1235,Junior Apparel Miscellany,-2,0,-2,1,0,1,0,-100.0,-47.0,2025-07-14,2025-07-20
+STR-1237,Scholar Footwear Boot Collection,-1,0,-1,1,0,1,0,-110.0,-55.2,2025-07-14,2025-07-20
+STR-1348,Junior Apparel Miscellany,-1,0,-1,1,0,1,0,-50.0,-23.5,2025-07-14,2025-07-20
+STR-1353,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,5.78,2025-07-14,2025-07-20
+STR-1006,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-07-21,2025-07-27
+STR-1107,Scholar Footwear Canvas Styles,0,0,0,1,0,0,1,0.0,-0.01,2025-07-21,2025-07-27
+STR-1114,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,-6.79,2025-07-21,2025-07-27
+STR-1219,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,7.26,2025-07-21,2025-07-27
+STR-1234,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,0.01,2025-07-21,2025-07-27
+STR-1235,Junior Apparel Miscellany,-2,0,-2,1,0,1,0,-100.0,-47.0,2025-07-21,2025-07-27
+STR-1235,Scholar Footwear Canvas Styles,0,0,0,1,0,0,1,0.0,-0.01,2025-07-21,2025-07-27
+STR-1237,Scholar Footwear Boot Collection,-1,0,-1,1,0,1,0,-110.0,-55.2,2025-07-21,2025-07-27
+STR-1348,Junior Apparel Miscellany,-1,0,-1,1,0,1,0,-50.0,-23.5,2025-07-21,2025-07-27
+STR-1353,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,5.78,2025-07-21,2025-07-27
+STR-1006,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-07-28,2025-08-03
+STR-1107,Scholar Footwear Canvas Styles,0,0,0,1,0,0,1,0.0,-0.01,2025-07-28,2025-08-03
+STR-1114,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,-6.79,2025-07-28,2025-08-03
+STR-1219,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,7.26,2025-07-28,2025-08-03
+STR-1234,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,0.01,2025-07-28,2025-08-03
+STR-1235,Junior Apparel Miscellany,-2,0,-2,1,0,1,0,-100.0,-47.0,2025-07-28,2025-08-03
+STR-1348,Junior Apparel Miscellany,-1,0,-1,1,0,1,0,-50.0,-23.5,2025-07-28,2025-08-03
+STR-1353,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,5.78,2025-07-28,2025-08-03
+STR-1006,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-08-04,2025-08-10
+STR-1114,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,-6.79,2025-08-04,2025-08-10
+STR-1234,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,0.01,2025-08-04,2025-08-10
+STR-1235,Junior Apparel Miscellany,-2,0,-2,1,0,1,0,-100.0,-47.0,2025-08-04,2025-08-10
+STR-1348,Junior Apparel Miscellany,-1,0,-1,1,0,1,0,-50.0,-23.5,2025-08-04,2025-08-10
+STR-1353,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,5.78,2025-08-04,2025-08-10
+STR-1006,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-08-11,2025-08-17
+STR-1105,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-08-11,2025-08-17
+STR-1114,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,-6.79,2025-08-11,2025-08-17
+STR-1219,Junior Apparel Printed Tees,-1,0,-1,1,0,1,0,-20.0,-6.75,2025-08-11,2025-08-17
+STR-1219,Scholar Footwear Hardcourt,0,0,0,2,0,0,2,0.0,14.53,2025-08-11,2025-08-17
+STR-1235,Junior Apparel Miscellany,-2,0,-2,1,0,1,0,-100.0,-47.0,2025-08-11,2025-08-17
+STR-1348,Junior Apparel Miscellany,-1,0,-1,1,0,1,0,-50.0,-23.5,2025-08-11,2025-08-17
+STR-1105,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-08-18,2025-08-24
+STR-1114,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,-6.79,2025-08-18,2025-08-24
+STR-1219,Junior Apparel Printed Tees,-1,0,-1,1,0,1,0,-20.0,-6.75,2025-08-18,2025-08-24
+STR-1348,Junior Apparel Miscellany,-1,0,-1,1,0,1,0,-50.0,-23.5,2025-08-18,2025-08-24
+STR-1044,Scholar Footwear Hardcourt,0,0,0,2,0,0,2,0.0,-0.4,2025-08-25,2025-08-31
+STR-1105,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-08-25,2025-08-31
+STR-1114,Scholar Footwear Hardcourt,0,0,0,1,0,0,1,0.0,-6.79,2025-08-25,2025-08-31
+STR-1219,Junior Apparel Printed Tees,-1,0,-1,1,0,1,0,-20.0,-6.75,2025-08-25,2025-08-31
+STR-1235,Junior Apparel Miscellany,-4,0,-4,2,0,2,0,-200.0,-94.0,2025-08-25,2025-08-31
+STR-1348,Junior Apparel Miscellany,-1,0,-1,1,0,1,0,-50.0,-23.5,2025-08-25,2025-08-31
+STR-1105,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-09-01,2025-09-07
+STR-1219,Junior Apparel Printed Tees,-1,0,-1,1,0,1,0,-20.0,-6.75,2025-09-01,2025-09-07
+STR-1235,Junior Apparel Miscellany,-4,0,-4,2,0,2,0,-200.0,-94.0,2025-09-01,2025-09-07
+STR-1348,Junior Apparel Miscellany,-1,0,-1,1,0,1,0,-50.0,-23.5,2025-09-01,2025-09-07
+STR-1353,Scholar Footwear Hardcourt,0,0,0,3,0,0,3,0.0,4.9399999999999995,2025-09-01,2025-09-07
+STR-1105,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-09-08,2025-09-14
+STR-1219,Junior Apparel Printed Tees,-1,0,-1,1,0,1,0,-20.0,-6.75,2025-09-08,2025-09-14
+STR-1235,Junior Apparel Miscellany,-4,0,-4,2,0,2,0,-200.0,-94.0,2025-09-08,2025-09-14
+STR-1348,Junior Apparel Miscellany,-1,0,-1,1,0,1,0,-50.0,-23.5,2025-09-08,2025-09-14
+STR-1350,Junior Apparel Printed Tees,-2,0,-2,1,0,1,0,-40.0,-12.0,2025-09-08,2025-09-14
+STR-1353,Scholar Footwear Hardcourt,0,0,0,3,0,0,3,0.0,4.9399999999999995,2025-09-08,2025-09-14
+STR-1105,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-09-15,2025-09-21
+STR-1219,Junior Apparel Printed Tees,-1,0,-1,1,0,1,0,-20.0,-6.75,2025-09-15,2025-09-21
+STR-1235,Junior Apparel Miscellany,-4,0,-4,2,0,2,0,-200.0,-94.0,2025-09-15,2025-09-21
+STR-1348,Junior Apparel Miscellany,-1,0,-1,1,0,1,0,-50.0,-23.5,2025-09-15,2025-09-21
+STR-1350,Junior Apparel Printed Tees,-2,0,-2,1,0,1,0,-40.0,-12.0,2025-09-15,2025-09-21
+STR-1353,Scholar Footwear Hardcourt,0,0,0,3,0,0,3,0.0,4.9399999999999995,2025-09-15,2025-09-21
+STR-1006,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-09-22,2025-09-28
+STR-1105,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-09-22,2025-09-28
+STR-1219,Junior Apparel Printed Tees,-1,0,-1,1,0,1,0,-20.0,-6.75,2025-09-22,2025-09-28
+STR-1235,Junior Apparel Miscellany,-4,0,-4,2,0,2,0,-200.0,-94.0,2025-09-22,2025-09-28
+STR-1348,Junior Apparel Miscellany,-1,0,-1,1,0,1,0,-50.0,-23.5,2025-09-22,2025-09-28
+STR-1350,Junior Apparel Printed Tees,-2,0,-2,1,0,1,0,-40.0,-12.0,2025-09-22,2025-09-28
+STR-1353,Scholar Footwear Hardcourt,0,0,0,3,0,0,3,0.0,4.9399999999999995,2025-09-22,2025-09-28
+STR-1006,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-09-29,2025-10-05
+STR-1105,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-09-29,2025-10-05
+STR-1219,Junior Apparel Printed Tees,-1,0,-1,1,0,1,0,-20.0,-6.75,2025-09-29,2025-10-05
+STR-1235,Junior Apparel Miscellany,-4,0,-4,2,0,2,0,-200.0,-94.0,2025-09-29,2025-10-05
+STR-1348,Junior Apparel Miscellany,-1,0,-1,1,0,1,0,-50.0,-23.5,2025-09-29,2025-10-05
+STR-1350,Junior Apparel Printed Tees,-2,0,-2,1,0,1,0,-40.0,-12.0,2025-09-29,2025-10-05
+STR-1353,Scholar Footwear Hardcourt,0,0,0,3,0,0,3,0.0,4.9399999999999995,2025-09-29,2025-10-05
+STR-1006,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-10-06,2025-10-12
+STR-1105,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-10-06,2025-10-12
+STR-1219,Junior Apparel Printed Tees,-1,0,-1,1,0,1,0,-20.0,-6.75,2025-10-06,2025-10-12
+STR-1235,Junior Apparel Miscellany,-4,0,-4,2,0,2,0,-200.0,-94.0,2025-10-06,2025-10-12
+STR-1350,Junior Apparel Printed Tees,-2,0,-2,1,0,1,0,-40.0,-12.0,2025-10-06,2025-10-12
+STR-1353,Scholar Footwear Hardcourt,0,0,0,3,0,0,3,0.0,4.9399999999999995,2025-10-06,2025-10-12
+STR-1369,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,-0.01,2025-10-06,2025-10-12
+STR-1006,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-10-13,2025-10-19
+STR-1105,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-10-13,2025-10-19
+STR-1219,Junior Apparel Printed Tees,-1,0,-1,1,0,1,0,-20.0,-6.75,2025-10-13,2025-10-19
+STR-1235,Junior Apparel Miscellany,-4,0,-4,2,0,2,0,-200.0,-94.0,2025-10-13,2025-10-19
+STR-1350,Junior Apparel Printed Tees,-2,0,-2,1,0,1,0,-40.0,-12.0,2025-10-13,2025-10-19
+STR-1353,Scholar Footwear Hardcourt,0,0,0,3,0,0,3,0.0,4.9399999999999995,2025-10-13,2025-10-19
+STR-1369,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,-0.01,2025-10-13,2025-10-19
+STR-1006,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-10-20,2025-10-26
+STR-1105,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-10-20,2025-10-26
+STR-1219,Junior Apparel Printed Tees,-1,0,-1,1,0,1,0,-20.0,-6.75,2025-10-20,2025-10-26
+STR-1235,Junior Apparel Miscellany,-4,0,-4,2,0,2,0,-200.0,-94.0,2025-10-20,2025-10-26
+STR-1348,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,-0.01,2025-10-20,2025-10-26
+STR-1350,Junior Apparel Printed Tees,-2,0,-2,1,0,1,0,-40.0,-12.0,2025-10-20,2025-10-26
+STR-1353,Scholar Footwear Hardcourt,0,0,0,3,0,0,3,0.0,4.9399999999999995,2025-10-20,2025-10-26
+STR-1369,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,-0.01,2025-10-20,2025-10-26
+STR-1006,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-10-27,2025-11-02
+STR-1105,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-10-27,2025-11-02
+STR-1157,Femme Footwear Boot Collection,0,0,0,1,0,0,1,0.0,0.29,2025-10-27,2025-11-02
+STR-1219,Junior Apparel Printed Tees,-1,0,-1,1,0,1,0,-20.0,-6.75,2025-10-27,2025-11-02
+STR-1235,Junior Apparel Miscellany,-4,0,-4,2,0,2,0,-200.0,-94.0,2025-10-27,2025-11-02
+STR-1348,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,-0.01,2025-10-27,2025-11-02
+STR-1350,Junior Apparel Printed Tees,-2,0,-2,1,0,1,0,-40.0,-12.0,2025-10-27,2025-11-02
+STR-1353,Scholar Footwear Hardcourt,0,0,0,3,0,0,3,0.0,4.9399999999999995,2025-10-27,2025-11-02
+STR-1369,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,-0.01,2025-10-27,2025-11-02
+STR-1006,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-11-03,2025-11-09
+STR-1105,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-11-03,2025-11-09
+STR-1157,Femme Footwear Boot Collection,0,0,0,1,0,0,1,0.0,0.29,2025-11-03,2025-11-09
+STR-1219,Junior Apparel Printed Tees,-1,0,-1,1,0,1,0,-20.0,-6.75,2025-11-03,2025-11-09
+STR-1235,Junior Apparel Miscellany,-4,0,-4,2,0,2,0,-200.0,-94.0,2025-11-03,2025-11-09
+STR-1348,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,-0.01,2025-11-03,2025-11-09
+STR-1350,Junior Apparel Printed Tees,-2,0,-2,1,0,1,0,-40.0,-12.0,2025-11-03,2025-11-09
+STR-1353,Scholar Footwear Hardcourt,0,0,0,3,0,0,3,0.0,4.9399999999999995,2025-11-03,2025-11-09
+STR-1369,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,-0.01,2025-11-03,2025-11-09
+STR-1006,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-11-10,2025-11-16
+STR-1105,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-11-10,2025-11-16
+STR-1157,Femme Footwear Boot Collection,0,0,0,1,0,0,1,0.0,0.29,2025-11-10,2025-11-16
+STR-1219,Junior Apparel Printed Tees,-1,0,-1,1,0,1,0,-20.0,-6.75,2025-11-10,2025-11-16
+STR-1235,Junior Apparel Miscellany,-4,0,-4,2,0,2,0,-200.0,-94.0,2025-11-10,2025-11-16
+STR-1348,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,-0.01,2025-11-10,2025-11-16
+STR-1350,Junior Apparel Printed Tees,-2,0,-2,1,0,1,0,-40.0,-12.0,2025-11-10,2025-11-16
+STR-1353,Scholar Footwear Hardcourt,0,0,0,3,0,0,3,0.0,4.9399999999999995,2025-11-10,2025-11-16
+STR-1369,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,-0.01,2025-11-10,2025-11-16
+STR-1006,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-11-17,2025-11-23
+STR-1105,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-11-17,2025-11-23
+STR-1157,Femme Footwear Boot Collection,0,0,0,1,0,0,1,0.0,0.29,2025-11-17,2025-11-23
+STR-1219,Junior Apparel Printed Tees,-1,0,-1,1,0,1,0,-20.0,-6.75,2025-11-17,2025-11-23
+STR-1235,Junior Apparel Miscellany,-4,0,-4,2,0,2,0,-200.0,-94.0,2025-11-17,2025-11-23
+STR-1348,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,-0.01,2025-11-17,2025-11-23
+STR-1350,Junior Apparel Printed Tees,-2,0,-2,1,0,1,0,-40.0,-12.0,2025-11-17,2025-11-23
+STR-1369,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,-0.01,2025-11-17,2025-11-23
+STR-1006,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-11-24,2025-11-30
+STR-1105,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-11-24,2025-11-30
+STR-1157,Femme Footwear Boot Collection,0,0,0,1,0,0,1,0.0,0.29,2025-11-24,2025-11-30
+STR-1203,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-11-24,2025-11-30
+STR-1219,Junior Apparel Printed Tees,-1,0,-1,1,0,1,0,-20.0,-6.75,2025-11-24,2025-11-30
+STR-1235,Junior Apparel Miscellany,-4,0,-4,2,0,2,0,-200.0,-94.0,2025-11-24,2025-11-30
+STR-1348,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,-0.01,2025-11-24,2025-11-30
+STR-1350,Junior Apparel Printed Tees,-2,0,-2,1,0,1,0,-40.0,-12.0,2025-11-24,2025-11-30
+STR-1369,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,-0.01,2025-11-24,2025-11-30
+STR-1006,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-12-01,2025-12-07
+STR-1105,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-12-01,2025-12-07
+STR-1157,Femme Footwear Boot Collection,0,0,0,1,0,0,1,0.0,0.29,2025-12-01,2025-12-07
+STR-1219,Junior Apparel Printed Tees,-1,0,-1,1,0,1,0,-20.0,-6.75,2025-12-01,2025-12-07
+STR-1235,Junior Apparel Miscellany,-4,0,-4,2,0,2,0,-200.0,-94.0,2025-12-01,2025-12-07
+STR-1348,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,-0.01,2025-12-01,2025-12-07
+STR-1350,Junior Apparel Printed Tees,-2,0,-2,1,0,1,0,-40.0,-12.0,2025-12-01,2025-12-07
+STR-1369,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,-0.01,2025-12-01,2025-12-07
+STR-1006,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-12-08,2025-12-14
+STR-1105,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-12-08,2025-12-14
+STR-1107,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-12-08,2025-12-14
+STR-1157,Femme Footwear Boot Collection,0,0,0,1,0,0,1,0.0,0.29,2025-12-08,2025-12-14
+STR-1203,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-12-08,2025-12-14
+STR-1219,Junior Apparel Printed Tees,-1,0,-1,1,0,1,0,-9.99,-6.75,2025-12-08,2025-12-14
+STR-1235,Junior Apparel Miscellany,-4,0,-4,2,0,2,0,-200.0,-94.0,2025-12-08,2025-12-14
+STR-1348,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,-0.01,2025-12-08,2025-12-14
+STR-1350,Junior Apparel Printed Tees,-2,0,-2,1,0,1,0,-19.98,-12.0,2025-12-08,2025-12-14
+STR-1369,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,-0.01,2025-12-08,2025-12-14
+STR-1006,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-12-15,2025-12-21
+STR-1105,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-12-15,2025-12-21
+STR-1107,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-12-15,2025-12-21
+STR-1157,Femme Footwear Boot Collection,0,0,0,1,0,0,1,0.0,0.29,2025-12-15,2025-12-21
+STR-1203,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-12-15,2025-12-21
+STR-1219,Junior Apparel Printed Tees,-1,0,-1,1,0,1,0,-9.99,-6.75,2025-12-15,2025-12-21
+STR-1235,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-12-15,2025-12-21
+STR-1235,Junior Apparel Miscellany,-4,0,-4,2,0,2,0,-200.0,-94.0,2025-12-15,2025-12-21
+STR-1348,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,-0.01,2025-12-15,2025-12-21
+STR-1350,Junior Apparel Printed Tees,-2,0,-2,1,0,1,0,-19.98,-12.0,2025-12-15,2025-12-21
+STR-1369,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,-0.01,2025-12-15,2025-12-21
+STR-1006,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-12-22,2025-12-28
+STR-1006,Femme Footwear Retro Legend,-2,0,-2,2,0,2,0,-440.0,-222.64,2025-12-22,2025-12-28
+STR-1080,Femme Footwear Modern Legend,0,0,0,3,0,0,3,0.0,0.02,2025-12-22,2025-12-28
+STR-1105,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-12-22,2025-12-28
+STR-1107,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-12-22,2025-12-28
+STR-1157,Femme Footwear Boot Collection,0,0,0,1,0,0,1,0.0,0.29,2025-12-22,2025-12-28
+STR-1219,Junior Apparel Printed Tees,-1,0,-1,1,0,1,0,-9.99,-6.75,2025-12-22,2025-12-28
+STR-1235,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-12-22,2025-12-28
+STR-1235,Junior Apparel Miscellany,-4,0,-4,2,0,2,0,-200.0,-94.0,2025-12-22,2025-12-28
+STR-1348,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,-0.01,2025-12-22,2025-12-28
+STR-1350,Junior Apparel Printed Tees,-2,0,-2,1,0,1,0,-19.98,-12.0,2025-12-22,2025-12-28
+STR-1369,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,-0.01,2025-12-22,2025-12-28
+STR-1006,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-12-29,2026-01-04
+STR-1006,Femme Footwear Retro Legend,-2,0,-2,2,0,2,0,-440.0,-222.64,2025-12-29,2026-01-04
+STR-1080,Femme Footwear Modern Legend,0,0,0,3,0,0,3,0.0,0.02,2025-12-29,2026-01-04
+STR-1105,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-12-29,2026-01-04
+STR-1107,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-12-29,2026-01-04
+STR-1109,Femme Footwear Boot Collection,-1,0,-1,1,0,1,0,-125.0,-58.3,2025-12-29,2026-01-04
+STR-1157,Femme Footwear Boot Collection,0,0,0,1,0,0,1,0.0,0.29,2025-12-29,2026-01-04
+STR-1203,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-12-29,2026-01-04
+STR-1235,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,0.01,2025-12-29,2026-01-04
+STR-1235,Junior Apparel Miscellany,-4,0,-4,2,0,2,0,-200.0,-94.0,2025-12-29,2026-01-04
+STR-1348,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,-0.01,2025-12-29,2026-01-04
+STR-1369,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,-0.01,2025-12-29,2026-01-04
+STR-1348,Femme Footwear Modern Legend,0,0,0,1,0,0,1,0.0,-0.01,2026-01-05,2026-01-11
+STR-1222,Junior Apparel Gift Bundles,-1,0,-1,1,0,1,0,-24.99,-14.0,2026-02-23,2026-03-01
+STR-1222,Junior Apparel Gift Bundles,-1,0,-1,1,0,1,0,-24.99,-14.0,2026-03-02,2026-03-08

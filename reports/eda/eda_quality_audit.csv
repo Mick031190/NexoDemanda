@@ -1,0 +1,5 @@
+dataset,filas,columnas,nulos,duplicados_exactos,memoria_MB
+ventas,109377,18,0,0,77.1
+inventario,257756,22,0,0,189.71
+panel_demanda,30770,17,0,0,7.45
+panel_inventario,30866,13,0,0,6.53

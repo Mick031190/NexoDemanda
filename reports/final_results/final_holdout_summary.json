@@ -1,0 +1,88 @@
+{
+  "holdout_weeks": [
+    40,
+    45
+  ],
+  "dates": [
+    "2026-03-09",
+    "2026-04-19"
+  ],
+  "production_model": "XGBoost",
+  "production_path": "src/model/production/xgb_nexodemanda.joblib",
+  "selection_sha256": "17507619d84e490e9325914c8059d1c299d6d075180a60e4ba189d94c70d4eaa",
+  "best_baseline_in_holdout": "ma_4",
+  "metrics_B": {
+    "XGBoost": {
+      "MAE": 1.606838,
+      "RMSE": 2.88006,
+      "WAPE": 0.531513,
+      "MASE": 0.839576,
+      "bias_pct": 2.921073,
+      "mase_coverage_pct": 97.158514
+    },
+    "Regresión Poisson": {
+      "MAE": 1.697204,
+      "RMSE": 2.950599,
+      "WAPE": 0.561405,
+      "MASE": 0.908645,
+      "bias_pct": -0.364428,
+      "mase_coverage_pct": 97.158514
+    },
+    "Random Forest": {
+      "MAE": 1.708352,
+      "RMSE": 2.85278,
+      "WAPE": 0.565092,
+      "MASE": 0.918346,
+      "bias_pct": 13.344644,
+      "mase_coverage_pct": 97.158514
+    },
+    "ma_4": {
+      "MAE": 1.915855,
+      "RMSE": 3.254355,
+      "WAPE": 0.633731,
+      "MASE": 0.952698,
+      "bias_pct": 17.964082,
+      "mase_coverage_pct": 97.158514
+    },
+    "naive": {
+      "MAE": 1.940329,
+      "RMSE": 3.457416,
+      "WAPE": 0.641826,
+      "MASE": 1.01994,
+      "bias_pct": 9.103726,
+      "mase_coverage_pct": 97.158514
+    },
+    "ma_8": {
+      "MAE": 1.986572,
+      "RMSE": 3.357803,
+      "WAPE": 0.657122,
+      "MASE": 0.963631,
+      "bias_pct": 8.621262,
+      "mase_coverage_pct": 97.158514
+    },
+    "hist_mean": {
+      "MAE": 2.133225,
+      "RMSE": 3.568351,
+      "WAPE": 0.705633,
+      "MASE": 1.022604,
+      "bias_pct": 10.727154,
+      "mase_coverage_pct": 97.158514
+    }
+  },
+  "improvement_vs_naive_pct": {
+    "XGBoost": 17.19,
+    "Random Forest": 11.96,
+    "Regresión Poisson": 12.53
+  },
+  "improvement_vs_best_baseline_pct": {
+    "XGBoost": 16.13,
+    "Random Forest": 10.83,
+    "Regresión Poisson": 11.41
+  },
+  "rows_evaluated": {
+    "B": 4927,
+    "A": 4884
+  },
+  "features_weeks_1_39_identical_to_training": true,
+  "config_changed_after_holdout": false
+}
