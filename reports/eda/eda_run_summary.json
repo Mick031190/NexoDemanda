@@ -17,6 +17,6 @@
   "lagged_stock_coverage": 0.9679883002924927,
   "eligible_lagged_stock_coverage": 0.9988924316160429,
   "lagged_stock_spearman": 0.6622667875744853,
-  "within_series_centered_pearson": 0.22229309138345477,
+  "within_series_centered_pearson": 0.22229309138345255,
   "holdout_loaded": false
 }

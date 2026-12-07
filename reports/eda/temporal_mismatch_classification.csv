@@ -1,9 +1,186 @@
 Store,Product Category,week_start,panel,tipo
+STR-1006,Femme Footwear Modern Legend,2025-06-09,inventario,hueco_interno
+STR-1006,Femme Footwear Modern Legend,2025-06-16,inventario,hueco_interno
+STR-1006,Femme Footwear Modern Legend,2025-06-23,inventario,hueco_interno
+STR-1006,Femme Footwear Modern Legend,2025-06-30,inventario,hueco_interno
+STR-1006,Femme Footwear Modern Legend,2025-07-07,inventario,hueco_interno
+STR-1006,Femme Footwear Modern Legend,2025-07-14,inventario,hueco_interno
+STR-1006,Femme Footwear Modern Legend,2025-07-21,inventario,hueco_interno
+STR-1006,Femme Footwear Modern Legend,2025-07-28,inventario,hueco_interno
+STR-1006,Femme Footwear Modern Legend,2025-08-04,inventario,hueco_interno
+STR-1006,Femme Footwear Modern Legend,2025-08-11,inventario,hueco_interno
+STR-1006,Femme Footwear Modern Legend,2025-09-22,inventario,hueco_interno
+STR-1006,Femme Footwear Modern Legend,2025-09-29,inventario,hueco_interno
+STR-1006,Femme Footwear Modern Legend,2025-10-06,inventario,hueco_interno
+STR-1006,Femme Footwear Modern Legend,2025-10-13,inventario,hueco_interno
+STR-1006,Femme Footwear Modern Legend,2025-10-20,inventario,hueco_interno
+STR-1006,Femme Footwear Modern Legend,2025-10-27,inventario,hueco_interno
+STR-1006,Femme Footwear Modern Legend,2025-11-03,inventario,hueco_interno
+STR-1006,Femme Footwear Modern Legend,2025-11-10,inventario,hueco_interno
+STR-1006,Femme Footwear Modern Legend,2025-11-17,inventario,hueco_interno
+STR-1006,Femme Footwear Modern Legend,2025-11-24,inventario,hueco_interno
+STR-1006,Femme Footwear Modern Legend,2025-12-01,inventario,hueco_interno
+STR-1006,Femme Footwear Modern Legend,2025-12-08,inventario,hueco_interno
+STR-1006,Femme Footwear Modern Legend,2025-12-15,inventario,hueco_interno
+STR-1006,Femme Footwear Modern Legend,2025-12-22,inventario,hueco_interno
+STR-1006,Femme Footwear Modern Legend,2025-12-29,inventario,hueco_interno
+STR-1006,Femme Footwear Retro Legend,2025-12-22,inventario,hueco_interno
+STR-1006,Femme Footwear Retro Legend,2025-12-29,inventario,hueco_interno
+STR-1006,Junior Apparel Miscellany,2025-06-02,demanda,antes_del_inicio
+STR-1006,Junior Apparel Miscellany,2025-06-09,demanda,antes_del_inicio
+STR-1006,Junior Apparel Outer Shells,2026-02-23,demanda,despues_del_final
+STR-1010,Scholar Footwear Flight Classic,2025-06-16,inventario,hueco_interno
+STR-1026,Femme Footwear Retro Legend,2025-11-03,demanda,antes_del_inicio
+STR-1026,Femme Footwear Retro Legend,2026-02-16,demanda,despues_del_final
+STR-1026,Junior Apparel Trousers,2026-01-05,demanda,despues_del_final
+STR-1038,Femme Footwear Boot Collection,2026-03-02,demanda,despues_del_final
+STR-1038,Femme Footwear Retro Legend,2026-03-02,demanda,despues_del_final
+STR-1044,Junior Apparel Crop Pants,2025-06-02,demanda,antes_del_inicio
+STR-1044,Scholar Footwear Canvas Styles,2025-06-02,demanda,antes_del_inicio
+STR-1044,Scholar Footwear Canvas Styles,2025-06-09,demanda,antes_del_inicio
+STR-1044,Scholar Footwear Hardcourt,2025-08-25,inventario,hueco_interno
+STR-1074,Femme Footwear Retro Legend,2025-12-22,demanda,hueco_interno
+STR-1074,Junior Apparel Cozy Pullovers,2026-01-05,demanda,despues_del_final
+STR-1074,Scholar Footwear Canvas Styles,2025-06-16,demanda,antes_del_inicio
+STR-1075,Femme Footwear Modern Legend,2025-10-06,demanda,antes_del_inicio
+STR-1075,Femme Footwear Modern Legend,2026-01-05,demanda,hueco_interno
+STR-1075,Junior Apparel Light Shells,2025-12-15,demanda,hueco_interno
+STR-1075,Junior Apparel Miscellany,2025-06-16,demanda,antes_del_inicio
+STR-1075,Junior Apparel Miscellany,2025-06-30,demanda,antes_del_inicio
+STR-1075,Junior Apparel Miscellany,2025-12-15,demanda,hueco_interno
+STR-1075,Junior Apparel Miscellany,2026-01-05,demanda,despues_del_final
+STR-1075,Scholar Footwear Canvas Styles,2025-06-09,demanda,antes_del_inicio
+STR-1080,Femme Footwear Modern Legend,2025-12-22,inventario,hueco_interno
+STR-1080,Femme Footwear Modern Legend,2025-12-29,inventario,hueco_interno
+STR-1080,Femme Footwear Retro Legend,2025-09-29,demanda,antes_del_inicio
+STR-1080,Femme Footwear Retro Legend,2026-02-23,demanda,hueco_interno
+STR-1080,Scholar Footwear Hardcourt,2025-06-02,demanda,antes_del_inicio
+STR-1082,Femme Footwear Boot Collection,2026-01-12,demanda,despues_del_final
+STR-1082,Femme Footwear Modern Legend,2025-06-23,demanda,antes_del_inicio
+STR-1082,Femme Footwear Retro Legend,2026-02-09,demanda,despues_del_final
+STR-1082,Femme Footwear Retro Legend,2026-02-16,demanda,despues_del_final
+STR-1082,Scholar Footwear Trainer,2026-03-02,demanda,despues_del_final
+STR-1085,Femme Footwear Boot Collection,2026-01-26,demanda,despues_del_final
+STR-1085,Femme Footwear Retro Legend,2026-02-09,demanda,despues_del_final
+STR-1094,Femme Footwear Modern Legend,2025-11-03,demanda,hueco_interno
+STR-1094,Junior Apparel Denim Classics,2025-06-02,demanda,antes_del_inicio
+STR-1094,Junior Apparel Miscellany,2025-06-23,demanda,antes_del_inicio
+STR-1094,Junior Apparel Miscellany,2025-07-07,demanda,antes_del_inicio
+STR-1094,Junior Apparel Miscellany,2025-09-29,demanda,antes_del_inicio
+STR-1094,Scholar Footwear Boot Collection,2025-08-04,demanda,antes_del_inicio
+STR-1094,Scholar Footwear Canvas Styles,2025-07-07,demanda,antes_del_inicio
+STR-1094,Scholar Footwear Canvas Styles,2025-07-28,demanda,antes_del_inicio
+STR-1094,Scholar Footwear Hardcourt,2025-06-02,demanda,antes_del_inicio
+STR-1105,Femme Footwear Modern Legend,2025-08-11,inventario,hueco_interno
+STR-1105,Femme Footwear Modern Legend,2025-08-18,inventario,hueco_interno
+STR-1105,Femme Footwear Modern Legend,2025-08-25,inventario,hueco_interno
+STR-1105,Femme Footwear Modern Legend,2025-09-01,inventario,hueco_interno
+STR-1105,Femme Footwear Modern Legend,2025-09-08,inventario,hueco_interno
+STR-1105,Femme Footwear Modern Legend,2025-09-15,inventario,hueco_interno
+STR-1105,Femme Footwear Modern Legend,2025-09-22,inventario,hueco_interno
+STR-1105,Femme Footwear Modern Legend,2025-09-29,inventario,hueco_interno
+STR-1105,Femme Footwear Modern Legend,2025-10-06,inventario,hueco_interno
+STR-1105,Femme Footwear Modern Legend,2025-10-13,inventario,hueco_interno
+STR-1105,Femme Footwear Modern Legend,2025-10-20,inventario,hueco_interno
+STR-1105,Femme Footwear Modern Legend,2025-10-27,inventario,hueco_interno
+STR-1105,Femme Footwear Modern Legend,2025-11-03,inventario,hueco_interno
+STR-1105,Femme Footwear Modern Legend,2025-11-10,inventario,hueco_interno
+STR-1105,Femme Footwear Modern Legend,2025-11-17,inventario,hueco_interno
+STR-1105,Femme Footwear Modern Legend,2025-11-24,inventario,hueco_interno
+STR-1105,Femme Footwear Modern Legend,2025-12-01,inventario,hueco_interno
+STR-1105,Femme Footwear Modern Legend,2025-12-08,inventario,hueco_interno
+STR-1105,Femme Footwear Modern Legend,2025-12-15,inventario,hueco_interno
+STR-1105,Femme Footwear Modern Legend,2025-12-22,inventario,hueco_interno
+STR-1105,Femme Footwear Modern Legend,2025-12-29,inventario,hueco_interno
+STR-1107,Femme Footwear Boot Collection,2025-11-10,demanda,hueco_interno
+STR-1107,Femme Footwear Modern Legend,2025-12-08,inventario,hueco_interno
+STR-1107,Femme Footwear Modern Legend,2025-12-15,inventario,hueco_interno
+STR-1107,Femme Footwear Modern Legend,2025-12-22,inventario,hueco_interno
+STR-1107,Femme Footwear Modern Legend,2025-12-29,inventario,hueco_interno
+STR-1107,Femme Footwear Retro Legend,2025-12-22,demanda,hueco_interno
+STR-1107,Junior Apparel Crop Pants,2025-06-02,demanda,antes_del_inicio
+STR-1107,Junior Apparel Miscellany,2025-06-16,demanda,antes_del_inicio
+STR-1107,Junior Apparel Miscellany,2025-06-30,demanda,antes_del_inicio
+STR-1107,Scholar Footwear Canvas Styles,2025-06-09,demanda,antes_del_inicio
+STR-1107,Scholar Footwear Canvas Styles,2025-06-30,inventario,hueco_interno
+STR-1107,Scholar Footwear Canvas Styles,2025-07-07,inventario,hueco_interno
+STR-1107,Scholar Footwear Canvas Styles,2025-07-14,inventario,hueco_interno
+STR-1107,Scholar Footwear Canvas Styles,2025-07-21,inventario,hueco_interno
+STR-1107,Scholar Footwear Canvas Styles,2025-07-28,inventario,hueco_interno
+STR-1107,Scholar Footwear Hardcourt,2025-06-23,demanda,antes_del_inicio
+STR-1109,Femme Footwear Boot Collection,2025-12-29,inventario,despues_del_final
+STR-1109,Femme Footwear Modern Legend,2025-11-17,demanda,hueco_interno
 STR-1109,Scholar Footwear Canvas Styles,2025-07-28,demanda,hueco_interno
+STR-1109,Scholar Footwear Modern Legend,2025-06-02,demanda,antes_del_inicio
+STR-1114,Femme Footwear Boot Collection,2026-01-26,demanda,despues_del_final
+STR-1114,Junior Apparel Light Shells,2025-06-02,demanda,antes_del_inicio
+STR-1114,Junior Apparel Light Shells,2025-11-24,demanda,hueco_interno
+STR-1114,Junior Apparel Miscellany,2025-07-07,demanda,antes_del_inicio
+STR-1114,Junior Apparel Miscellany,2025-07-28,demanda,antes_del_inicio
+STR-1114,Scholar Footwear Hardcourt,2025-07-14,inventario,hueco_interno
+STR-1114,Scholar Footwear Hardcourt,2025-07-21,inventario,hueco_interno
+STR-1114,Scholar Footwear Hardcourt,2025-07-28,inventario,hueco_interno
+STR-1114,Scholar Footwear Hardcourt,2025-08-04,inventario,hueco_interno
+STR-1114,Scholar Footwear Hardcourt,2025-08-11,inventario,hueco_interno
+STR-1114,Scholar Footwear Hardcourt,2025-08-18,inventario,hueco_interno
+STR-1114,Scholar Footwear Hardcourt,2025-08-25,inventario,hueco_interno
+STR-1145,Femme Footwear Modern Legend,2025-12-22,demanda,hueco_interno
 STR-1145,Junior Apparel Miscellany,2025-06-23,demanda,antes_del_inicio
+STR-1148,Femme Footwear Boot Collection,2026-01-05,demanda,sin_serie_correspondiente
+STR-1148,Femme Footwear Boot Collection,2026-02-16,demanda,sin_serie_correspondiente
+STR-1148,Femme Footwear Modern Legend,2025-09-29,demanda,hueco_interno
+STR-1148,Femme Footwear Retro Legend,2025-09-01,demanda,hueco_interno
+STR-1148,Junior Apparel Gift Bundles,2025-06-02,demanda,antes_del_inicio
+STR-1148,Junior Apparel Light Shells,2025-12-15,demanda,hueco_interno
+STR-1149,Femme Footwear Boot Collection,2025-08-25,demanda,antes_del_inicio
+STR-1149,Femme Footwear Retro Legend,2025-06-09,demanda,hueco_interno
+STR-1149,Femme Footwear Retro Legend,2025-09-01,demanda,hueco_interno
+STR-1149,Junior Apparel Crew Tees,2025-09-01,demanda,despues_del_final
+STR-1149,Scholar Footwear Canvas Styles,2025-06-02,demanda,antes_del_inicio
+STR-1149,Scholar Footwear Hardcourt,2025-07-28,demanda,antes_del_inicio
+STR-1149,Scholar Footwear Hardcourt,2025-08-11,demanda,antes_del_inicio
+STR-1157,Femme Footwear Boot Collection,2025-10-27,inventario,despues_del_final
+STR-1157,Femme Footwear Boot Collection,2025-11-03,inventario,despues_del_final
+STR-1157,Femme Footwear Boot Collection,2025-11-10,inventario,despues_del_final
+STR-1157,Femme Footwear Boot Collection,2025-11-17,inventario,despues_del_final
+STR-1157,Femme Footwear Boot Collection,2025-11-24,inventario,despues_del_final
+STR-1157,Femme Footwear Boot Collection,2025-12-01,inventario,despues_del_final
+STR-1157,Femme Footwear Boot Collection,2025-12-08,inventario,despues_del_final
+STR-1157,Femme Footwear Boot Collection,2025-12-15,inventario,despues_del_final
+STR-1157,Femme Footwear Boot Collection,2025-12-22,inventario,despues_del_final
+STR-1157,Femme Footwear Boot Collection,2025-12-29,inventario,despues_del_final
+STR-1157,Femme Footwear Retro Legend,2026-02-16,demanda,despues_del_final
+STR-1157,Junior Apparel Denim Classics,2025-09-01,demanda,antes_del_inicio
+STR-1157,Junior Apparel Outer Shells,2026-01-12,demanda,despues_del_final
+STR-1157,Scholar Footwear Canvas Styles,2025-06-09,demanda,antes_del_inicio
+STR-1163,Femme Footwear Retro Legend,2025-08-18,demanda,hueco_interno
+STR-1163,Junior Apparel Crew Tees,2025-06-30,demanda,despues_del_final
+STR-1163,Junior Apparel Crop Pants,2025-09-15,demanda,despues_del_final
+STR-1163,Junior Apparel Light Shells,2025-12-08,demanda,despues_del_final
 STR-1163,Scholar Footwear Canvas Styles,2025-06-09,inventario,hueco_interno
-STR-1235,Femme Footwear Boot Collection,2025-11-17,demanda,hueco_interno
-STR-1235,Femme Footwear Boot Collection,2026-01-05,demanda,despues_del_final
+STR-1163,Scholar Footwear Hardcourt,2025-06-16,inventario,hueco_interno
+STR-1163,Scholar Footwear Hardcourt,2025-06-23,inventario,hueco_interno
+STR-1163,Scholar Footwear Trainer,2025-07-07,inventario,hueco_interno
+STR-1163,Scholar Footwear Trainer,2025-07-14,inventario,hueco_interno
+STR-1194,Femme Footwear Retro Legend,2025-12-29,demanda,hueco_interno
+STR-1194,Junior Apparel Denim Classics,2025-06-23,demanda,antes_del_inicio
+STR-1194,Junior Apparel Outer Shells,2025-11-10,demanda,despues_del_final
+STR-1194,Scholar Footwear Canvas Styles,2025-07-07,demanda,antes_del_inicio
+STR-1198,Femme Footwear Retro Legend,2025-06-02,demanda,antes_del_inicio
+STR-1198,Femme Footwear Retro Legend,2025-09-22,demanda,hueco_interno
+STR-1198,Junior Apparel Denim Classics,2025-06-02,demanda,antes_del_inicio
+STR-1198,Junior Apparel Miscellany,2025-06-30,demanda,antes_del_inicio
+STR-1203,Femme Footwear Modern Legend,2025-11-24,inventario,hueco_interno
+STR-1203,Femme Footwear Modern Legend,2025-12-08,inventario,hueco_interno
+STR-1203,Femme Footwear Modern Legend,2025-12-15,inventario,hueco_interno
+STR-1203,Femme Footwear Modern Legend,2025-12-29,inventario,despues_del_final
+STR-1203,Junior Apparel Cozy Pullovers,2025-10-27,demanda,hueco_interno
+STR-1203,Junior Apparel Cozy Trousers,2025-10-27,demanda,despues_del_final
+STR-1203,Junior Apparel Crew Tees,2025-10-27,demanda,despues_del_final
+STR-1203,Junior Apparel Crop Pants,2025-10-27,demanda,despues_del_final
+STR-1219,Femme Footwear Modern Legend,2026-02-23,demanda,despues_del_final
+STR-1219,Femme Footwear Retro Legend,2026-02-16,demanda,despues_del_final
+STR-1219,Junior Apparel Crew Tees,2026-02-16,demanda,sin_serie_correspondiente
 STR-1219,Junior Apparel Printed Tees,2025-08-11,inventario,despues_del_final
 STR-1219,Junior Apparel Printed Tees,2025-08-18,inventario,despues_del_final
 STR-1219,Junior Apparel Printed Tees,2025-08-25,inventario,despues_del_final
@@ -24,121 +201,37 @@ STR-1219,Junior Apparel Printed Tees,2025-12-01,inventario,despues_del_final
 STR-1219,Junior Apparel Printed Tees,2025-12-08,inventario,despues_del_final
 STR-1219,Junior Apparel Printed Tees,2025-12-15,inventario,despues_del_final
 STR-1219,Junior Apparel Printed Tees,2025-12-22,inventario,despues_del_final
-STR-1149,Femme Footwear Retro Legend,2025-06-09,demanda,hueco_interno
-STR-1149,Femme Footwear Retro Legend,2025-09-01,demanda,hueco_interno
-STR-1305,Femme Footwear Retro Legend,2026-02-09,demanda,hueco_interno
-STR-1163,Junior Apparel Crew Tees,2025-06-30,demanda,despues_del_final
-STR-1044,Scholar Footwear Canvas Styles,2025-06-02,demanda,antes_del_inicio
-STR-1044,Scholar Footwear Canvas Styles,2025-06-09,demanda,antes_del_inicio
-STR-1222,Junior Apparel Outer Shells,2026-02-16,demanda,despues_del_final
-STR-1145,Femme Footwear Modern Legend,2025-12-22,demanda,hueco_interno
-STR-1114,Scholar Footwear Hardcourt,2025-07-14,inventario,hueco_interno
-STR-1114,Scholar Footwear Hardcourt,2025-07-21,inventario,hueco_interno
-STR-1114,Scholar Footwear Hardcourt,2025-07-28,inventario,hueco_interno
-STR-1114,Scholar Footwear Hardcourt,2025-08-04,inventario,hueco_interno
-STR-1114,Scholar Footwear Hardcourt,2025-08-11,inventario,hueco_interno
-STR-1114,Scholar Footwear Hardcourt,2025-08-18,inventario,hueco_interno
-STR-1114,Scholar Footwear Hardcourt,2025-08-25,inventario,hueco_interno
-STR-1338,Scholar Footwear Canvas Styles,2025-06-09,demanda,antes_del_inicio
-STR-1094,Junior Apparel Miscellany,2025-06-23,demanda,antes_del_inicio
-STR-1094,Junior Apparel Miscellany,2025-07-07,demanda,antes_del_inicio
-STR-1094,Junior Apparel Miscellany,2025-09-29,demanda,antes_del_inicio
-STR-1237,Scholar Footwear Boot Collection,2025-06-09,inventario,antes_del_inicio
-STR-1237,Scholar Footwear Boot Collection,2025-06-16,inventario,antes_del_inicio
-STR-1237,Scholar Footwear Boot Collection,2025-06-23,inventario,antes_del_inicio
-STR-1237,Scholar Footwear Boot Collection,2025-06-30,inventario,antes_del_inicio
-STR-1237,Scholar Footwear Boot Collection,2025-07-07,inventario,antes_del_inicio
-STR-1237,Scholar Footwear Boot Collection,2025-07-14,inventario,antes_del_inicio
-STR-1237,Scholar Footwear Boot Collection,2025-07-21,inventario,antes_del_inicio
-STR-1237,Femme Footwear Retro Legend,2025-06-23,demanda,antes_del_inicio
-STR-1203,Junior Apparel Crop Pants,2025-10-27,demanda,despues_del_final
-STR-1198,Femme Footwear Retro Legend,2025-06-02,demanda,hueco_interno
-STR-1198,Femme Footwear Retro Legend,2025-09-22,demanda,antes_del_inicio
-STR-1308,Femme Footwear Boot Collection,2026-01-26,demanda,despues_del_final
-STR-1075,Junior Apparel Miscellany,2025-06-16,demanda,antes_del_inicio
-STR-1075,Junior Apparel Miscellany,2025-06-30,demanda,despues_del_final
-STR-1075,Junior Apparel Miscellany,2025-12-15,demanda,hueco_interno
-STR-1075,Junior Apparel Miscellany,2026-01-05,demanda,antes_del_inicio
-STR-1109,Femme Footwear Modern Legend,2025-11-17,demanda,hueco_interno
-STR-1026,Junior Apparel Trousers,2026-01-05,demanda,despues_del_final
-STR-1234,Femme Footwear Retro Legend,2026-02-23,demanda,despues_del_final
-STR-1006,Femme Footwear Retro Legend,2025-12-22,inventario,hueco_interno
-STR-1006,Femme Footwear Retro Legend,2025-12-29,inventario,hueco_interno
-STR-1107,Junior Apparel Crop Pants,2025-06-02,demanda,antes_del_inicio
-STR-1082,Femme Footwear Boot Collection,2026-01-12,demanda,despues_del_final
-STR-1157,Junior Apparel Outer Shells,2026-01-12,demanda,despues_del_final
-STR-1194,Junior Apparel Outer Shells,2025-11-10,demanda,despues_del_final
-STR-1255,Junior Apparel Miscellany,2025-06-09,demanda,antes_del_inicio
-STR-1107,Scholar Footwear Hardcourt,2025-06-23,demanda,antes_del_inicio
-STR-1163,Junior Apparel Light Shells,2025-12-08,demanda,despues_del_final
-STR-1148,Junior Apparel Gift Bundles,2025-06-02,demanda,antes_del_inicio
-STR-1305,Junior Apparel Trousers,2025-07-28,demanda,sin_serie_correspondiente
-STR-1114,Femme Footwear Boot Collection,2026-01-26,demanda,despues_del_final
-STR-1350,Scholar Footwear Hardcourt,2025-06-23,demanda,antes_del_inicio
-STR-1369,Femme Footwear Retro Legend,2026-02-09,demanda,hueco_interno
-STR-1219,Femme Footwear Retro Legend,2026-02-16,demanda,despues_del_final
-STR-1148,Femme Footwear Modern Legend,2025-09-29,demanda,hueco_interno
-STR-1148,Femme Footwear Retro Legend,2025-09-01,demanda,hueco_interno
-STR-1114,Junior Apparel Miscellany,2025-07-07,demanda,antes_del_inicio
-STR-1114,Junior Apparel Miscellany,2025-07-28,demanda,antes_del_inicio
-STR-1338,Junior Apparel Light Shells,2025-12-29,demanda,despues_del_final
-STR-1107,Femme Footwear Boot Collection,2025-11-10,demanda,hueco_interno
-STR-1094,Scholar Footwear Hardcourt,2025-06-02,demanda,antes_del_inicio
-STR-1255,Junior Apparel Light Shells,2025-06-16,demanda,antes_del_inicio
-STR-1107,Scholar Footwear Canvas Styles,2025-06-09,demanda,antes_del_inicio
-STR-1107,Scholar Footwear Canvas Styles,2025-06-30,inventario,hueco_interno
-STR-1107,Scholar Footwear Canvas Styles,2025-07-07,inventario,hueco_interno
-STR-1107,Scholar Footwear Canvas Styles,2025-07-14,inventario,hueco_interno
-STR-1107,Scholar Footwear Canvas Styles,2025-07-21,inventario,hueco_interno
-STR-1107,Scholar Footwear Canvas Styles,2025-07-28,inventario,hueco_interno
-STR-1148,Junior Apparel Light Shells,2025-12-15,demanda,hueco_interno
-STR-1203,Junior Apparel Cozy Pullovers,2025-10-27,demanda,hueco_interno
-STR-1074,Femme Footwear Retro Legend,2025-12-22,demanda,hueco_interno
-STR-1350,Scholar Footwear Canvas Styles,2025-07-28,demanda,antes_del_inicio
-STR-1107,Junior Apparel Miscellany,2025-06-16,demanda,antes_del_inicio
-STR-1107,Junior Apparel Miscellany,2025-06-30,demanda,antes_del_inicio
-STR-1157,Femme Footwear Boot Collection,2025-10-27,inventario,despues_del_final
-STR-1157,Femme Footwear Boot Collection,2025-11-03,inventario,despues_del_final
-STR-1157,Femme Footwear Boot Collection,2025-11-10,inventario,despues_del_final
-STR-1157,Femme Footwear Boot Collection,2025-11-17,inventario,despues_del_final
-STR-1157,Femme Footwear Boot Collection,2025-11-24,inventario,despues_del_final
-STR-1157,Femme Footwear Boot Collection,2025-12-01,inventario,despues_del_final
-STR-1157,Femme Footwear Boot Collection,2025-12-08,inventario,despues_del_final
-STR-1157,Femme Footwear Boot Collection,2025-12-15,inventario,despues_del_final
-STR-1157,Femme Footwear Boot Collection,2025-12-22,inventario,despues_del_final
-STR-1157,Femme Footwear Boot Collection,2025-12-29,inventario,despues_del_final
-STR-1198,Junior Apparel Denim Classics,2025-06-02,demanda,antes_del_inicio
+STR-1219,Scholar Footwear Hardcourt,2025-06-02,inventario,antes_del_inicio
+STR-1219,Scholar Footwear Hardcourt,2025-06-09,inventario,antes_del_inicio
+STR-1219,Scholar Footwear Hardcourt,2025-06-16,inventario,antes_del_inicio
+STR-1219,Scholar Footwear Hardcourt,2025-06-23,inventario,antes_del_inicio
+STR-1219,Scholar Footwear Hardcourt,2025-06-30,inventario,antes_del_inicio
+STR-1219,Scholar Footwear Hardcourt,2025-07-07,inventario,antes_del_inicio
+STR-1219,Scholar Footwear Hardcourt,2025-07-14,inventario,antes_del_inicio
+STR-1219,Scholar Footwear Hardcourt,2025-07-21,inventario,antes_del_inicio
+STR-1219,Scholar Footwear Hardcourt,2025-07-28,inventario,antes_del_inicio
+STR-1219,Scholar Footwear Hardcourt,2025-08-11,inventario,hueco_interno
 STR-1222,Junior Apparel Gift Bundles,2026-02-23,inventario,despues_del_final
 STR-1222,Junior Apparel Gift Bundles,2026-03-02,inventario,despues_del_final
-STR-1353,Scholar Footwear Hardcourt,2025-06-16,inventario,hueco_interno
-STR-1353,Scholar Footwear Hardcourt,2025-06-23,inventario,hueco_interno
-STR-1353,Scholar Footwear Hardcourt,2025-06-30,inventario,hueco_interno
-STR-1353,Scholar Footwear Hardcourt,2025-07-07,inventario,hueco_interno
-STR-1353,Scholar Footwear Hardcourt,2025-07-14,inventario,hueco_interno
-STR-1353,Scholar Footwear Hardcourt,2025-07-21,inventario,hueco_interno
-STR-1353,Scholar Footwear Hardcourt,2025-07-28,inventario,hueco_interno
-STR-1353,Scholar Footwear Hardcourt,2025-08-04,inventario,hueco_interno
-STR-1353,Scholar Footwear Hardcourt,2025-09-01,inventario,hueco_interno
-STR-1353,Scholar Footwear Hardcourt,2025-09-08,inventario,hueco_interno
-STR-1353,Scholar Footwear Hardcourt,2025-09-15,inventario,hueco_interno
-STR-1353,Scholar Footwear Hardcourt,2025-09-22,inventario,hueco_interno
-STR-1353,Scholar Footwear Hardcourt,2025-09-29,inventario,hueco_interno
-STR-1353,Scholar Footwear Hardcourt,2025-10-06,inventario,hueco_interno
-STR-1353,Scholar Footwear Hardcourt,2025-10-13,inventario,hueco_interno
-STR-1353,Scholar Footwear Hardcourt,2025-10-20,inventario,hueco_interno
-STR-1353,Scholar Footwear Hardcourt,2025-10-27,inventario,hueco_interno
-STR-1353,Scholar Footwear Hardcourt,2025-11-03,inventario,hueco_interno
-STR-1353,Scholar Footwear Hardcourt,2025-11-10,inventario,hueco_interno
-STR-1157,Scholar Footwear Canvas Styles,2025-06-09,demanda,antes_del_inicio
-STR-1194,Scholar Footwear Canvas Styles,2025-07-07,demanda,antes_del_inicio
-STR-1010,Scholar Footwear Flight Classic,2025-06-16,inventario,hueco_interno
-STR-1163,Scholar Footwear Trainer,2025-07-07,inventario,hueco_interno
-STR-1163,Scholar Footwear Trainer,2025-07-14,inventario,hueco_interno
-STR-1235,Scholar Footwear Canvas Styles,2025-07-21,inventario,hueco_interno
-STR-1080,Scholar Footwear Hardcourt,2025-06-02,demanda,antes_del_inicio
-STR-1094,Scholar Footwear Canvas Styles,2025-07-07,demanda,antes_del_inicio
-STR-1094,Scholar Footwear Canvas Styles,2025-07-28,demanda,antes_del_inicio
-STR-1038,Femme Footwear Boot Collection,2026-03-02,demanda,despues_del_final
+STR-1222,Junior Apparel Light Shells,2026-02-16,demanda,despues_del_final
+STR-1222,Junior Apparel Miscellany,2026-02-16,demanda,despues_del_final
+STR-1222,Junior Apparel Outer Shells,2026-02-16,demanda,despues_del_final
+STR-1234,Femme Footwear Retro Legend,2026-02-23,demanda,despues_del_final
+STR-1234,Junior Apparel Trousers,2025-10-27,demanda,despues_del_final
+STR-1234,Scholar Footwear Hardcourt,2025-06-16,inventario,hueco_interno
+STR-1234,Scholar Footwear Hardcourt,2025-06-23,inventario,hueco_interno
+STR-1234,Scholar Footwear Hardcourt,2025-06-30,inventario,hueco_interno
+STR-1234,Scholar Footwear Hardcourt,2025-07-07,inventario,hueco_interno
+STR-1234,Scholar Footwear Hardcourt,2025-07-14,inventario,hueco_interno
+STR-1234,Scholar Footwear Hardcourt,2025-07-21,inventario,hueco_interno
+STR-1234,Scholar Footwear Hardcourt,2025-07-28,inventario,hueco_interno
+STR-1234,Scholar Footwear Hardcourt,2025-08-04,inventario,hueco_interno
+STR-1235,Femme Footwear Boot Collection,2025-11-17,demanda,hueco_interno
+STR-1235,Femme Footwear Boot Collection,2026-01-05,demanda,despues_del_final
+STR-1235,Femme Footwear Modern Legend,2025-12-15,inventario,despues_del_final
+STR-1235,Femme Footwear Modern Legend,2025-12-22,inventario,despues_del_final
+STR-1235,Femme Footwear Modern Legend,2025-12-29,inventario,despues_del_final
+STR-1235,Junior Apparel Light Shells,2025-09-29,demanda,despues_del_final
 STR-1235,Junior Apparel Miscellany,2026-01-05,demanda,despues_del_final
 STR-1235,Junior Apparel Miscellany,2025-06-23,inventario,hueco_interno
 STR-1235,Junior Apparel Miscellany,2025-06-30,inventario,hueco_interno
@@ -167,64 +260,72 @@ STR-1235,Junior Apparel Miscellany,2025-12-08,inventario,hueco_interno
 STR-1235,Junior Apparel Miscellany,2025-12-15,inventario,hueco_interno
 STR-1235,Junior Apparel Miscellany,2025-12-22,inventario,hueco_interno
 STR-1235,Junior Apparel Miscellany,2025-12-29,inventario,hueco_interno
-STR-1353,Junior Apparel Cozy Trousers,2025-08-11,demanda,sin_serie_correspondiente
-STR-1075,Scholar Footwear Canvas Styles,2025-06-09,demanda,antes_del_inicio
-STR-1149,Scholar Footwear Hardcourt,2025-07-28,demanda,antes_del_inicio
-STR-1149,Scholar Footwear Hardcourt,2025-08-11,demanda,antes_del_inicio
-STR-1222,Junior Apparel Light Shells,2026-02-16,demanda,despues_del_final
-STR-1253,Scholar Footwear Canvas Styles,2025-06-02,demanda,antes_del_inicio
-STR-1006,Junior Apparel Outer Shells,2026-02-23,demanda,despues_del_final
-STR-1308,Scholar Footwear Canvas Styles,2025-07-14,demanda,antes_del_inicio
-STR-1163,Femme Footwear Retro Legend,2025-08-18,demanda,hueco_interno
-STR-1255,Junior Apparel Denim Classics,2025-06-09,demanda,antes_del_inicio
+STR-1235,Scholar Footwear Canvas Styles,2025-07-21,inventario,hueco_interno
+STR-1237,Femme Footwear Boot Collection,2026-01-12,demanda,antes_del_inicio
+STR-1237,Femme Footwear Retro Legend,2025-06-23,demanda,antes_del_inicio
+STR-1237,Scholar Footwear Boot Collection,2025-06-09,inventario,antes_del_inicio
+STR-1237,Scholar Footwear Boot Collection,2025-06-16,inventario,antes_del_inicio
+STR-1237,Scholar Footwear Boot Collection,2025-06-23,inventario,antes_del_inicio
+STR-1237,Scholar Footwear Boot Collection,2025-06-30,inventario,antes_del_inicio
+STR-1237,Scholar Footwear Boot Collection,2025-07-07,inventario,antes_del_inicio
+STR-1237,Scholar Footwear Boot Collection,2025-07-14,inventario,antes_del_inicio
+STR-1237,Scholar Footwear Boot Collection,2025-07-21,inventario,antes_del_inicio
+STR-1237,Scholar Footwear Canvas Styles,2025-06-09,demanda,antes_del_inicio
+STR-1253,Junior Apparel Denim Classics,2025-06-09,demanda,antes_del_inicio
+STR-1253,Junior Apparel Light Shells,2025-06-30,demanda,antes_del_inicio
 STR-1253,Junior Apparel Miscellany,2025-06-16,demanda,antes_del_inicio
-STR-1235,Femme Footwear Modern Legend,2025-12-15,inventario,despues_del_final
-STR-1235,Femme Footwear Modern Legend,2025-12-22,inventario,despues_del_final
-STR-1235,Femme Footwear Modern Legend,2025-12-29,inventario,despues_del_final
-STR-1163,Junior Apparel Crop Pants,2025-09-15,demanda,despues_del_final
+STR-1253,Scholar Footwear Canvas Styles,2025-06-02,demanda,antes_del_inicio
+STR-1255,Femme Footwear Retro Legend,2025-11-24,demanda,hueco_interno
+STR-1255,Femme Footwear Retro Legend,2026-02-23,demanda,despues_del_final
+STR-1255,Junior Apparel Denim Classics,2025-06-09,demanda,antes_del_inicio
+STR-1255,Junior Apparel Light Shells,2025-06-16,demanda,antes_del_inicio
+STR-1255,Junior Apparel Miscellany,2025-06-09,demanda,antes_del_inicio
+STR-1255,Junior Apparel Outer Shells,2026-02-02,demanda,despues_del_final
+STR-1255,Scholar Footwear Hardcourt,2025-08-11,demanda,antes_del_inicio
+STR-1305,Femme Footwear Retro Legend,2026-02-09,demanda,hueco_interno
+STR-1305,Junior Apparel Trousers,2025-07-28,demanda,sin_serie_correspondiente
+STR-1305,Scholar Footwear Trainer,2026-01-26,demanda,hueco_interno
+STR-1308,Femme Footwear Boot Collection,2026-01-26,demanda,despues_del_final
+STR-1308,Femme Footwear Modern Legend,2026-01-19,demanda,hueco_interno
+STR-1308,Femme Footwear Retro Legend,2025-06-09,demanda,antes_del_inicio
+STR-1308,Junior Apparel Denim Classics,2025-10-06,demanda,hueco_interno
+STR-1308,Junior Apparel Light Shells,2025-10-27,demanda,hueco_interno
 STR-1308,Junior Apparel Miscellany,2025-06-30,demanda,antes_del_inicio
-STR-1094,Femme Footwear Modern Legend,2025-11-03,demanda,hueco_interno
-STR-1094,Scholar Footwear Boot Collection,2025-08-04,demanda,antes_del_inicio
-STR-1105,Femme Footwear Modern Legend,2025-08-11,inventario,hueco_interno
-STR-1105,Femme Footwear Modern Legend,2025-08-18,inventario,hueco_interno
-STR-1105,Femme Footwear Modern Legend,2025-08-25,inventario,hueco_interno
-STR-1105,Femme Footwear Modern Legend,2025-09-01,inventario,hueco_interno
-STR-1105,Femme Footwear Modern Legend,2025-09-08,inventario,hueco_interno
-STR-1105,Femme Footwear Modern Legend,2025-09-15,inventario,hueco_interno
-STR-1105,Femme Footwear Modern Legend,2025-09-22,inventario,hueco_interno
-STR-1105,Femme Footwear Modern Legend,2025-09-29,inventario,hueco_interno
-STR-1105,Femme Footwear Modern Legend,2025-10-06,inventario,hueco_interno
-STR-1105,Femme Footwear Modern Legend,2025-10-13,inventario,hueco_interno
-STR-1105,Femme Footwear Modern Legend,2025-10-20,inventario,hueco_interno
-STR-1105,Femme Footwear Modern Legend,2025-10-27,inventario,hueco_interno
-STR-1105,Femme Footwear Modern Legend,2025-11-03,inventario,hueco_interno
-STR-1105,Femme Footwear Modern Legend,2025-11-10,inventario,hueco_interno
-STR-1105,Femme Footwear Modern Legend,2025-11-17,inventario,hueco_interno
-STR-1105,Femme Footwear Modern Legend,2025-11-24,inventario,hueco_interno
-STR-1105,Femme Footwear Modern Legend,2025-12-01,inventario,hueco_interno
-STR-1105,Femme Footwear Modern Legend,2025-12-08,inventario,hueco_interno
-STR-1105,Femme Footwear Modern Legend,2025-12-15,inventario,hueco_interno
-STR-1105,Femme Footwear Modern Legend,2025-12-22,inventario,hueco_interno
-STR-1105,Femme Footwear Modern Legend,2025-12-29,inventario,hueco_interno
-STR-1203,Junior Apparel Cozy Trousers,2025-10-27,demanda,despues_del_final
-STR-1149,Femme Footwear Boot Collection,2025-08-25,demanda,antes_del_inicio
-STR-1234,Scholar Footwear Hardcourt,2025-06-16,inventario,hueco_interno
-STR-1234,Scholar Footwear Hardcourt,2025-06-23,inventario,hueco_interno
-STR-1234,Scholar Footwear Hardcourt,2025-06-30,inventario,hueco_interno
-STR-1234,Scholar Footwear Hardcourt,2025-07-07,inventario,hueco_interno
-STR-1234,Scholar Footwear Hardcourt,2025-07-14,inventario,hueco_interno
-STR-1234,Scholar Footwear Hardcourt,2025-07-21,inventario,hueco_interno
-STR-1234,Scholar Footwear Hardcourt,2025-07-28,inventario,hueco_interno
-STR-1234,Scholar Footwear Hardcourt,2025-08-04,inventario,hueco_interno
-STR-1353,Junior Apparel Gift Bundles,2025-08-25,demanda,sin_serie_correspondiente
-STR-1235,Junior Apparel Light Shells,2025-09-29,demanda,despues_del_final
-STR-1075,Femme Footwear Modern Legend,2025-10-06,demanda,antes_del_inicio
-STR-1075,Femme Footwear Modern Legend,2026-01-05,demanda,hueco_interno
-STR-1149,Scholar Footwear Canvas Styles,2025-06-02,demanda,antes_del_inicio
-STR-1074,Junior Apparel Cozy Pullovers,2026-01-05,demanda,despues_del_final
+STR-1308,Scholar Footwear Canvas Styles,2025-07-14,demanda,antes_del_inicio
+STR-1335,Femme Footwear Retro Legend,2025-12-15,demanda,antes_del_inicio
 STR-1338,Femme Footwear Retro Legend,2026-02-09,demanda,despues_del_final
 STR-1338,Femme Footwear Retro Legend,2026-02-23,demanda,despues_del_final
-STR-1044,Junior Apparel Crop Pants,2025-06-02,demanda,antes_del_inicio
+STR-1338,Junior Apparel Light Shells,2025-12-29,demanda,despues_del_final
+STR-1338,Scholar Footwear Canvas Styles,2025-06-09,demanda,antes_del_inicio
+STR-1344,Junior Apparel Crew Tees,2025-09-01,demanda,antes_del_inicio
+STR-1348,Femme Footwear Modern Legend,2025-10-20,inventario,hueco_interno
+STR-1348,Femme Footwear Modern Legend,2025-10-27,inventario,hueco_interno
+STR-1348,Femme Footwear Modern Legend,2025-11-03,inventario,hueco_interno
+STR-1348,Femme Footwear Modern Legend,2025-11-10,inventario,hueco_interno
+STR-1348,Femme Footwear Modern Legend,2025-11-17,inventario,hueco_interno
+STR-1348,Femme Footwear Modern Legend,2025-11-24,inventario,hueco_interno
+STR-1348,Femme Footwear Modern Legend,2025-12-01,inventario,hueco_interno
+STR-1348,Femme Footwear Modern Legend,2025-12-08,inventario,hueco_interno
+STR-1348,Femme Footwear Modern Legend,2025-12-15,inventario,hueco_interno
+STR-1348,Femme Footwear Modern Legend,2025-12-22,inventario,hueco_interno
+STR-1348,Femme Footwear Modern Legend,2025-12-29,inventario,hueco_interno
+STR-1348,Femme Footwear Modern Legend,2026-01-05,inventario,hueco_interno
+STR-1348,Junior Apparel Miscellany,2025-06-30,inventario,hueco_interno
+STR-1348,Junior Apparel Miscellany,2025-07-07,inventario,hueco_interno
+STR-1348,Junior Apparel Miscellany,2025-07-14,inventario,hueco_interno
+STR-1348,Junior Apparel Miscellany,2025-07-21,inventario,hueco_interno
+STR-1348,Junior Apparel Miscellany,2025-07-28,inventario,hueco_interno
+STR-1348,Junior Apparel Miscellany,2025-08-04,inventario,hueco_interno
+STR-1348,Junior Apparel Miscellany,2025-08-11,inventario,hueco_interno
+STR-1348,Junior Apparel Miscellany,2025-08-18,inventario,hueco_interno
+STR-1348,Junior Apparel Miscellany,2025-08-25,inventario,hueco_interno
+STR-1348,Junior Apparel Miscellany,2025-09-01,inventario,hueco_interno
+STR-1348,Junior Apparel Miscellany,2025-09-08,inventario,hueco_interno
+STR-1348,Junior Apparel Miscellany,2025-09-15,inventario,hueco_interno
+STR-1348,Junior Apparel Miscellany,2025-09-22,inventario,hueco_interno
+STR-1348,Junior Apparel Miscellany,2025-09-29,inventario,hueco_interno
+STR-1350,Femme Footwear Retro Legend,2026-02-23,demanda,hueco_interno
+STR-1350,Junior Apparel Crew Tees,2025-12-22,demanda,despues_del_final
 STR-1350,Junior Apparel Printed Tees,2025-09-08,inventario,hueco_interno
 STR-1350,Junior Apparel Printed Tees,2025-09-15,inventario,hueco_interno
 STR-1350,Junior Apparel Printed Tees,2025-09-22,inventario,hueco_interno
@@ -241,92 +342,31 @@ STR-1350,Junior Apparel Printed Tees,2025-12-01,inventario,hueco_interno
 STR-1350,Junior Apparel Printed Tees,2025-12-08,inventario,hueco_interno
 STR-1350,Junior Apparel Printed Tees,2025-12-15,inventario,hueco_interno
 STR-1350,Junior Apparel Printed Tees,2025-12-22,inventario,hueco_interno
-STR-1075,Junior Apparel Light Shells,2025-12-15,demanda,hueco_interno
-STR-1255,Femme Footwear Retro Legend,2025-11-24,demanda,hueco_interno
-STR-1255,Femme Footwear Retro Legend,2026-02-23,demanda,despues_del_final
-STR-1237,Femme Footwear Boot Collection,2026-01-12,demanda,antes_del_inicio
-STR-1234,Junior Apparel Trousers,2025-10-27,demanda,despues_del_final
-STR-1308,Femme Footwear Modern Legend,2026-01-19,demanda,hueco_interno
-STR-1369,Scholar Footwear Hardcourt,2025-08-25,demanda,antes_del_inicio
-STR-1253,Junior Apparel Light Shells,2025-06-30,demanda,antes_del_inicio
-STR-1237,Scholar Footwear Canvas Styles,2025-06-09,demanda,antes_del_inicio
-STR-1109,Femme Footwear Boot Collection,2025-12-29,inventario,despues_del_final
-STR-1080,Femme Footwear Modern Legend,2025-12-22,inventario,hueco_interno
-STR-1080,Femme Footwear Modern Legend,2025-12-29,inventario,hueco_interno
-STR-1219,Scholar Footwear Hardcourt,2025-06-02,inventario,antes_del_inicio
-STR-1219,Scholar Footwear Hardcourt,2025-06-09,inventario,antes_del_inicio
-STR-1219,Scholar Footwear Hardcourt,2025-06-16,inventario,antes_del_inicio
-STR-1219,Scholar Footwear Hardcourt,2025-06-23,inventario,antes_del_inicio
-STR-1219,Scholar Footwear Hardcourt,2025-06-30,inventario,antes_del_inicio
-STR-1219,Scholar Footwear Hardcourt,2025-07-07,inventario,antes_del_inicio
-STR-1219,Scholar Footwear Hardcourt,2025-07-14,inventario,antes_del_inicio
-STR-1219,Scholar Footwear Hardcourt,2025-07-21,inventario,hueco_interno
-STR-1219,Scholar Footwear Hardcourt,2025-07-28,inventario,antes_del_inicio
-STR-1219,Scholar Footwear Hardcourt,2025-08-11,inventario,antes_del_inicio
-STR-1082,Femme Footwear Modern Legend,2025-06-23,demanda,antes_del_inicio
-STR-1203,Junior Apparel Crew Tees,2025-10-27,demanda,despues_del_final
-STR-1082,Femme Footwear Retro Legend,2026-02-09,demanda,despues_del_final
-STR-1082,Femme Footwear Retro Legend,2026-02-16,demanda,despues_del_final
-STR-1308,Junior Apparel Light Shells,2025-10-27,demanda,hueco_interno
-STR-1026,Femme Footwear Retro Legend,2025-11-03,demanda,despues_del_final
-STR-1026,Femme Footwear Retro Legend,2026-02-16,demanda,antes_del_inicio
-STR-1085,Femme Footwear Retro Legend,2026-02-09,demanda,despues_del_final
-STR-1198,Junior Apparel Miscellany,2025-06-30,demanda,antes_del_inicio
-STR-1335,Femme Footwear Retro Legend,2025-12-15,demanda,antes_del_inicio
-STR-1344,Junior Apparel Crew Tees,2025-09-01,demanda,antes_del_inicio
-STR-1006,Junior Apparel Miscellany,2025-06-02,demanda,antes_del_inicio
-STR-1006,Junior Apparel Miscellany,2025-06-09,demanda,antes_del_inicio
-STR-1203,Femme Footwear Modern Legend,2025-11-24,inventario,despues_del_final
-STR-1203,Femme Footwear Modern Legend,2025-12-08,inventario,hueco_interno
-STR-1203,Femme Footwear Modern Legend,2025-12-15,inventario,hueco_interno
-STR-1203,Femme Footwear Modern Legend,2025-12-29,inventario,hueco_interno
-STR-1157,Junior Apparel Denim Classics,2025-09-01,demanda,antes_del_inicio
-STR-1194,Junior Apparel Denim Classics,2025-06-23,demanda,antes_del_inicio
-STR-1350,Junior Apparel Crew Tees,2025-12-22,demanda,despues_del_final
-STR-1114,Junior Apparel Light Shells,2025-06-02,demanda,antes_del_inicio
-STR-1114,Junior Apparel Light Shells,2025-11-24,demanda,hueco_interno
-STR-1369,Scholar Footwear Canvas Styles,2025-06-02,demanda,antes_del_inicio
-STR-1148,Femme Footwear Boot Collection,2026-01-05,demanda,sin_serie_correspondiente
-STR-1148,Femme Footwear Boot Collection,2026-02-16,demanda,sin_serie_correspondiente
-STR-1107,Femme Footwear Modern Legend,2025-12-08,inventario,hueco_interno
-STR-1107,Femme Footwear Modern Legend,2025-12-15,inventario,hueco_interno
-STR-1107,Femme Footwear Modern Legend,2025-12-22,inventario,hueco_interno
-STR-1107,Femme Footwear Modern Legend,2025-12-29,inventario,hueco_interno
-STR-1094,Junior Apparel Denim Classics,2025-06-02,demanda,antes_del_inicio
-STR-1107,Femme Footwear Retro Legend,2025-12-22,demanda,hueco_interno
-STR-1006,Femme Footwear Modern Legend,2025-06-09,inventario,hueco_interno
-STR-1006,Femme Footwear Modern Legend,2025-06-16,inventario,hueco_interno
-STR-1006,Femme Footwear Modern Legend,2025-06-23,inventario,hueco_interno
-STR-1006,Femme Footwear Modern Legend,2025-06-30,inventario,hueco_interno
-STR-1006,Femme Footwear Modern Legend,2025-07-07,inventario,hueco_interno
-STR-1006,Femme Footwear Modern Legend,2025-07-14,inventario,hueco_interno
-STR-1006,Femme Footwear Modern Legend,2025-07-21,inventario,hueco_interno
-STR-1006,Femme Footwear Modern Legend,2025-07-28,inventario,hueco_interno
-STR-1006,Femme Footwear Modern Legend,2025-08-04,inventario,hueco_interno
-STR-1006,Femme Footwear Modern Legend,2025-08-11,inventario,hueco_interno
-STR-1006,Femme Footwear Modern Legend,2025-09-22,inventario,hueco_interno
-STR-1006,Femme Footwear Modern Legend,2025-09-29,inventario,hueco_interno
-STR-1006,Femme Footwear Modern Legend,2025-10-06,inventario,hueco_interno
-STR-1006,Femme Footwear Modern Legend,2025-10-13,inventario,hueco_interno
-STR-1006,Femme Footwear Modern Legend,2025-10-20,inventario,hueco_interno
-STR-1006,Femme Footwear Modern Legend,2025-10-27,inventario,hueco_interno
-STR-1006,Femme Footwear Modern Legend,2025-11-03,inventario,hueco_interno
-STR-1006,Femme Footwear Modern Legend,2025-11-10,inventario,hueco_interno
-STR-1006,Femme Footwear Modern Legend,2025-11-17,inventario,hueco_interno
-STR-1006,Femme Footwear Modern Legend,2025-11-24,inventario,hueco_interno
-STR-1006,Femme Footwear Modern Legend,2025-12-01,inventario,hueco_interno
-STR-1006,Femme Footwear Modern Legend,2025-12-08,inventario,hueco_interno
-STR-1006,Femme Footwear Modern Legend,2025-12-15,inventario,hueco_interno
-STR-1006,Femme Footwear Modern Legend,2025-12-22,inventario,hueco_interno
-STR-1006,Femme Footwear Modern Legend,2025-12-29,inventario,hueco_interno
-STR-1350,Femme Footwear Retro Legend,2026-02-23,demanda,hueco_interno
-STR-1219,Junior Apparel Crew Tees,2026-02-16,demanda,sin_serie_correspondiente
-STR-1253,Junior Apparel Denim Classics,2025-06-09,demanda,antes_del_inicio
-STR-1157,Femme Footwear Retro Legend,2026-02-16,demanda,despues_del_final
-STR-1194,Femme Footwear Retro Legend,2025-12-29,demanda,hueco_interno
-STR-1085,Femme Footwear Boot Collection,2026-01-26,demanda,despues_del_final
-STR-1308,Junior Apparel Denim Classics,2025-10-06,demanda,hueco_interno
-STR-1074,Scholar Footwear Canvas Styles,2025-06-16,demanda,antes_del_inicio
+STR-1350,Scholar Footwear Canvas Styles,2025-07-28,demanda,antes_del_inicio
+STR-1350,Scholar Footwear Hardcourt,2025-06-23,demanda,antes_del_inicio
+STR-1353,Femme Footwear Retro Legend,2025-07-07,demanda,antes_del_inicio
+STR-1353,Femme Footwear Retro Legend,2026-03-02,demanda,despues_del_final
+STR-1353,Junior Apparel Cozy Trousers,2025-08-11,demanda,sin_serie_correspondiente
+STR-1353,Junior Apparel Gift Bundles,2025-08-25,demanda,sin_serie_correspondiente
+STR-1353,Scholar Footwear Hardcourt,2025-06-16,inventario,hueco_interno
+STR-1353,Scholar Footwear Hardcourt,2025-06-23,inventario,hueco_interno
+STR-1353,Scholar Footwear Hardcourt,2025-06-30,inventario,hueco_interno
+STR-1353,Scholar Footwear Hardcourt,2025-07-07,inventario,hueco_interno
+STR-1353,Scholar Footwear Hardcourt,2025-07-14,inventario,hueco_interno
+STR-1353,Scholar Footwear Hardcourt,2025-07-21,inventario,hueco_interno
+STR-1353,Scholar Footwear Hardcourt,2025-07-28,inventario,hueco_interno
+STR-1353,Scholar Footwear Hardcourt,2025-08-04,inventario,hueco_interno
+STR-1353,Scholar Footwear Hardcourt,2025-09-01,inventario,hueco_interno
+STR-1353,Scholar Footwear Hardcourt,2025-09-08,inventario,hueco_interno
+STR-1353,Scholar Footwear Hardcourt,2025-09-15,inventario,hueco_interno
+STR-1353,Scholar Footwear Hardcourt,2025-09-22,inventario,hueco_interno
+STR-1353,Scholar Footwear Hardcourt,2025-09-29,inventario,hueco_interno
+STR-1353,Scholar Footwear Hardcourt,2025-10-06,inventario,hueco_interno
+STR-1353,Scholar Footwear Hardcourt,2025-10-13,inventario,hueco_interno
+STR-1353,Scholar Footwear Hardcourt,2025-10-20,inventario,hueco_interno
+STR-1353,Scholar Footwear Hardcourt,2025-10-27,inventario,hueco_interno
+STR-1353,Scholar Footwear Hardcourt,2025-11-03,inventario,hueco_interno
+STR-1353,Scholar Footwear Hardcourt,2025-11-10,inventario,hueco_interno
 STR-1369,Femme Footwear Modern Legend,2025-10-06,inventario,hueco_interno
 STR-1369,Femme Footwear Modern Legend,2025-10-13,inventario,hueco_interno
 STR-1369,Femme Footwear Modern Legend,2025-10-20,inventario,hueco_interno
@@ -340,46 +380,6 @@ STR-1369,Femme Footwear Modern Legend,2025-12-08,inventario,hueco_interno
 STR-1369,Femme Footwear Modern Legend,2025-12-15,inventario,hueco_interno
 STR-1369,Femme Footwear Modern Legend,2025-12-22,inventario,hueco_interno
 STR-1369,Femme Footwear Modern Legend,2025-12-29,inventario,hueco_interno
-STR-1082,Scholar Footwear Trainer,2026-03-02,demanda,despues_del_final
-STR-1163,Scholar Footwear Hardcourt,2025-06-16,inventario,hueco_interno
-STR-1163,Scholar Footwear Hardcourt,2025-06-23,inventario,hueco_interno
-STR-1109,Scholar Footwear Modern Legend,2025-06-02,demanda,antes_del_inicio
-STR-1219,Femme Footwear Modern Legend,2026-02-23,demanda,despues_del_final
-STR-1348,Junior Apparel Miscellany,2025-06-30,inventario,hueco_interno
-STR-1348,Junior Apparel Miscellany,2025-07-07,inventario,hueco_interno
-STR-1348,Junior Apparel Miscellany,2025-07-14,inventario,hueco_interno
-STR-1348,Junior Apparel Miscellany,2025-07-21,inventario,hueco_interno
-STR-1348,Junior Apparel Miscellany,2025-07-28,inventario,hueco_interno
-STR-1348,Junior Apparel Miscellany,2025-08-04,inventario,hueco_interno
-STR-1348,Junior Apparel Miscellany,2025-08-11,inventario,hueco_interno
-STR-1348,Junior Apparel Miscellany,2025-08-18,inventario,hueco_interno
-STR-1348,Junior Apparel Miscellany,2025-08-25,inventario,hueco_interno
-STR-1348,Junior Apparel Miscellany,2025-09-01,inventario,hueco_interno
-STR-1348,Junior Apparel Miscellany,2025-09-08,inventario,hueco_interno
-STR-1348,Junior Apparel Miscellany,2025-09-15,inventario,hueco_interno
-STR-1348,Junior Apparel Miscellany,2025-09-22,inventario,hueco_interno
-STR-1348,Junior Apparel Miscellany,2025-09-29,inventario,hueco_interno
-STR-1038,Femme Footwear Retro Legend,2026-03-02,demanda,despues_del_final
-STR-1255,Junior Apparel Outer Shells,2026-02-02,demanda,despues_del_final
-STR-1044,Scholar Footwear Hardcourt,2025-08-25,inventario,hueco_interno
-STR-1305,Scholar Footwear Trainer,2026-01-26,demanda,hueco_interno
-STR-1149,Junior Apparel Crew Tees,2025-09-01,demanda,despues_del_final
-STR-1353,Femme Footwear Retro Legend,2025-07-07,demanda,antes_del_inicio
-STR-1353,Femme Footwear Retro Legend,2026-03-02,demanda,despues_del_final
-STR-1308,Femme Footwear Retro Legend,2025-06-09,demanda,antes_del_inicio
-STR-1222,Junior Apparel Miscellany,2026-02-16,demanda,despues_del_final
-STR-1080,Femme Footwear Retro Legend,2025-09-29,demanda,antes_del_inicio
-STR-1080,Femme Footwear Retro Legend,2026-02-23,demanda,hueco_interno
-STR-1348,Femme Footwear Modern Legend,2025-10-20,inventario,hueco_interno
-STR-1348,Femme Footwear Modern Legend,2025-10-27,inventario,hueco_interno
-STR-1348,Femme Footwear Modern Legend,2025-11-03,inventario,hueco_interno
-STR-1348,Femme Footwear Modern Legend,2025-11-10,inventario,hueco_interno
-STR-1348,Femme Footwear Modern Legend,2025-11-17,inventario,hueco_interno
-STR-1348,Femme Footwear Modern Legend,2025-11-24,inventario,hueco_interno
-STR-1348,Femme Footwear Modern Legend,2025-12-01,inventario,hueco_interno
-STR-1348,Femme Footwear Modern Legend,2025-12-08,inventario,hueco_interno
-STR-1348,Femme Footwear Modern Legend,2025-12-15,inventario,hueco_interno
-STR-1348,Femme Footwear Modern Legend,2025-12-22,inventario,hueco_interno
-STR-1348,Femme Footwear Modern Legend,2025-12-29,inventario,hueco_interno
-STR-1348,Femme Footwear Modern Legend,2026-01-05,inventario,hueco_interno
-STR-1255,Scholar Footwear Hardcourt,2025-08-11,demanda,antes_del_inicio
+STR-1369,Femme Footwear Retro Legend,2026-02-09,demanda,hueco_interno
+STR-1369,Scholar Footwear Canvas Styles,2025-06-02,demanda,antes_del_inicio
+STR-1369,Scholar Footwear Hardcourt,2025-08-25,demanda,antes_del_inicio
