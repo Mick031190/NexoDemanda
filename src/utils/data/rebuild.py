@@ -111,6 +111,26 @@ def stock_eow(inv: pd.DataFrame, cutoff: pd.Timestamp) -> pd.DataFrame:
     return pd.concat(parts, ignore_index=True).sort_values(KEYS + ["week_start"]).reset_index(drop=True)
 
 
+def same_content(new: pd.DataFrame, path: Path, keys: list[str] | None = None) -> bool:
+    """True si `new` tiene el mismo contenido que el CSV `path`, sin depender del orden de filas ni del formato
+    (fechas normalizadas, números con tolerancia 1e-6, NaN == NaN)."""
+    old = pd.read_csv(path, low_memory=False)
+    if set(new.columns) != set(old.columns) or len(new) != len(old):
+        return False
+    new = new[old.columns].copy(); keys = keys or list(old.columns)
+    for df in (new, old):
+        for c in [c for c in df.columns if "date" in c.lower() or c.startswith("week_start") or c.startswith("week_end")]:
+            df[c] = pd.to_datetime(df[c]).dt.strftime("%Y-%m-%d")
+    a, b = new.sort_values(keys).reset_index(drop=True), old.sort_values(keys).reset_index(drop=True)
+    for c in old.columns:
+        if pd.api.types.is_numeric_dtype(b[c]) or pd.api.types.is_bool_dtype(b[c]):
+            if not np.allclose(a[c].astype(float), b[c].astype(float), equal_nan=True, atol=1e-6):
+                return False
+        elif not (a[c].fillna("").astype(str) == b[c].fillna("").astype(str)).all():
+            return False
+    return True
+
+
 def modeling_base(panel: pd.DataFrame, stock: pd.DataFrame) -> pd.DataFrame:
     """Panel de demanda (fuente principal) + snapshot de stock de la MISMA semana (left join, solo descriptivo)."""
     m = panel.rename(columns={"week_end": "week_end_demand"}).merge(stock.rename(columns={"week_end": "week_end_stock"}),

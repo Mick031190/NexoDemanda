@@ -85,9 +85,25 @@ python -m pytest -q               # pruebas (las que requieren datos privados se
 python scripts/predict.py --week 40   # pronóstico de una semana con el modelo de producción
 ```
 
-Para regenerar todo, ejecuta los notebooks de `src/notebooks/` en orden (00 → 06) y después `src/memoria.ipynb`.
+Sin los datos privados funcionan las pruebas, `scripts/predict.py` y `src/memoria.ipynb`, que leen solo ficheros versionados.
 
-> **Datos.** Los CSV originales de ventas e inventario son privados y no se versionan. Para reproducir desde cero, colócalos en `src/data/restricted/full_period_data/` (`retail_sales_ml_apl.csv` y `retail_inventory_ml_apl.csv`). `src/utils/data/rebuild.py` regenera la limpieza y reproduce exactamente los ficheros de entrenamiento (`tests/test_rebuild.py`).
+### Regenerar todo desde los datos originales
+
+Los CSV originales de ventas e inventario son privados y no se versionan. Colócalos en `src/data/restricted/full_period_data/` (`retail_sales_ml_apl.csv` y `retail_inventory_ml_apl.csv`) y ejecuta, **desde la raíz del repositorio y en este orden**:
+
+| Paso | Qué ejecutar | Lee | Escribe |
+|---|---|---|---|
+| 0 | `python scripts/build_dataset.py` | originales (solo hasta 2026-03-08) | `src/data/interim/`, `src/data/processed/` (paneles), `reports/eda/unit_economics.json` |
+| 1 | `00_data_audit.ipynb` | `interim/`, `processed/` | (solo comprobaciones) |
+| 2 | `01_EDA.ipynb` | `interim/`, `processed/` | `reports/eda/`, figuras 01–17 |
+| 3 | `02_feature_engineering.ipynb` | `processed/` | `processed/features_train.csv`, `reports/feature_engineering/` |
+| 4 | `03_baseline_models.ipynb` | `features_train.csv` | `reports/model_comparison/baseline_*` |
+| 5 | `04_model_training.ipynb` | `features_train.csv`, baselines | `reports/model_comparison/model_selection.json` (configuración congelada), `model_*_tuning.csv` |
+| 6 | `05_model_evaluation.ipynb` | `features_train.csv`, selección congelada | `reports/model_comparison/evaluation_*` |
+| 7 | `06_final_holdout_evaluation.ipynb` | originales hasta 2026-04-19 (**único** notebook que toca el holdout) | `src/data/train.csv`, `test.csv`, `src/model/`, `reports/final_results/` |
+| 8 | `src/memoria.ipynb` | `reports/` | (resumen) |
+
+`build_dataset.py` nunca sobrescribe ficheros existentes: si ya están, comprueba que su contenido coincide con la reconstrucción y avisa si no (usa `--force` solo para regenerarlos a propósito). Los notebooks localizan la raíz del repositorio por sí mismos, así que funcionan tanto desde Jupyter como desde VS Code.
 
 ## Usar el modelo
 

@@ -30,3 +30,6 @@ backups/
 *.tmp
 .DS_Store
 Thumbs.db
+
+# Ruta antigua de los notebooks (ahora en src/notebooks/): evita que pestañas abiertas del editor la recreen en commits
+/notebooks/
