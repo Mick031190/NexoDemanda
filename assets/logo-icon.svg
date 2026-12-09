@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="NexoDemanda">
+  <rect width="64" height="64" rx="15" fill="#17313B"/>
+  <g transform="translate(9.5 14.5) scale(0.26) translate(-8 -12)">
+    <path d="M16 138 L53 104 L86 121 L119 68" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M123 63 L130 57" stroke="#E4572E" stroke-width="16" stroke-linecap="round"/>
+    <path d="M144 46 L152 40" stroke="#E4572E" stroke-width="17" stroke-linecap="round"/>
+    <circle cx="166" cy="31" r="19" fill="#E4572E"/>
+  </g>
+</svg>

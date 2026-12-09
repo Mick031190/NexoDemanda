@@ -1,5 +1,14 @@
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
+    <img src="assets/logo-light.png" alt="NexoDemanda" width="440">
+  </picture>
+</p>
+
 # NexoDemanda
 **Inteligencia predictiva para decisiones comerciales**
+
+**Demo interactiva:** [mick031190.github.io/NexoDemanda/demo](https://mick031190.github.io/NexoDemanda/demo/)
 
 Pronóstico semanal de la demanda de una cadena minorista (40 tiendas, 27 categorías y 2.326 productos de calzado y ropa infantil) para cada combinación **tienda × categoría**, una semana vista. El objetivo es ayudar a decidir cuánto reponer en cada tienda cada semana.
 
@@ -70,6 +79,7 @@ NexoDemanda/
 ├── reports/                       # tablas de resultados y figuras de cada fase
 ├── scripts/predict.py             # pronóstico con el modelo de producción
 ├── demo/index.html                # demo interactiva de las predicciones del holdout
+├── assets/                        # logo del proyecto (claro, oscuro e icono)
 ├── tests/                         # pruebas automáticas (pytest)
 └── requirements.txt
 ```
