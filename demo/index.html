@@ -231,7 +231,7 @@ function init(){
   $('pre').innerHTML=PRE.map((p,k)=>`<button data-k="${k}">${esc(p.t)}<br><span style="font-size:13px;opacity:.8">${esc(p.s.s)} · ${esc(tr(p.s.c))}</span></button>`).join('');
   $('pre').querySelectorAll('button').forEach(b=>b.onclick=()=>{wsel=0;setSeries(PRE[+b.dataset.k].s)});
   const R=D.real.reduce((a,b)=>a+b,0),ex=D.tot['XGBoost'].err.reduce((a,b)=>a+b,0),en=D.tot['naive'].err.reduce((a,b)=>a+b,0);
-  $('kpis').innerHTML=[[nf(D.series.length),'series tienda × categoría'],[nf(R),'unidades vendidas en 6 semanas'],[nf(ex/R,3),'WAPE de XGBoost (Naive: '+nf(en/R,3)+')'],['−'+nf((1-ex/en)*100,1)+' %','error frente a repetir la semana anterior']].map(k=>`<div class="kpi"><b>${k[0]}</b><span>${k[1]}</span></div>`).join('');
+  $('kpis').innerHTML=[['880','series tienda × categoría ('+nf(D.series.length)+' evaluadas en el holdout)'],[nf(R),'unidades vendidas en 6 semanas'],[nf(ex/R,3),'WAPE de XGBoost (Naive: '+nf(en/R,3)+')'],['−'+nf((1-ex/en)*100,1)+' %','error frente a repetir la semana anterior']].map(k=>`<div class="kpi"><b>${k[0]}</b><span>${k[1]}</span></div>`).join('');
   $('cs').textContent=`Sumando todas las series, XGBoost acumula ${nf(ex)} unidades de error en 6 semanas y Naive ${nf(en)}: ${nf(en-ex)} unidades menos de error, y gana las 6 semanas.`;
   const wl=weeksLbl();
   const d2=lineChart($('s2'),$('tp2'),wl,[{n:'Real',v:D.real,c:'var(--ink)',w:3.5},{n:'XGBoost',v:D.tot['XGBoost'].pred,c:'var(--x)'},{n:'Naive',v:D.tot['naive'].pred,c:'var(--n)',dash:'7 5'}]);
