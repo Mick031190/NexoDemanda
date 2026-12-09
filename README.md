@@ -69,6 +69,7 @@ NexoDemanda/
 ├── configs/                       # periodos, folds, variables y MASE
 ├── reports/                       # tablas de resultados y figuras de cada fase
 ├── scripts/predict.py             # pronóstico con el modelo de producción
+├── demo/index.html                # demo interactiva de las predicciones del holdout
 ├── tests/                         # pruebas automáticas (pytest)
 └── requirements.txt
 ```
@@ -104,6 +105,16 @@ Los CSV originales de ventas e inventario son privados y no se versionan. Colóc
 | 8 | `src/memoria.ipynb` | `reports/` | (resumen) |
 
 `build_dataset.py` nunca sobrescribe ficheros existentes: si ya están, comprueba que su contenido coincide con la reconstrucción y avisa si no (usa `--force` solo para regenerarlos a propósito). Los notebooks localizan la raíz del repositorio por sí mismos, así que funcionan tanto desde Jupyter como desde VS Code.
+
+## Demo interactiva
+
+[`demo/index.html`](demo/index.html) es una página autónoma: se abre con doble clic en cualquier navegador y no necesita Python ni conexión. Muestra las predicciones reales del holdout (`reports/final_results/holdout_predictions.csv`):
+
+- **Una serie, seis semanas:** eliges tienda y categoría y comparas las ventas reales con XGBoost y con Naive.
+- **Una predicción por dentro:** qué sabía el modelo el lunes, qué predijo y cuántas unidades sobrarían o faltarían si se repusiera lo previsto.
+- **Toda la cadena:** unidades totales por semana y WAPE de los siete métodos.
+
+Los nombres de las categorías se muestran traducidos al español solo en la demo; en los datos, anonimizados, siguen en inglés.
 
 ## Usar el modelo
 
